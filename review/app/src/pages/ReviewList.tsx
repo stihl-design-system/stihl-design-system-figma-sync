@@ -69,6 +69,8 @@ export function ReviewList() {
                 <li key={review.id}>
                   <DSLinkCard
                     href={`/r/${review.id}`}
+                    className={styles.card}
+                    cardClassNames={{ footerWrapper: styles.cardFooter }}
                     heading={{
                       headingText: review.title,
                       headingTag: 'h2',
