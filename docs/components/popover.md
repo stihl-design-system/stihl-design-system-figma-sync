@@ -13,10 +13,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 35223:10505
-figmaVersion: "2428758948469680346"
-figmaVersionLabel: Version 1.2.14 | 03.12.2026 | CW45/Hochdruckreiniger
-figmaVersionCreatedAt: 2026-12-03T13:07:22Z
-syncedAt: 2026-12-03T13:41:11.654Z
+figmaVersion: "2428776334520741914"
+figmaVersionLabel: Components published
+figmaVersionCreatedAt: 2026-12-03T13:51:48Z
+syncedAt: 2026-12-03T13:57:36.301Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=35223-10505
 ---
 
