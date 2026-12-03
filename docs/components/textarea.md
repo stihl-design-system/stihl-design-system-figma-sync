@@ -13,10 +13,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 4937:4402
-figmaVersion: "2426221821114730086"
-figmaVersionLabel: Version 1.2.14 | 26.11.2026 | CW45/Hochdruckreiniger
-figmaVersionCreatedAt: 2026-11-26T17:19:15Z
-syncedAt: 2026-11-27T11:33:05.611Z
+figmaVersion: "2428758948469680346"
+figmaVersionLabel: Version 1.2.14 | 03.12.2026 | CW45/Hochdruckreiniger
+figmaVersionCreatedAt: 2026-12-03T13:07:22Z
+syncedAt: 2026-12-03T13:44:11.577Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=4937-4402
 ---
 
@@ -28,9 +28,9 @@ Overview:
 
 - Use for multi-line text input, suitable for longer responses, comments, or descriptions.
 
-![Textarea](textarea/textarea-72280-392.png)
+![Textarea](textarea/textarea-5145-19065.png)
 
-_Figure: Overview of the textarea in sizes "Size Medium" and "Size Small", each in the states Default, Hover (grey fill), Focus (thick black border), Near limit, Limit reached, Disabled (greyed text) and Read-only (grey fill, no border). Each has a Label, lorem ipsum hint text, an input area with resize handle and a counter. Near limit shows the info message "Less than 20% of characters left" with "90/100", Limit reached the warning "Character limit reached" with "100/100". Default and Focus also have an "is invalid" variant with the label "Label \*" and the error "System Feedback Message"; the invalid Default field has a red border._
+_Figure: A Textarea component in a UI design system, showing various states and sizes. It includes two main sizes: Size Medium and Size Small, and states such as Default, Hover, Focus, Near limit, Limit reached, Disabled, and Read-only. The component features a Label, an Input field with a character count, and system feedback messages for error and warning types. The character count indicates the number of characters entered out of the total allowed. The system-feedback messages are shown for invalid inputs, with "is invalid" indicating an error state. The figure illustrates the layout and appearance of the Textarea component under different conditions and interactions._
 
 ### Further guidelines
 
@@ -56,9 +56,9 @@ Contribute to improving this component by sharing your feedback, asking question
 1. **Info Button (optional)** Can be used to trigger a popover with additional information
 1. **System feedback** Messages that communicate the current input state. Info and warning messages apply only when a character limit is set. **a) Info (optional):** may appear when less than 20% of the character limit remains, before the limit is reached. **b)** **Warning:** always appears when the character limit is reached. **c)** **Error:** appears on submission if a required field is empty, with or without a character limit.
 
-![Anatomy](textarea/anatomy-72280-824.png)
+![Anatomy](textarea/anatomy-8859-463.png)
 
-_Figure: Anatomy of the textarea in five examples. In the first, callout 1 points at the Label, 2 at the text area, 3 at the user input text "Input" and 4 at the character count "0/100". The second adds 5, the hint text below the label, and 6, the info button next to the label. The last three show the system feedback: 7a the info message "Less than 20% of characters left" at "90/100", 7b the warning "Character limit reached" at "100/100", and 7c the error "System Feedback Message" under a required field ("Label \*") with a red border._
+_Figure: The anatomy of a Textarea component in various states and configurations. The numbered callouts point to the following elements: 1 points at the Label, 2 points at the Character count/limit, 3 points at the Text area, 4 points at the Character count/limit, 5 points at the Hint, and 6 points at the Info Button. The figure demonstrates different states of the Textarea, including enabled, near limit, and limit reached, as well as optional elements like the Hint, Info Button, and System feedback messages. The measurements refer to the character count and limit for the Textarea._
 
 ### Sizing
 
@@ -67,7 +67,7 @@ _Figure: Anatomy of the textarea in five examples. In the first, callout 1 point
 - Minimum height: 96px
 - Minimum width: 288px
 
-![Minimum height and width](textarea/minimum-height-and-width-72280-847.png)
+![Minimum height and width](textarea/minimum-height-and-width-8859-479.png)
 
 _Figure: Medium textarea with Label, "Input" text and "0/100" counter, with measurements showing the minimum height of 96px (vertical, at the right of the field) and the minimum width of 288px (horizontal, below the field)._
 
@@ -79,11 +79,11 @@ While the text area can adjust to fit its container, we recommend not exceeding 
 
 In the Figma component, the maximum width is set to the recommended 544px. ([Link to calculation](https://www.figma.com/design/pQUiJaNuWrGzPaeMrEHf6N/DS-1117-Design-%7C-34em?node-id=2645-515))
 
-![Maximum width](textarea/maximum-width-72280-858.png)
+![Maximum width](textarea/maximum-width-30568-8898.png)
 
 _Figure: Two textareas (Label, "Input", "0/100") inside a "Content area Narrow" container. In the first the field fills the container width; in the second the container is wider than the field, and the field stays at the "recommended max. width 544px" while "Container Width" extends beyond it._
 
-![Maximum width](textarea/maximum-width-72280-883.png)
+![Maximum width](textarea/maximum-width-8859-525.png)
 
 _Figure: Don't example: a medium textarea (Label, "Input", resize handle, counter "0/100") stretched across the full width of the 12-column main grid. The textarea should not span the whole main grid area; it belongs in the content area narrow and should not exceed the recommended maximum width of 544px, for better scanability and readability._
 
@@ -95,9 +95,9 @@ In order to communicate which fields are required to the user an asterisk **(1)*
 
 Optional areas are marked with the word “(optional)”, after the label **(2)**. In most cases, this has to be added manually in the Content Management System.
 
-![Required and optional indicators](textarea/required-and-optional-indicators-72280-771.png)
+![Required and optional indicators](textarea/required-and-optional-indicators-8859-2884.png)
 
-_Figure: Two medium textareas with "Input" and "0/100": the first with the label "Label \*", where callout 1 points at the asterisk marking a required field; the second with the label "Label (optional)", where callout 2 points at the word "(optional)" marking an optional field._
+_Figure: Two textarea components, both in a medium size, enabled state, and not marked as invalid. The first textarea has a label "Label \*" with an asterisk indicating it is required, and the second textarea has a label "Label (optional)" indicating it is not required. Each textarea includes an input field, a resize handle, and a counter showing "0/100". Callout 1 points to the asterisk next to the first label, and callout 2 points to the word "(optional)" following the second label._
 
 ### Info Button
 
@@ -105,7 +105,7 @@ A button to trigger a popover can be placed next to input or select labels to pr
 
 Popover content should be **limited to supplementary, non-critical information** — for example, brief explanations, examples, or guidance that supports user understanding without being essential for task completion.
 
-![Info Button](textarea/info-button-72280-787.png)
+![Info Button](textarea/info-button-40251-50514.png)
 
 _Figure: Medium textarea with the label "Label", an info button next to it (hovered with a pointer cursor), the placeholder "Input", a resize handle and the counter "0/100". Above the info button an open white popover with the text "You will usually find the Machine Number in the location shown in the illustrations" shows two line drawings of a STIHL engine unit and a trimmer, each with a leader line to a placeholder machine number "xxxxxxxxx"._
 
@@ -113,7 +113,7 @@ _Figure: Medium textarea with the label "Label", an info button next to it (hove
 
 For mor Guidance on this topic see the [Popover documentation](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=35223-10505)
 
-![Info Button](textarea/info-button-72280-806.png)
+![Info Button](textarea/info-button-40251-50533.png)
 
 _Figure: Don't example: a medium textarea with the label "Label", an info button (hovered), the placeholder "Input", a resize handle and the counter "0/100", with a small white popover above the info button containing only the placeholder text "xxxx". This is wrong because the popover must not hold critical or required information; use the hint instead._
 
@@ -127,9 +127,9 @@ When less than 20% of the character limit remains, an optional info message can 
 
 When reaching the maximum number of usable characters, a warning message about the character limit is shown, and it is not possible to enter any more characters. **(3)** If the text area is required and the user tries to submit the form without entering any text, the field becomes invalid and an error feedback message is displayed. **(4)**
 
-![Character count](textarea/character-count-72280-698.png)
+![Character count](textarea/character-count-5145-19986.png)
 
-_Figure: Do example with four textareas, each with a resize handle. Callout 1 points at the counter "57/100" of a field with two lines of text; callout 2 at the info message "Less than 20% of characters left" of a field at "161/200"; callout 3 at the counter "100/100" of a full field with the warning "Character limit reached"; callout 4 at the error "System Feedback Message" of an empty required field ("Label \*") with a red border and the counter "0/100"._
+_Figure: Four variants of a textarea component with character count indicators in the bottom right corner. Each measurement refers to the number of characters used out of the total limit. Callout 1 points to a textarea with 39 characters used, callout 2 points to a textarea with an info message indicating less than 20% of characters left, callout 3 points to a textarea at the character limit with a warning message, and callout 4 points to a required textarea with an error message for being empty. The example is marked as a "Do" example, showing correct usage of character count indicators and feedback messages._
 
 ### Scaling the area
 
@@ -138,22 +138,22 @@ The text area can have a fixed hight or can be used dynamically and scale with t
 1. **automatic**
 1. **manual**
 
-![Scaling the area](textarea/scaling-the-area-72280-722.png)
+![Scaling the area](textarea/scaling-the-area-8300-14366.png)
 
-_Figure: Two medium textareas, each with the label "Label", the text "Input" and the counter "0/100", with a circle highlighting the bottom right corner of each field. Callout 1 points at the left textarea, which has no resize handle (automatic scaling); callout 2 points at the right textarea, which has a resize handle in that corner (manual scaling)._
+_Figure: Two variants of a text-area-medium component, both in an enabled state and with no validation errors. The first variant has a fixed height, while the second variant includes a resize handle allowing dynamic scaling with content or user input. Callout 1 points to the fixed-height text area, and callout 2 points to the text area with the resize handle. Each text area includes a Label, an Input field, and a counter showing "0/100"._
 
 **Automatic**
 
 The text area grows automatically in height when entering the input. **(1)** If the area grows the initial state should be at least the minimum height. The text area should stop growing when reaching the maximum size. **(2)**
 
-![Scaling the area](textarea/scaling-the-area-72280-739.png)
+![Scaling the area](textarea/scaling-the-area-8861-678.png)
 
-_Figure: Two medium textareas with the label "Label" that grow automatically, without a resize handle. Callout 1 points at the field at its initial minimum height with two lines of text ("Lorem ipsum dolor sit, consectetur adipiscing elit. Lacus vel etiam|") and the counter "67/200"; callout 2 points at the field grown in height to six lines of text, near its maximum size, with the counter "198/200"._
+_Figure: A textarea component with two examples of scaling behavior. The first callout points to a textarea that grows automatically with user input, starting from a minimum height and stopping at a maximum size. The second callout shows a textarea that has reached its maximum height, as indicated by the counter "196/200". Both textareas have a label "Label" and a character counter at the bottom right corner._
 
 ### Overflow
 
 More characters than max height requires a (native) scroll bar to be shown in the text area
 
-![Overflow](textarea/overflow-72280-755.png)
+![Overflow](textarea/overflow-8861-740.png)
 
-_Figure: Medium textarea with the label "Label" and a resize handle, filled with six lines of Lorem ipsum text and the counter "67/200". The text is taller than the maximum height, so a native vertical scroll bar appears on the right inside the textarea._
+_Figure: A text-area-medium component with the Label "Label" and a text input containing placeholder text. The text area is in an enabled state and shows a scroll bar because the text exceeds the maximum height, with a counter indicating "196/200" characters used out of the maximum allowed. The scroll bar allows users to navigate through the overflowing text._

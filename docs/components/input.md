@@ -21,10 +21,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 1591:2
-figmaVersion: "2426221821114730086"
-figmaVersionLabel: Version 1.2.14 | 26.11.2026 | CW45/Hochdruckreiniger
-figmaVersionCreatedAt: 2026-11-26T17:19:15Z
-syncedAt: 2026-11-26T17:30:52.185Z
+figmaVersion: "2428758948469680346"
+figmaVersionLabel: Version 1.2.14 | 03.12.2026 | CW45/Hochdruckreiniger
+figmaVersionCreatedAt: 2026-12-03T13:07:22Z
+syncedAt: 2026-12-03T13:39:16.424Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=1591-2
 ---
 
