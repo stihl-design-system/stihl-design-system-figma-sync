@@ -5,7 +5,7 @@ const SETUP_SECONDS = 90;
 /** Until enough runs were seen. The schedule says 5 minutes, GitHub starts it later than that */
 const DEFAULT_RUN_INTERVAL_SECONDS = 600;
 /** For a Figma file that was never rendered from a branch: measured on the first comparisons */
-const SECONDS_PER_DOCUMENT = 25;
+const SECONDS_PER_DOCUMENT = 30;
 const DEFAULT_RENDER_SECONDS = 300;
 const RECENT_RENDERINGS = 5;
 const MIN_RUN_GAPS = 3;

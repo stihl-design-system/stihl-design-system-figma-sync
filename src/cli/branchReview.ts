@@ -16,6 +16,7 @@ import { createVersionResolver, loadEnv } from './shared.ts';
 
 /** Where the rendering of a branch is pushed to; not a branch or tag, so it shows up nowhere on GitHub */
 const REVIEW_REF = 'refs/reviews';
+const WORKFLOWS = '.github/workflows';
 const BOT = [
   '-c',
   'user.name=github-actions[bot]',
@@ -116,9 +117,12 @@ async function main(): Promise<void> {
   }
 
   const config = loadConfig();
-  // The rendering replaces files below docs; refuse to run over somebody's uncommitted work
-  if (git('status', '--porcelain', '--', config.docsDir)) {
-    throw new Error(`Commit or discard the changes in ${config.docsDir} first`);
+  // The rendering replaces these files; refuse to run over somebody's uncommitted work
+  const replaced = [config.docsDir, WORKFLOWS];
+  if (git('status', '--porcelain', '--', ...replaced)) {
+    throw new Error(
+      `Commit or discard the changes in ${replaced.join(' and ')} first`
+    );
   }
   const base = git('rev-parse', 'HEAD');
   const startedOn = git('rev-parse', '--abbrev-ref', 'HEAD');
@@ -158,6 +162,21 @@ async function main(): Promise<void> {
           const staged = git('diff', '--cached', '--name-only');
           const manifest = staged
             ? (() => {
+                if (push) {
+                  // The token of a workflow may push workflow files only as they are on a branch.
+                  // main can have moved while the branch was rendered, so the rendering carries
+                  // the workflow files of main as it is now instead of those it started from.
+                  git('fetch', '--quiet', 'origin', 'HEAD');
+                  git(
+                    'restore',
+                    '--quiet',
+                    '--source=FETCH_HEAD',
+                    '--staged',
+                    '--worktree',
+                    '--',
+                    WORKFLOWS
+                  );
+                }
                 git(
                   ...BOT,
                   'commit',
@@ -214,7 +233,7 @@ async function main(): Promise<void> {
               : message,
           }).catch((reportError: unknown) => console.error(reportError));
         } finally {
-          // Back to the documentation as published, for the next request; nothing outside docs is touched
+          // Back to the commit as published, for the next request; nothing else is touched
           git(
             'restore',
             '--quiet',
@@ -222,7 +241,7 @@ async function main(): Promise<void> {
             '--staged',
             '--worktree',
             '--',
-            config.docsDir
+            ...replaced
           );
           git('clean', '--quiet', '-fd', '--', config.docsDir);
           git('checkout', '--quiet', '--detach', base);

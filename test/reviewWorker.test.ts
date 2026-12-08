@@ -751,9 +751,9 @@ describe('review worker', () => {
       try {
         at(0);
         await sendBranches([{ ...BRANCH, documents: 4 }, OTHER]);
-        // Nothing measured yet: 10 minutes to the next run, 90 s setup, 25 s per page or 5 minutes
+        // Nothing measured yet: 10 minutes to the next run, 90 s setup, 30 s per page or 5 minutes
         expect((await overview()).usualSeconds).toEqual({
-          'core-components': 600 + 90 + 100,
+          'core-components': 600 + 90 + 120,
           typography: 600 + 90 + 300,
         });
 
@@ -764,32 +764,32 @@ describe('review worker', () => {
         }
         at(26);
         await request();
-        expect(await expected()).toEqual([30 * 60 + 90 + 100]);
+        expect(await expected()).toEqual([30 * 60 + 90 + 120]);
         // The run is overdue and can start any moment
         at(31);
-        expect(await expected()).toEqual([31 * 60 + 90 + 100]);
+        expect(await expected()).toEqual([31 * 60 + 90 + 120]);
         // It started and is setting up
         at(32);
         await run();
         at(33);
-        expect(await expected()).toEqual([32 * 60 + 90 + 100]);
+        expect(await expected()).toEqual([32 * 60 + 90 + 120]);
 
         const [job] = await queued();
         await report({ id: job?.id, status: 'running' });
         // A request that arrives now is rendered right after
         at(34);
         await request(OTHER.key);
-        expect(await expected()).toEqual([33 * 60 + 100 + 300, 33 * 60 + 100]);
+        expect(await expected()).toEqual([33 * 60 + 120 + 300, 33 * 60 + 120]);
         // Longer than usual: the estimate does not lie in the past
-        at(35);
-        expect(await expected()).toEqual([35 * 60 + 300, 35 * 60]);
+        at(36);
+        expect(await expected()).toEqual([36 * 60 + 300, 36 * 60]);
 
-        at(35.5);
+        at(36.5);
         await report({ id: job?.id, status: 'done', reviewId: ID });
         expect((await overview()).requests[1]?.expectedAt).toBeUndefined();
-        // What was measured replaces the assumptions: runs up to 7 minutes apart, 150 s of rendering
+        // What was measured replaces the assumptions: runs up to 7 minutes apart, 210 s of rendering
         expect((await overview()).usualSeconds['core-components']).toBe(
-          420 + 90 + 150
+          420 + 90 + 210
         );
       } finally {
         vi.useRealTimers();
