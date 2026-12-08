@@ -47,10 +47,12 @@ export const api = {
   reopen: (id: string) =>
     request<ReviewSummary>(`/api/reviews/${id}/reopen`, {}),
   getBranches: () => request<BranchOverview>('/api/branches'),
-  requestBranch: (branchKey: string, requestedBy: string) =>
+  /** `again` asks for a branch that has not changed since its last comparison */
+  requestBranch: (branchKey: string, requestedBy: string, again: boolean) =>
     request<BranchOverview>('/api/branches/requests', {
       branchKey,
       requestedBy,
+      again,
     }),
   /** Takes an ended comparison off the list; its review stays */
   removeBranchRequest: (id: number) =>

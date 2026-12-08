@@ -590,9 +590,9 @@ describe('review worker', () => {
         json: { branches },
         headers: PIPELINE,
       });
-    const request = (branchKey = BRANCH.key) =>
+    const request = (branchKey = BRANCH.key, again = false) =>
       call('/api/branches/requests', {
-        json: { branchKey, requestedBy: 'Ada' },
+        json: { branchKey, requestedBy: 'Ada', again },
       });
     const report = (body: Record<string, unknown>) =>
       call('/api/branch-jobs/status', { json: body, headers: PIPELINE });
@@ -609,6 +609,7 @@ describe('review worker', () => {
         refreshedAt: null,
         requests: [],
         usualSeconds: {},
+        compared: {},
       });
       // The shared login cannot change the list
       expect(
@@ -684,13 +685,67 @@ describe('review worker', () => {
       expect(
         await (await report({ id: job?.id, status: 'failed' })).json()
       ).toEqual({ changed: false });
+    });
 
-      // The branch moved on: it can be compared again
-      expect((await request()).status).toBe(201);
-      expect((await overview()).requests.map(({ status }) => status)).toEqual([
-        'queued',
-        'done',
+    it('points to the last comparison instead of repeating it while the branch is unchanged', async () => {
+      await sendBranches();
+      await request();
+      const [job] = await queued();
+      await report({ id: job?.id, status: 'running' });
+      await report({ id: job?.id, status: 'done', reviewId: ID });
+
+      // BRANCH was last modified before it was rendered
+      expect((await overview()).compared).toEqual({
+        [BRANCH.key]: {
+          status: 'done',
+          reviewId: ID,
+          finishedAt: expect.any(String),
+          requestedBy: 'Ada',
+        },
+      });
+      expect((await request()).status).toBe(409);
+      expect(await queued()).toEqual([]);
+      // Taking the entry off the list does not make the review go away
+      await call(`/api/branches/requests/${job?.id}`, { method: 'DELETE' });
+      expect((await request()).status).toBe(409);
+
+      // Someone who knows and still wants it gets it
+      expect((await request(BRANCH.key, true)).status).toBe(201);
+      const [again] = await queued();
+      await report({ id: again?.id, status: 'failed', message: 'Figma' });
+      expect((await overview()).compared[BRANCH.key]?.reviewId).toBe(ID);
+
+      // The branch moved on in Figma
+      await sendBranches([
+        {
+          ...BRANCH,
+          lastModified: new Date(Date.now() + 60_000).toISOString(),
+        },
       ]);
+      expect((await overview()).compared).toEqual({});
+      expect((await request()).status).toBe(201);
+    });
+
+    it('compares an unchanged branch again after a release, the documentation is another one', async () => {
+      await sendBranches();
+      await request();
+      const [job] = await queued();
+      await report({ id: job?.id, status: 'running' });
+      await report({ id: job?.id, status: 'unchanged' });
+      expect((await overview()).compared[BRANCH.key]).toMatchObject({
+        status: 'unchanged',
+        reviewId: null,
+      });
+
+      vi.useFakeTimers({ toFake: ['Date'] });
+      try {
+        vi.setSystemTime(Date.now() + 60_000);
+        await publish();
+        expect((await overview()).compared).toEqual({});
+        expect((await request()).status).toBe(201);
+      } finally {
+        vi.useRealTimers();
+      }
     });
 
     it('tells why a request produced no review', async () => {
@@ -799,7 +854,7 @@ describe('review worker', () => {
         await report({ id: other?.id, status: 'failed', message: 'Push' });
         expect((await usual()).typography).toBe(420 + 90 + 600);
         // One that failed at once says nothing
-        await request();
+        await request(BRANCH.key, true);
         const [again] = await queued();
         await report({ id: again?.id, status: 'running' });
         at(47.1);

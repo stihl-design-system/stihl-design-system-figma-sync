@@ -176,6 +176,15 @@ export interface BranchRequest {
   expectedAt?: string;
 }
 
+/** The last comparison of a branch that has not changed since: asking again would give the same result */
+export interface BranchComparison {
+  status: Extract<BranchRequestStatus, 'done' | 'unchanged'>;
+  /** The review, when the comparison found differences */
+  reviewId: string | null;
+  finishedAt: string;
+  requestedBy: string;
+}
+
 /** What the first page shows about branches */
 export interface BranchOverview {
   branches: FigmaBranch[];
@@ -185,6 +194,8 @@ export interface BranchOverview {
   requests: BranchRequest[];
   /** Seconds from a request to its result, by the id of the Figma file (`source` of a branch) */
   usualSeconds: Record<string, number>;
+  /** Branches whose last comparison still holds, by the key of the branch */
+  compared: Record<string, BranchComparison>;
 }
 
 export type CaptionEditStatus = 'pending' | 'applied' | 'outdated';

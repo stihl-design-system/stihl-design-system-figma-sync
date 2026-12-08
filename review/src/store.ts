@@ -6,6 +6,7 @@ import {
   type CaptionEditStatus,
   type Decision,
   type DecisionStatus,
+  type BranchComparison,
   type BranchOverview,
   type BranchRequest,
   type BranchRequestStatus,
@@ -508,6 +509,59 @@ export async function queuedBranchRequests(
     .prepare(`${BRANCH_REQUESTS} WHERE status = 'queued' ORDER BY id`)
     .all<BranchRequest>();
   return results;
+}
+
+/**
+ * The branches whose last comparison still holds: the branch was not changed in
+ * Figma since it was rendered, and no release was published since, so the
+ * documentation it was compared with is the same. A request taken off the
+ * list counts as well, its review is still there.
+ */
+export async function currentComparisons(
+  db: D1Database,
+  branches: FigmaBranch[]
+): Promise<Record<string, BranchComparison>> {
+  const [last, release] = await db.batch<{
+    branchKey?: string;
+    status?: BranchComparison['status'];
+    reviewId?: string | null;
+    startedAt?: string;
+    finishedAt?: string;
+    requestedBy?: string;
+    createdAt?: string | null;
+  }>([
+    db.prepare(
+      `SELECT branch_key AS branchKey, status, review_id AS reviewId, started_at AS startedAt,
+         finished_at AS finishedAt, requested_by AS requestedBy
+       FROM branch_requests WHERE id IN (
+         SELECT MAX(id) FROM branch_requests
+         WHERE status IN ('done', 'unchanged') AND started_at IS NOT NULL AND finished_at IS NOT NULL
+         GROUP BY branch_key)`
+    ),
+    db.prepare(
+      `SELECT MAX(created_at) AS createdAt FROM reviews WHERE json_extract(header, '$.branch') IS NULL`
+    ),
+  ]);
+  const released = Date.parse(release?.results[0]?.createdAt ?? '');
+  const compared: Record<string, BranchComparison> = {};
+  for (const row of last?.results ?? []) {
+    const { branchKey, status, startedAt, finishedAt, requestedBy } = row;
+    const branch = branches.find(({ key }) => key === branchKey);
+    if (!branch || !branchKey || !status || !startedAt || !finishedAt) {
+      continue;
+    }
+    // Without a date from Figma nobody can tell; NaN compares false and the branch can be compared again
+    const unchanged = Date.parse(branch.lastModified) < Date.parse(startedAt);
+    if (unchanged && !(released > Date.parse(finishedAt))) {
+      compared[branchKey] = {
+        status,
+        reviewId: row.reviewId ?? null,
+        finishedAt,
+        requestedBy: requestedBy ?? '',
+      };
+    }
+  }
+  return compared;
 }
 
 /** Queues a comparison; false while one for the same branch is waiting or running */

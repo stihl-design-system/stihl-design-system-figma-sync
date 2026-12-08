@@ -20,6 +20,7 @@ import {
 import {
   addBranchRequest,
   addCaptionEdit,
+  currentComparisons,
   finishReview,
   getBranches,
   getBranchTiming,
@@ -440,6 +441,7 @@ async function branchOverview(env: Env): Promise<BranchOverview> {
   const expected = expectedTimes(requests, timing, now.getTime());
   return {
     ...list,
+    compared: await currentComparisons(env.DB, list.branches),
     requests: requests.map((request) => {
       const expectedAt = expected.get(request.id);
       return expectedAt ? { ...request, expectedAt } : request;
@@ -468,6 +470,16 @@ async function requestBranch(request: Request, env: Env): Promise<Response> {
     return fail(
       404,
       'This branch is not in the list any more. It may have been merged or archived.'
+    );
+  }
+  // Asking again for a branch that did not change gives the same review a second time
+  if (
+    body.again !== true &&
+    (await currentComparisons(env.DB, [branch]))[branch.key]
+  ) {
+    return fail(
+      409,
+      'This branch has not changed since it was last compared. The result is shown now; compare again if you still need to.'
     );
   }
   const added = await addBranchRequest(

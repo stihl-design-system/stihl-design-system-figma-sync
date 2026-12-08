@@ -153,6 +153,8 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
   );
   const selected = overview.branches.find(({ key }) => key === branchKey);
   const usual = selected && overview.usualSeconds[selected.source];
+  // The selected branch was compared and has not changed since
+  const compared = selected && overview.compared[selected.key];
 
   const current = overview.requests.filter(
     (request) => isOpen(request) || watched.has(request.id)
@@ -281,7 +283,7 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
             withName((requestedBy) => {
               setBusy(true);
               api
-                .requestBranch(branchKey, requestedBy)
+                .requestBranch(branchKey, requestedBy, compared !== undefined)
                 .then(
                   (next) => {
                     show(next);
@@ -323,9 +325,41 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
             />
           </div>
           <DSButton type='submit' variant='outline' loading={busy}>
-            Compare branch
+            {compared ? 'Compare again' : 'Compare branch'}
           </DSButton>
         </form>
+      )}
+
+      {selected && compared && (
+        <DSNotification
+          variant='info'
+          customActionArea={
+            compared.reviewId && (
+              <DSLink
+                href={`/r/${compared.reviewId}`}
+                variant='highlight'
+                iconName='arrow-right'
+                iconPosition='right'
+                onClick={(event) => {
+                  if (!event.metaKey && !event.ctrlKey && !event.shiftKey) {
+                    event.preventDefault();
+                    navigate(`/r/${compared.reviewId}`);
+                  }
+                }}
+              >
+                Open review
+              </DSLink>
+            )
+          }
+        >
+          This branch was compared on {formatDate(compared.finishedAt)}
+          {compared.requestedBy && `, requested by ${compared.requestedBy}`}
+          {compared.reviewId
+            ? ', and has not been changed in Figma since. Comparing again gives the same review.'
+            : ', showed no differences and has not been changed in Figma since.'}{' '}
+          Changes of the last minutes may be missing: the page knows the
+          branches as of {formatTime(overview.refreshedAt)}.
+        </DSNotification>
       )}
 
       {current.length > 0 && (
