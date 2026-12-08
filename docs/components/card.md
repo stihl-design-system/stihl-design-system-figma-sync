@@ -17,12 +17,13 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: IBnCJCtr9fnRiNrlNqKy6S
 figmaNodeId: 26075:11591
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:54:47.737Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-11591
+figmaVersion: "2430575693882673524"
+figmaVersionLabel: "Branch: DS-519 I Design I Web I Flush alignment standalone links"
+figmaVersionCreatedAt: 2026-12-08T10:38:38Z
+syncedAt: 2026-12-08T11:36:42.984Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/IBnCJCtr9fnRiNrlNqKy6S/Branch?node-id=26075-11591
 ---
 
 # Card
@@ -37,8 +38,6 @@ Each Card type has a defined interaction model. Interactive elements must suppor
 
 ![Card Types by Primary Interaction](card/card-types-by-primary-interaction-47366-8396.png)
 
-_Figure: Vertical card on a white surface with a thin border, showing a purple placeholder image with an orange Promo Flag at its top left. Below are a small purple icon, the bold heading Charging and energy management in the STIHL AP system, a truncated description starting Benefit now from the expertise of our experts, the text Metadata, and three grey Flag tags. There are no buttons or controls._
-
 **Link Card: Navigation**
 
 **“I go somewhere.”**
@@ -51,8 +50,6 @@ _Figure: Vertical card on a white surface with a thin border, showing a purple p
 
 ![Card Types by Primary Interaction](card/card-types-by-primary-interaction-47366-8402.png)
 
-_Figure: Vertical card with a purple placeholder image and orange Promo Flag, a small purple icon, the bold heading Charging and energy management in the STIHL AP system, a truncated description, Metadata, and three grey Flag tags. Below are a filled dark Button and an outlined Button side by side, and at the bottom a separated row labeled Accordion copy with a chevron down icon._
-
 **Action Card: Explicit actions**
 
 **“I do something.”**
@@ -63,8 +60,6 @@ _Figure: Vertical card with a purple placeholder image and orange Promo Flag, a 
 
 ![Card Types by Primary Interaction](card/card-types-by-primary-interaction-47366-8408.png)
 
-_Figure: Vertical card with a purple placeholder image and an orange Promo Flag at its top left, and a white square with an empty checkbox at the top right corner of the image. Below are a small purple icon, the bold heading Charging and energy management in the STIHL AP system, a truncated description, Metadata and three grey Flag tags._
-
 **Selectable Card — Selection**
 
 **“I choose an option.”**
@@ -74,8 +69,6 @@ _Figure: Vertical card with a purple placeholder image and an orange Promo Flag 
 [Go to Selectable Card →](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=63836-30133)
 
 ![Card Types by Primary Interaction](card/card-types-by-primary-interaction-47366-8418.png)
-
-_Figure: Product card with a purple placeholder image, a yellow AKI SYSTEM logo at its top left and a heart outline icon at its top right. Below are a black Promo Flag, the bold name Productname, a star rating of 3.5 (80) with three and a half orange stars, the text Categorie, Short description of the product, a green dot with Available now, the price 11.199,00 € with incl. VAT, an empty checkbox labeled Compare, and a round orange cart button at the bottom right._
 
 **Product Card — Product exploration**
 
@@ -152,8 +145,6 @@ See [Carousel](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075
 
 ![Avoid Swipe Conflicts](card/avoid-swipe-conflicts-57309-24474.png)
 
-_Figure: Two device frames with scrolling card lists, labeled Mobile and Tablet. On Mobile, a vertical card shows a purple placeholder image on top, then the heading Charging and energy management in the STIHL AP system, a truncated description, Metadata and three Flag tags, with the top of a second card cut off below. On Tablet, three horizontal cards stacked vertically each show the image at the left and the same heading, description, Metadata and Flag tags at the right._
-
 This section provides general touchscreen principles only.
 
 Additional guidance related to layouts, sizing, responsiveness, interactions, and card-specific behavior is documented throughout the following Card Foundations and component pages.
@@ -180,8 +171,6 @@ Used when a single card requires focused attention.
 
 ![Standalone](card/standalone-56949-32326.png)
 
-_Figure: Standalone layout shown in a wide desktop browser frame and a narrow mobile frame. In each, one single card with a purple placeholder image and grey placeholder bars for text, a button and tags is displayed on its own, centered on the desktop page and filling the width of the mobile page._
-
 #### Grid
 
 The primary layout for displaying multiple cards in a structured collection.
@@ -201,8 +190,6 @@ The primary layout for displaying multiple cards in a structured collection.
 
 ![Grid](card/grid-56949-32331.png)
 
-_Figure: Grid layout shown in a wide desktop browser frame and a narrow mobile frame. On desktop, cards with a purple placeholder image and grey placeholder bars are arranged in rows of four, with a second row partly cut off at the bottom. On mobile, one card is shown in a single column._
-
 #### Carousel
 
 Suitable for exploratory, inspirational, or promotional experiences.
@@ -216,8 +203,6 @@ Carousels support horizontal browsing and allow users to discover content withou
 - promotional collections
 
 ![Carousel](card/carousel-56949-32336.png)
-
-_Figure: Carousel layout shown in a wide desktop browser frame and a narrow mobile frame. On desktop, a row of four cards with purple placeholder images sits between a light disabled round previous arrow button at the left and a dark enabled round next arrow button at the right, with three pagination dots below, the first elongated as active. On mobile, one card is fully visible with the edge of the next card peeking in at the right, and three pagination dots below, the first active, and no arrow buttons._
 
 #### List
 
@@ -236,8 +221,6 @@ Suitable when additional horizontal space is available and higher information de
 - information-rich collections
 
 ![List](card/list-56949-32341.png)
-
-_Figure: List layout of the Card component in a desktop browser frame and a mobile frame. On desktop, cards are stacked as full-width rows, each with a square media area on the left, text lines and a content block in the middle, and a column of metadata and small tag placeholders on the right. On mobile, a single card stacks the media area on top, followed by text lines, a content block, and tag placeholders below._
 
 ## Sizing 1/3
 
@@ -259,8 +242,6 @@ Applies to all card variants unless stated otherwise.
 
 ![Card Width Behavior](card/card-width-behavior-57629-18929.png)
 
-_Figure: Card width behavior in two sections. Under "Vertical Orientation", a single card on its own spans the full width marked "Fill to container (standard) or User Defined (width)", and four cards placed alongside each other in a grid each span one column marked "Fill", together covering the "Container width". Under "Horizontal Orientation", a single card with media on the left and content on the right also fills the container or a user defined width, and a grid of two horizontal cards per row each marked "Fill" together spans the "Container width"._
-
 #### Card Height Behavior
 
 Applies to all card variants unless stated otherwise.
@@ -271,8 +252,6 @@ Applies to all card variants unless stated otherwise.
 - Here you can find more informatiom about [Figma Content Sizing](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=57309-23351).
 
 ![Card Height Behavior](card/card-height-behavior-57629-19271.png)
-
-_Figure: Card height behavior in two sections. Under "Vertical Orientation", the card on its own (Hug) is as tall as its content, marked "Hug to content"; the card on its own (Fill) has a "User Defined" height with a "Fill" gap between the text block and the footer; in a grid of four cards the row height is shared and the content of shorter cards is marked "Fill" to stretch. Under "Horizontal Orientation", the same applies: the card on its own (Hug) is "Hug to content", the card on its own (Fill) has a "User Defined" height with a "Fill" gap, and in a grid of two rows of two cards the content marked "Fill" stretches to the row height._
 
 ## Responsive Behavior
 
@@ -294,8 +273,6 @@ Orientation changes are determined by the available Card width and the defined s
 
 ![Orientation Changes](card/orientation-changes-57176-28915.png)
 
-_Figure: Row of six cards showing how a Link Card changes orientation as its width grows, with arrows labelled "bigger" and "smaller" between them and Figma component panels above showing the "content orientation" option switching between vertical, horizontal (with footer) and horizontal (without footer). The Link Card Vertical runs from "Minimum width: 134px" to "Maximum width: 719px"; the Link Card Horizontal with "Content Orientation: Vertical" runs from "Minimum width: 688px" to "Minimum width: 859px"; the Link Card Horizontal with "Content Orientation: Horizontal" runs from "Minimum width: 860px" to "Minimum width: 1435px". Each card shows a media area with a Promo Flag, the heading "Charging and energy management in the STIHL AP system", a description, metadata, flags and a Decorative Link, with the layout becoming wider and more spread out at each step._
-
 ## Content & Assets
 
 **Heading Styles**
@@ -304,13 +281,9 @@ The default heading style is Headline M. Other heading styles may be used when a
 
 ![Content & Assets](card/content-assets-66560-37174.png)
 
-_Figure: Four cards side by side that differ only in heading size, labelled "headline s", "headline m (default)", "headline l" and "headline xl". Each card has the heading "Charging and energy management in the STIHL AP system" above a description that starts "Benefit now from the expertise of our experts" and is truncated after three lines; the heading and card grow larger from left to right._
-
 **Don’t use uppercase, as it reduces readability and scannability.**
 
 ![Content & Assets](card/content-assets-66560-37239.png)
-
-_Figure: Don't example: a vertical selectable card with a round selection control in the top right of a photo of a technician working on an orange robotic mower, an orange "Our recommended service" flag, the heading "STIHL PRO SERVICING" set in uppercase, the description "Ensures safety compliance, preventive parts replacement, and thorough cleaning" and three "Flag" tags. It is wrong because the uppercase heading reduces readability and scannability._
 
 **Graphic Area Sizes**
 
@@ -327,8 +300,6 @@ Additional sizes may be introduced if required by specific use cases.
 
 ![Content & Assets](card/content-assets-66560-37291.png)
 
-_Figure: Two vertical link cards with a small purple graphic placeholder above the heading "Charging and energy management in the STIHL AP system" and a description starting "Benefit now from the expertise of our experts". Dashed guide lines and arrows mark the graphic area height as 32px on the left card and 48px on the right card; both graphic areas are square (1:1)._
-
 **Flag Elements**
 
 The predefined slot configurations include the following Flag areas:
@@ -340,8 +311,6 @@ The predefined slot configurations include the following Flag areas:
 For usage guidelines, limitations, and behavior, see the [Flag component documentation](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=19511-2443).
 
 ![Content & Assets](card/content-assets-66560-37472.png)
-
-_Figure: Action card shown in "Vertical Orientation" and "Horizontal Orientation", both with the heading "Seasonal Battery Tune-Up", the description "Our most popular service for longer life and reliable power." and a dark "Make an appointment" button. Callout 1 marks the "Promo Flag" in the top left corner of the media area, callout 2 marks the row of three "Flag" tags above the heading (Top Flags), and callout 3 marks the row of tags "Battery Health", "Maintenance" and "Seasonal" below the description (Bottom Flags)._
 
 **Image Aspect Ratio**
 
@@ -367,8 +336,6 @@ These ratios are optimized for common layout scenarios and visual balance. Custo
 
 ![Content & Assets](card/content-assets-66560-37612.png)
 
-_Figure: Cards with a media slot showing the available image aspect ratios. Under "Vertical Orientation" three cards with the image on top are labelled 16:9 (shortest image, most space for text), 4:3 (medium) and 3:4 (tallest image, least space for text). Under "Horizontal Orientation" three cards with the image on the left are labelled 3:4, 1:1 and 4:3, with the image getting wider from top to bottom. Every card shows the heading "Charging and energy management in the STIHL AP system", a description and two "Button" buttons, one filled and one outlined._
-
 **Text Overflow**
 
 As a general guideline:
@@ -384,13 +351,9 @@ Specific card variants or layouts may define different limits based on their con
 
 ![Content & Assets](card/content-assets-66560-37760.png)
 
-_Figure: Text overflow in action cards with an overlong placeholder title. Callout 1 marks a vertical card whose heading is cut off after three lines with an ellipsis ("This is an extremely long action card title designed to test line w..."), whose description also ends with an ellipsis, and whose metadata line ("Last updated 3 minutes ago • Generated automatically • Applies to all active users • Re...") is cut after two lines. Callout 2 marks a larger horizontal card showing the same text in full, without truncation. On the right, a "Figma Sidebar" panel "Type settings" has the "Max lines" field, set to 3, highlighted; both cards end with a "Continue with this Action" button._
-
 **Don’t mix different content structures within a group of related Cards.** Keep the same types of content in a consistent order and position to support scanning and comparison.
 
 ![Content & Assets](card/content-assets-66439-54667.png)
-
-_Figure: Don't example: five vertical link cards in a row, all with the heading "Charging and energy management in the STIHL AP system", but with inconsistent content. Cards 1, 3 and 5 have a media area with a Promo Flag, and cards 2 and 4 have only a small graphic placeholder; descriptions, "Metadata" text and "Flag" tags appear in different combinations and positions from card to card. It is wrong because related cards should keep the same types of content in the same order and position, which makes scanning and comparison hard here._
 
 ## Surfaces 1/2
 
@@ -404,8 +367,6 @@ The card container displays an outline. Recommended for most layouts, as it inte
 
 ![Outlined (default)](card/outlined-default-57166-24569.png)
 
-_Figure: Outlined (default) Card shown as a vertical link card and a horizontal link card, each with an outlined container, a media area with a "Promo Flag", a small graphic placeholder, the heading "Charging and energy management in the STIHL AP system", a truncated description, "Metadata" and three "Flag" tags. A purple circle on the bottom right corner of each card magnifies the thin outline of the container._
-
 #### Elevated
 
 The card container displays a shadow. May be used to visually highlight specific cards or increase separation from the background.
@@ -413,8 +374,6 @@ The card container displays a shadow. May be used to visually highlight specific
 Elevation **is not** an indicator of interactivity.
 
 ![Elevated](card/elevated-57166-24630.png)
-
-_Figure: Elevated Card shown as a vertical link card and a horizontal link card, each with a drop shadow instead of an outline, a media area with a "Promo Flag", a small graphic placeholder, the heading "Charging and energy management in the STIHL AP system", a truncated description, "Metadata" and three "Flag" tags. A purple circle on the bottom right corner of each card magnifies the soft shadow of the container._
 
 ## Surfaces 2/2
 
@@ -430,15 +389,11 @@ By default, cards should be placed on background-color / primary.
 
 ![Primary Background](card/primary-background-57309-21214.png)
 
-_Figure: Cards on the primary (white) background in two panels. Under "Vertical Orientation" eight vertical cards sit in a grid of two rows of four, each with a media area on top, the heading "Charging and energy management in the STIHL AP system", a truncated description and three "Flag" tags. Under "Horizontal Orientation" four horizontal cards are stacked in a list, each with the media area on the left and heading, description, "Metadata" and "Flag" tags on the right, and a fifth card is cut off at the bottom._
-
 #### Secondary Background
 
 background-color / secondary may be used to increase visual separation between cards and surrounding content.
 
 ![Secondary Background](card/secondary-background-57309-22319.png)
-
-_Figure: Cards on the secondary (light grey) background in two panels. Under "Vertical Orientation" eight vertical cards sit in a grid of two rows of four, each with a media area, the heading "Charging and energy management in the STIHL AP system", a truncated description and three "Flag" tags. Under "Horizontal Orientation" four horizontal cards are stacked in a list with the media area on the left and heading, description, "Metadata" and "Flag" tags on the right, and a fifth card is cut off at the bottom; the white cards stand out clearly from the grey surface._
 
 ## Layout 2/3
 
@@ -464,8 +419,6 @@ See [Responsive behavior](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?no
 
 ![Orientation](card/orientation-66560-35291.png)
 
-_Figure: Slot layout of the two Card orientations as colored blocks. Callout 1, "Vertical Orientation (Default)" (Figma component "xx-card-vertical"), stacks the "Media Slot" on top, then the "Header Slot", the "Footer Slot" and a full-width "Supplementary Slot" at the bottom. Callout 2, "Horizontal Orientation" (Figma component "xx-card-horizontal"), places the "Media Slot" on the left, the "Header Slot" above the "Footer Slot" on the right, and the "Supplementary Slot" spanning the full width below._
-
 **Horizontal Orientation Variants**
 
 The horizontal orientation supports two layout variants.
@@ -485,8 +438,6 @@ The horizontal orientation supports two layout variants.
 - Supplementary Slot placed below
 
 ![Orientation](card/orientation-66560-35321.png)
-
-_Figure: Two layouts of the horizontal Card as colored slot blocks, each next to a Figma Component Panel with the options "padding", "alignment" (hug) and "content orientation" (horizontal or vertical). Callout 1, "Vertical Content": the "Media Slot" is on the left, the "Header Slot" and "Footer Slot" are stacked on the right, and the "Supplementary Slot" runs along the bottom. Callout 2, "Horizontal Content": the "Media Slot", "Header Slot" and "Footer Slot" sit side by side with the "Supplementary Slot" below, and the Header Slot spans "2/3" and the Footer Slot "1/3" of the content width._
 
 ## Sizing 2/3
 
@@ -512,8 +463,6 @@ The card height is determined by its content.
 
 ![Figma: Content Sizing](card/figma-content-sizing-57309-23431.png)
 
-_Figure: Card Content Sizing "hug" shown as colored blocks for "Vertical Orientation" (two cards) and "Horizontal Orientation" (two cards), each with a "Media Area", a "Header" and a "Footer" placed directly below it. The cards have different heights because the height follows the content (the Header block is taller in one card than in the other), with no space stretched between Header and Footer. On the right, the "Figma Component Panel" shows the "content sizing" dropdown with "hug" checked and "fill" as the other option, with "padding" set to medium._
-
 **Fill**
 
 The card stretches to fill the available vertical space defined by its container.
@@ -530,8 +479,6 @@ The card stretches to fill the available vertical space defined by its container
 
 ![Figma: Content Sizing](card/figma-content-sizing-57309-23770.png)
 
-_Figure: Card Content Sizing "fill" shown as colored blocks for "Vertical Orientation" (two cards of equal height) and "Horizontal Orientation" (two cards), each with a "Media Area", a "Header" anchored to the top and a "Footer" anchored to the bottom. Purple double-headed arrows labelled "Stretch" mark the empty space between Header and Footer, which grows so that the card fills the available height. On the right, the "Figma Component Panel" shows the "content sizing" dropdown with "fill" checked and "hug" as the other option, with "padding" set to medium._
-
 ## Layout 3/3
 
 ### Padding
@@ -546,8 +493,6 @@ Individual Card types may restrict the available padding options when a consiste
 Component-specific restrictions are documented on the respective Card page.
 
 ![Padding](card/padding-66560-36325.png)
-
-_Figure: Card padding options, each with a vertical and a horizontal card containing the heading "Energy Management", a description, two "Button" buttons and an "Accordion copy" row, with the padded content area outlined in purple. Callout 1, "Medium (default)": the padding below the buttons is marked as 24px in the vertical card and 32px in the horizontal card. Callout 2, "Small": the padding below the buttons is marked as 16px in both the vertical and the horizontal card._
 
 ## Sizing 3/3
 
@@ -568,8 +513,6 @@ Size constraints can inform responsive behavior, while the rules for orientation
 
 ![Vertical Orientation](card/vertical-orientation-66680-42184.png)
 
-_Figure: Vertical Orientation of the Card at its width limits. A narrow card with a media area, the truncated heading "Charging and energy managem..." and a "Button" is marked "Min. width: 134px" by a dashed measurement line below it. A much wider card with a large media area, the heading "Charging and energy management in the STIHL AP system", a description, two "Button" buttons and an "Accordion copy" row is marked "Max. width: 719px"._
-
 #### Horizontal Orientation — Content Vertical
 
 (Media left, content stacked)
@@ -581,8 +524,6 @@ _Figure: Vertical Orientation of the Card at its width limits. A narrow card wit
 
 ![Horizontal Orientation — Content Vertical](card/horizontal-orientation-content-vertical-66680-42207.png)
 
-_Figure: Horizontal Orientation with Content Vertical of the Card at its width limits. A small card with the media area on the left, the heading "Management" and a "Button" is marked "Min. width: 292px" by a dashed measurement line below it. A much wider card with the media area on the left, the heading "Charging and energy management in the STIHL AP system", a description, two "Button" buttons and an "Accordion copy" row below is marked "Max. width: 1435px"._
-
 #### Horizontal Orientation — Content Horizontal
 
 (Media, Header, and Footer aligned horizontally)
@@ -593,8 +534,6 @@ _Figure: Horizontal Orientation with Content Vertical of the Card at its width l
 > **Important:** The minimum width should only be used for minimal card variants with up to three content elements. Content-dependent rules (supported elements and minimum combinations) are defined in [Amount of Elements](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=47366-8357).
 
 ![Horizontal Orientation — Content Horizontal](card/horizontal-orientation-content-horizontal-66680-42230.png)
-
-_Figure: Two horizontal cards with horizontal content ("Horizontal Orientation: Content Horizontal"). The upper card is the minimal variant with the heading "Charging and energy management in the STIHL AP system" and one Button at the right, with a dimension line labelled "Min. width: 450px". The lower card is the widest variant with an image at the left, heading and description in the middle, "Metadata" above two Buttons (one filled, one outlined) at the right, and a full-width "Accordion copy" row with a down chevron below, with a dimension line labelled "Max. width: 1435px"._
 
 ## Link Card
 
@@ -734,8 +673,6 @@ Contribute to improving this component by sharing your feedback, asking question
 
 ![Anatomy](card/anatomy-44431-13650.png)
 
-_Figure: Anatomy of the Card in "Vertical Orientation" and "Horizontal Orientation", each as a colour-coded schematic and as a filled example. Callout 1 marks the card container, 2 the Media Area (2a "Promo Flag" in the top left corner, 2b media content), 3 the Header (3a graphic, 3b heading, 3c description, 3d chevron icon at the right end of the heading) and 4 the Footer (4a "Metadata", 4b three "Flag" tags, 4c "Decorative Link" with chevron). In the vertical card the Media Area sits on top with Header and Footer below it; in the horizontal card the Media Area sits at the left with Header and Footer stacked at the right._
-
 ### Layout
 
 **Orientation**
@@ -750,8 +687,6 @@ The Footer can be toggled off when it is not required.
 
 ![Layout](card/layout-44431-13753.png)
 
-_Figure: Vertical Orientation layout of the Link Card as a schematic: a "Media Area" on top, then a "Header" block and a "Footer" block stacked below it inside the card. Next to it a "Figma Component Panel" shows the component name "link-card-vertical" from "Core Components"._
-
 **Horizontal Orientation Variants**
 
 Link Cards use fixed content areas and support the following configurations:
@@ -763,8 +698,6 @@ Link Cards use fixed content areas and support the following configurations:
 > **Info:** In code the behavior can be achieved by using [container queries](https://main--63440bbb95889041542a5ba3.chromatic.com/?path=/docs/templates-cards-link-card-responsive--documentation).
 
 ![Layout](card/layout-44898-28733.png)
-
-_Figure: Three horizontal Link Card layouts, each with a "Media Area" at the left and a Figma Component Panel at the right showing the selected "content orientation" option. Callout 1, "Content orientation: Vertical": Header and Footer are stacked vertically to the right of the Media Area. Callout 2, "Content orientation: Horizontal (with Footer)": Header ("Header: 2/3") and Footer ("Footer: 1/3") sit side by side. Callout 3, "Content orientation: Horizontal (without Footer)": only the Header, spanning the full content area. The panel lists the options "vertical", "horizontal (with footer)" and "horizontal (without footer)", with the matching one checked in each row, and "alignment" set to "hug"._
 
 ### Size Constraints
 
@@ -799,8 +732,6 @@ A Link Card should not exceed the following elements:
 
 ![Maximum Number of Elements](card/maximum-number-of-elements-44615-15227.png)
 
-_Figure: Link Cards with the maximum number of elements, in "Vertical Orientation" and "Horizontal Orientation". Both show a "Promo Flag" on the media area, a graphic area, the heading "Charging and energy management in the STIHL AP system", a description and "Metadata". The vertical card additionally shows six "Flag" tags and a "Decorative Link" with chevron, the horizontal card shows three "Flag" tags._
-
 #### Minimum 2 Elements required
 
 A Link Card must contain at least two elements:
@@ -811,8 +742,6 @@ A Link Card must contain at least two elements:
 > **Accessibility note:** The Heading is mandatory, as it serves as the accessible label for screen readers. All other elements are optional.
 
 ![Minimum 2 Elements required](card/minimum-2-elements-required-44964-12860.png)
-
-_Figure: Eight Link Card examples, each combining the required heading with exactly one other element. Labels: "Heading + Media Area" (shown as a vertical card with image on top and as a horizontal card with image at the left), "Heading + Graphic Area" (small graphic above the heading), "Heading + Description", "Heading + Heading Icon" (short heading with chevron at the right), "Heading + Metadata" (date "Jan 13, 2024"), "Heading + Flags" (tags "Product information", "Flag", "Flag") and "Heading + Decorative Link" ("Decorative Link" with chevron)._
 
 ### Elements
 
@@ -840,8 +769,6 @@ For shared usage guidelines, limitations, and behavior, see [Foundations: Flag E
 
 ![Elements](card/elements-54975-18248.png)
 
-_Figure: Link Card flag areas in "Vertical Orientation" and "Horizontal Orientation". In both cards callout 1 outlines the "Promo Flag" in the top left corner of the media area and callout 2 outlines the bottom flags, three "Flag" tags below "Metadata" at the bottom of the content area._
-
 **Heading Icon**
 
 A Heading Icon (chevron) may be displayed to indicate navigation.
@@ -854,8 +781,6 @@ Use only in cards with:
 Intended for short headings in cards leading to i.e. categories or overview pages.
 
 ![Elements](card/elements-48813-9929.png)
-
-_Figure: Link Cards with a chevron heading icon at the right end of the heading. Callout 1 points to a card with heading only ("Energy management"). Callout 2 points to two cards with heading and image, a vertical card with the image above and a horizontal card with the image at the left, both with the heading "Energy management ressources"._
 
 **Decorative Link**
 
@@ -875,8 +800,6 @@ The Decorative Link is available in two style variants: **Ghost** and **Filled**
 
 ![Elements](card/elements-44961-12404.png)
 
-_Figure: Matrix of the Decorative Link styles. Columns are "icon: none", "icon: left" and "icon: right"; rows are "filled medium", "filled small", "ghost medium" and "ghost small". Filled variants are dark buttons with white "Decorative Link" text, ghost variants are plain dark text, and the icon is a chevron before or after the text. Ghost variants exist only with an icon, the "icon: none" cells for "ghost medium" and "ghost small" are empty._
-
 ## Behavior & Usage
 
 ### Interactivity
@@ -892,8 +815,6 @@ Link Cards do not support a disabled state. If navigation is unavailable, do not
 Link Cards support both **Outlined** and **Elevated** surface variants. Surface variants only affect the visual appearance of the card and do not change its interaction behavior or available states.
 
 ![Interactivity](card/interactivity-44431-13715.png)
-
-_Figure: Link Card interaction states in "Vertical Orientation" and "Horizontal Orientation". Columns are "enabled", "hover / pressed" and "focus", rows are "outlined" and "elevated". Each card has a "Promo Flag", image, graphic, heading, description, "Metadata" and three "Flag" tags. Enabled cards show a thin border (outlined) or a soft shadow (elevated), hover / pressed cards show a pointer cursor and a slightly stronger shadow, and focus cards have a dark focus outline around the whole card._
 
 ### Usage in Context
 
@@ -925,8 +846,6 @@ The Heading is **mandatory** for every Link Card. It provides the accessible nam
 
 ![Heading = Accessible Label](card/heading-accessible-label-44615-15160.png)
 
-_Figure: A single vertical Link Card with text only: the bold heading "Charging and energy management in the STIHL AP system" followed by the truncated description "Benefit now from the expertise of our experts - because you deserve advice and service just as much as high-perfor...". The heading is the accessible label of the card._
-
 ### Interaction Principle
 
 A Link Card represents a single, primary navigation action. The entire card links to one destination.
@@ -954,8 +873,6 @@ The Decorative Link is purely visual and is not an interactive element. The enti
 
 ![Interaction Principle](card/interaction-principle-44615-15179.png)
 
-_Figure: Link Cards in "Vertical Orientation" and "Horizontal Orientation", each with a "Promo Flag" on the media area, heading "Charging and energy management in the STIHL AP system", description, "Metadata", three "Flag" tags and a "Decorative Link" with chevron. The vertical card is shown with a raised shadow and a hand cursor near the bottom right, and the horizontal card with a hand cursor inside its content area, indicating that the whole card is clickable._
-
 ### Keyboard Navigation
 
 Link Cards must be fully operable using a keyboard.
@@ -968,8 +885,6 @@ Link Cards must be fully operable using a keyboard.
 
 ![Keyboard Navigation](card/keyboard-navigation-56651-18034.png)
 
-_Figure: Keyboard focus on Link Cards in "Vertical Orientation" and "Horizontal Orientation". In each orientation an unfocused card on the left is followed by a curved arrow to the same card on the right, which has a dark focus outline around the whole card, showing that the entire card is one focusable element. Each card contains a "Promo Flag", image, heading, description, "Metadata", three "Flag" tags and a "Decorative Link"._
-
 ## Examples
 
 > The use case examples shown feature the new Link Card concept and do not reflect the current state of the product.
@@ -980,15 +895,11 @@ A grid of Link Cards used to surface editorial articles and navigate to individu
 
 ![Corporate STIHL Journal](card/corporate-stihl-journal-44615-15304.png)
 
-_Figure: Page example from the Corporate STIHL Journal: a header with the STIHL logo, a "Search Site" field, "Contact" and "English" at the right, and a navigation bar with "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press". Below is a grid of vertical Link Cards with photos: a wide card "Interview with Dr Michael Prochaska" with tags "People and Stories" and "Interview", two cards "One lab for all" with tags "Backstage" and "Background Story", and a second row of four cards titled "Charging and energy management in the STIHL AP", cut off at the bottom._
-
 ### STIHL Career — Job Listings
 
 A list of Link Cards presenting job openings where each card links to the respective job detail page.
 
 ![STIHL Career — Job Listings](card/stihl-career-job-listings-44974-29810.png)
-
-_Figure: Page example from STIHL Career with the same header and navigation as the journal page and the title "STELLENANGEBOTE". Below is a list of four full-width horizontal Link Cards without images, each with a job title at the left and three tags with icons at the right: "Praktikum Group Compliance Management" ("befristet", "Waiblingen", "Forschung & Entwicklung"), "Abschlussarbeit Datengetriebene Analyse und KI-gestützte Bewertung von Prüfstands-Messdaten" ("Auf Anfrage", "Waiblingen", "Forschung & Entwicklung"), "Praktikum Forschung Werkstofftechnik - Chemielabor" ("befristet", "Dieburg", "Marketing & Vertrieb PR") and "Praktikum Optimieren von physikalischen Modellen für Lithium-Ionen-Zellen" ("befristet", "Dieburg", "Marketing & Vertrieb PR")._
 
 ## Action Card
 
@@ -1138,8 +1049,6 @@ In Figma, each card variant is delivered pre-filled with recommended content str
 
 ![Anatomy](card/anatomy-56725-21257.png)
 
-_Figure: Anatomy of the Action Card in "Vertical Orientation" and "Horizontal Orientation", each as a schematic of "Slots" and a filled "Slots content" example. Callout 1 marks the card container, 2 the Media Slot (2a "Promo Flag", 2b media), 3 the Header Slot (3a three "Flag" tags, 3b graphic, 3c heading, 3d description), 4 the Footer Slot (4a "Metadata", 4b three "Flag" tags, 4c two "Button" elements, one filled and one outlined) and 5 the Supplementary Slot (5a "Accordion copy"). In the vertical card the slots stack top to bottom; in the horizontal card the Media Slot is at the left, Header and Footer Slots are stacked at the right and the Supplementary Slot spans the full width at the bottom._
-
 ### Layout
 
 Action Cards follow the shared Layout guidelines.
@@ -1170,8 +1079,6 @@ However, avoid overcrowding the card to ensure it remains scannable, easy to und
 
 ![Maximum Number of Elements](card/maximum-number-of-elements-47366-8361.png)
 
-_Figure: Action Cards filled with many elements, in "Vertical Orientation" and "Horizontal Orientation". Both show a "Promo Flag" on the media area, a graphic, the heading "Charging and energy management in the STIHL AP system", a description, "Metadata", three "Flag" tags, two "Button" elements (one filled, one outlined) and an "Accordion copy" row with a down chevron at the bottom._
-
 #### Minimum Number of Elements
 
 An Action Card must contain at least two elements:
@@ -1182,8 +1089,6 @@ An Action Card must contain at least two elements:
 > **Accessibility note:** The Heading is mandatory, as it serves as the accessible label for screen readers. All other elements are optional.
 
 ![Minimum Number of Elements](card/minimum-number-of-elements-47366-8368.png)
-
-_Figure: A minimal Action Card with only two elements: the heading "Charging and energy management in the STIHL AP system" and one filled button labelled "Button text" below it._
 
 ### Slot Elements
 
@@ -1220,8 +1125,6 @@ This configuration allows flexible layouts while giving designers control over b
 
 ![Slot Elements](card/slot-elements-48944-13201.png)
 
-_Figure: Button group layouts of the Action Card footer in two groups. "Non-stretch (default)": "vertical card: wrap, two buttons" shows two buttons side by side, "vertical card: wrap, two buttons (long copy)" shows "Button long text" and "Button text" wrapped onto two lines, "vertical card: wrap, one button" shows one button, and "horizontal card: wrap, two buttons" shows two buttons side by side; all buttons keep their intrinsic width. "Stretch": "vertical card: stretch, horizontal, two buttons" and "horizontal card: stretch, horizontal, two buttons" show two buttons sharing the full width side by side, "vertical card: stretch, vertical, two buttons" shows two full-width buttons stacked, and "vertical card: stretch, horizontal, one button" shows one full-width button._
-
 **Accordion**
 
 The **Supplementary Slot** fill pattern includes the Accordion component.
@@ -1231,8 +1134,6 @@ When expanded, the Action Card container grows vertically to accommodate the Acc
 If the main focus is expanding/collapsing information → use an **Expandable Card (out of scope)**
 
 ![Slot Elements](card/slot-elements-48944-13226.png)
-
-_Figure: Accordion in the Supplementary Slot of the Action Card, collapsed and expanded, in "Vertical Orientation" and "Horizontal Orientation". Each pair shows a card with image, heading "Charging and energy management in the STIHL AP system", description and two buttons ("Button text" and "Button" in the vertical card, two "Button" in the horizontal card) above a collapsed "Accordion copy" row with a down chevron. A purple arrow leads to the same card with the accordion open, showing an up chevron and lorem ipsum text, which makes the whole card grow taller._
 
 ### Custom Slot Content
 
@@ -1253,8 +1154,6 @@ This allows designers to incorporate custom designs for use cases not covered by
 
 ![Custom Slot Content](card/custom-slot-content-57292-24205.png)
 
-_Figure: Two Action Card variants, "Vertical Orientation" and "Horizontal Orientation", each with flags at the top, a graphic area, the heading "Charging and energy management in the STIHL AP system" and the description "Benefit now from the expertise of our experts - because you deserve advice and service just as much as high-performance appliances". Both use a supplementary slot, a media slot, medium padding and content sizing set to hug, and their slots are pre-filled with component instances that can be swapped for other components._
-
 ## Behavior & Usage
 
 ### Interactivity
@@ -1262,8 +1161,6 @@ _Figure: Two Action Card variants, "Vertical Orientation" and "Horizontal Orient
 **Default behavior: non-interactive** By default, Action Cards are not interactive. Interaction occurs only through internal elements (e.g. buttons or accordions). The card container itself does not respond to hover, press, or focus states. For certain pattern a full card link can be added (i.e. for Product Cards).
 
 ![Interactivity](card/interactivity-49138-47624.png)
-
-_Figure: Two non-interactive Action Cards, "action-card-vertical" and "action-card-horizontal", both with a supplementary slot, media slot, medium padding and content sizing set to hug. Each shows the heading "Charging and energy management in the STIHL AP system", a description, a "Button" and an "Accordion copy", so interaction happens only through these inner elements and not through the card container._
 
 ### Usage in Context
 
@@ -1295,8 +1192,6 @@ The Heading is **mandatory** for every Action Card. It identifies the Card and p
 
 ![Heading = Accessible Label](card/heading-accessible-label-47366-8349.png)
 
-_Figure: An "action-card-vertical" with a media slot at the top, medium padding and content sizing set to hug. The mandatory heading, marked as the Accessible Label, reads "Charging and energy management in the STIHL AP system", followed by descriptive text and a button labeled "Continue with this Action". The heading identifies the card and gives context for its actions._
-
 ### Keyboard Navigation
 
 Action Cards must be fully operable using a keyboard.
@@ -1308,8 +1203,6 @@ Action Cards must be fully operable using a keyboard.
 
 ![Keyboard Navigation](card/keyboard-navigation-56821-19622.png)
 
-_Figure: An "action-card-vertical" with a supplementary slot, media slot, medium padding and content sizing set to hug, containing the title "Charging and energy management in the STIHL AP system", a description, two buttons labeled "Button" and an accordion labeled "Accordion copy". It illustrates keyboard navigation: each interactive element is independently focusable in visual reading order, while the card container itself is not focusable._
-
 ## Examples
 
 > The use case examples shown feature the new Action Card concept and do not reflect the current state of the product.
@@ -1317,8 +1210,6 @@ _Figure: An "action-card-vertical" with a supplementary slot, media slot, medium
 ### My STIHL Website Product Details Page
 
 ![My STIHL Website Product Details Page](card/my-stihl-website-product-details-page-54975-19134.png)
-
-_Figure: A My STIHL website product details page using cards. Three product price cards show "Available now", "In stock within 2-3 weeks" and "Out of stock", each with a price and an orange arrow button. Below, a service appointment card has a photo of a technician, a description, a next service date and the buttons "Make an appointment" and "Set or change reminder", next to a list of service protocols with PDF icons, titles and creation dates._
 
 ## Selectable Card
 
@@ -1370,15 +1261,9 @@ Selectable Card – Control type: Checkbox
 
 ![Selectable Card](card/selectable-card-64762-37015.png)
 
-_Figure: Overview of Selectable Card layouts in the enabled, unselected, valid state: with and without a media slot, content sizing hug and fill, medium and small padding, and the two control types checkbox and radio. Each card carries a footer slot and example content such as a "Promo Flag" and the heading "Charging and energy management in the STIHL AP system". The whole card is the interaction target and contains no buttons or accordions._
-
 ![Selectable Card](card/selectable-card-64762-37030.png)
 
-_Figure: Overview of the "Selectable Card Horizontal" component in different configurations: vertical and horizontal content orientation with footer, medium and small padding, content sizing hug and fill, and control types checkbox and radio. Each card contains a media slot, a promo flag, a title, a description, metadata and flags._
-
 ![Selectable Card](card/selectable-card-64762-37057.png)
-
-_Figure: Building blocks and state matrix of the Selectable Card. The top shows the card-surface (unselected and selected), the header slot, the footer slot with metadata flags, and the graphic area, followed by media slot samples with aspect ratios 16:9, 4:3 and 1:1 for vertical and 4:3, 1:1 and 3:4 for horizontal, each with a Promo Flag. Below, the vertical and horizontal card structures are shown for control radio and checkbox in the states enabled, hover, focus, disabled, invalid, hover invalid, focus invalid and the selected variants of each, with the heading "Charging and energy management in the STIHL AP system", a description, metadata and flags._
 
 ### Further guidelines
 
@@ -1435,8 +1320,6 @@ Available content may vary depending on the use case, while the Control and Head
 
 ![Anatomy](card/anatomy-66439-55402.png)
 
-_Figure: Anatomy of the Selectable Card in vertical and horizontal orientation with a checkbox control, hug content sizing, medium padding and a media slot. Callout 1 marks the Card Container, 2 the Control Indicator (radio button or checkbox), 3 the Media Slot, 4 the Header Slot and 5 the Footer Slot. The Control and the Heading are always required._
-
 #### Don’t modify Figma properties labeled “⛔️ Internal (do not modify)
 
 These properties are exposed by nested instances and are required for the component to work correctly.
@@ -1444,8 +1327,6 @@ These properties are exposed by nested instances and are required for the compon
 Use the corresponding configurable properties provided on the main component instead.
 
 ![Don’t modify Figma properties labeled “⛔️ Internal (do not modify)](card/don-t-modify-figma-properties-labeled-internal-do-not-modify-67169-48192.png)
-
-_Figure: Don't: the Figma property panel of a Selectable Card instance (selectable-card-xx) showing configurable properties such as control type, content sizing, padding and media slot, together with properties labeled "⛔️ Internal (do not modify)". Those internal properties are exposed by nested instances and must not be changed; use the configurable properties of the main component instead._
 
 ### Layout
 
@@ -1466,8 +1347,6 @@ The shared minimum width defined in [Foundations: Size Constraints](https://www.
 See [Selectable Card Group: Responsive Behavior](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=66439-54745) for group-specific responsive behavior.
 
 ![Sizing & Constraints](card/sizing-constraints-66439-55734.png)
-
-_Figure: Two vertical Selectable Cards, one with a media slot and one without. The vertical card with a media slot has a default minimum width of 186 px, while the global minimum width of 134 px applies to cards without an image. The reduced minimum width should only be used for cards without images so the selection control does not cover too much of the image._
 
 ### Resizing Behavior
 
@@ -1493,13 +1372,9 @@ The Control and Heading are always present. The additional element provides the 
 
 ![Minimum Number of Elements](card/minimum-number-of-elements-66439-55199.png)
 
-_Figure: Two vertical Selectable Cards showing the minimum number of elements. Callout 1 points at the checkbox control, 2 at the heading and 3 at the additional element, which is a description text in the first card and an image in the second. A Selectable Card needs a control, a heading and at least one additional element that gives context._
-
 **Don’t use a Selectable Card when options only require a Heading. Use standard Radio Buttons or Checkboxes instead.**
 
 ![Minimum Number of Elements](card/minimum-number-of-elements-66439-55209.png)
-
-_Figure: Don't: using a Selectable Card with a checkbox when an option only needs a heading. The recommended alternative is a standard Radio Button labeled "Radio Label", annotated "use a radio button instead"._
 
 #### Additional Content
 
@@ -1517,15 +1392,11 @@ There is no defined maximum number of elements. Avoid adding content that does n
 
 ![Additional Content](card/additional-content-66439-55219.png)
 
-_Figure: A vertical Selectable Card with checkbox control and medium padding, annotated with five callouts for additional content: 1 the content area with title and description, 2 the media slot with an image placeholder, 3 a promo flag in the top right corner, 4 the title and description text, and 5 the metadata section at the bottom with flags._
-
 **Do use a consistent content structure across Selectable Cards within the same group where possible.**
 
 Similar types of information should be presented in the same position and order to support scanning and comparison.
 
 ![Additional Content](card/additional-content-66439-55226.png)
-
-_Figure: Do: three vertical Selectable Cards with checkbox control, medium padding and a media slot, placed side by side. Each uses the same content structure of title, description and price note, and the first card carries the label "Our recommended service". Consistent structure and positions support scanning and comparison within the group._
 
 ### Heading
 
@@ -1537,8 +1408,6 @@ See [Foundations: Heading](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?n
 
 ![Heading](card/heading-66439-55239.png)
 
-_Figure: Three vertical Selectable Cards with checkbox control, hug content sizing, medium padding and a media slot, with the headings "Pickup", "Delivery" and "Shipping". Supporting texts include "Ready in: 2 hours", "Free", "No dealer available", "Arrives by: Thu, May 24" and "Shipping: $50", and the first card has a bold border showing it is selected. The heading identifies each option._
-
 ### Description
 
 The Description provides optional supporting information that helps users understand, distinguish, or evaluate the selectable option.
@@ -1546,8 +1415,6 @@ The Description provides optional supporting information that helps users unders
 Keep descriptions concise and focused on information that is relevant to the selection decision. Avoid repeating information already communicated by the Heading or adding details that are not necessary to evaluate the option.
 
 ![Description](card/description-66439-55263.png)
-
-_Figure: Two Selectable Cards, one vertical and one horizontal, each with a checkbox control, a promo flag, the heading "Charging and energy management in the STIHL AP system", a description, metadata and three flags. Both use hug content sizing and medium padding, and the horizontal card additionally has vertical content orientation._
 
 ### Media & Graphic Content
 
@@ -1565,8 +1432,6 @@ Images follow the shared Card image proportions and resizing behavior. See [Foun
 
 ![Image](card/image-66439-55302.png)
 
-_Figure: A vertical Selectable Card Group labeled "sägen und schneiden (6)" with four cards, each with an image, a title, a description and a radio button as control. All cards in the group use images, following the shared card image proportions, which keeps the group consistent and comparable._
-
 ### Interactive Content
 
 Selection must remain the sole interaction within a Selectable Card. The Control represents the Card itself and can be a Radio Button or Checkbox, depending on the Group’s control type.
@@ -1581,8 +1446,6 @@ When a Card contains additional actions and users need to independently select a
 
 ![Interactive Content](card/interactive-content-66439-55376.png)
 
-_Figure: Don't: a card-surface (outlined, enabled) containing a Switch labeled "Label", because a Switch is a different interaction pattern and must not replace a selection control. The correct usage is a selectable-card-vertical with a radio button or checkbox, with a 16:9 media slot and a header slot with heading and description, and an action card with a checkbox labeled "Checkbox Label" and a card-button-group._
-
 ## Behavior & Usage
 
 ### Interactivity
@@ -1594,8 +1457,6 @@ The Card’s selection behavior is determined by the control type and configurat
 For Radio and Checkbox selection rules, see [Selectable Card Group: Control Type](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=66439-54684).
 
 ![Interactivity](card/interactivity-66439-55915.png)
-
-_Figure: Two vertical Selectable Cards, one with a radio control and one with a checkbox control, each with a "Promo Flag", an image placeholder, the title "Charging and energy management in the STIHL AP system", a description starting "Benefit now from the expertise of our experts" and a "Metadata" section with flags. Both use medium padding and hug content sizing with a pointer cursor, showing that the entire card is a single selection target._
 
 ### States
 
@@ -1633,8 +1494,6 @@ Selectable Cards communicate both their current interaction state and selection 
 
 ![States](card/states-66439-55932.png)
 
-_Figure: Grid of the vertical selectable Card with checkbox, media area and "Promo Flag", in three blocks of five state columns, each block with an "outlined" row and an "elevated" row. Block 1: "enabled" (empty checkbox, thin border), "hover / pressed" (grey checkbox, slight shadow), "focus" (extra dark focus outline around the card, checkbox with inner frame), "Disabled" (faded purple media and greyed text) and "enabled + invalid" (red border and red checkbox outline). Block 2: "hover / pressed + invalid", "focus + invalid" (dark focus outline plus red border), "selected + enabled" (thick dark border, checked orange checkmark), "selected + hover / pressed" and "selected + focus" (extra focus outline; title "Optimizing Charging and Energy Management in the STIHL AP System"). Block 3: "selected + disabled" (faded, grey border, grey checkmark), a second column labelled "focus + invalid", "selected + enabled + invalid", "selected + hover / p. + invalid" and "selected + focus + invalid" (checked, red border). Every card shows the heading "Charging and energy management in the STIHL AP system", a truncated description, "Metadata" and three "Flag" tags unless noted._
-
 ### Usage in Context
 
 Selectable Cards are used as part of a Selectable Card Group and should not be used as standalone elements.
@@ -1660,8 +1519,6 @@ The Card presentation and Card-level interaction target must not change or repla
 
 ![Semantics](card/semantics-66439-55846.png)
 
-_Figure: Two text-only selectable Cards, each with the heading "Charging and energy management in the STIHL AP system", a truncated description and an unselected control in the top right corner, mapped to their native control. Under "Radio", the round control on the Card is circled in purple with an arrow to a standalone "Radio Button" with the label "Radio Label". Under "Checkbox", the square control is circled with an arrow to a standalone "Checkbox" with the label "Checkbox Label"._
-
 ### Accessible Name
 
 Each Selectable Card must have an accessible name that clearly identifies the selectable option.
@@ -1676,8 +1533,6 @@ Group-level labeling is defined separately. See [Selectable Card Group: Legend](
 
 ![Accessible Name](card/accessible-name-66439-55867.png)
 
-_Figure: Row of three vertical selectable Cards with photos and a round radio control at the top right, each with a heading, description and a "Price on request" tag. "STIHL Pro Servicing" has the orange flag "Our recommended service" and the description "Ensures safety compliance, preventive parts replacement, and thorough cleaning". "STIHL Servicing" is selected (thick dark border, filled orange radio) with "Includes checking device functionality, replacing parts, and cleaning". "STIHL Check" has "A fundamental diagnostic check to ensure that all Stihl tools are functioning optimally." The bold headings are the accessible names that distinguish the options._
-
 ### Focus
 
 Selectable Cards must provide a clearly visible focus indicator when they receive keyboard focus.
@@ -1690,8 +1545,6 @@ Focus must remain visible across all Card states, including when the Card is sel
 
 ![Visible Focus](card/visible-focus-66439-55879.png)
 
-_Figure: Vertical selectable Card with a checkbox control in focus state, labelled "Focus" in purple. A dark focus outline surrounds the whole Card, not only the control. The Card has a photo of a technician working on a chainsaw with an empty checkbox in the top right corner, the title "STIHL Check", the text "A fundamental diagnostic check to ensure that all Stihl tools are functioning optimally." and a "Price on request" tag._
-
 #### Focus vs. Selected
 
 Focus and selection communicate different states and must remain visually distinguishable. A selected Card may also receive focus, but the selected styling must not replace or obscure the focus indicator.
@@ -1700,8 +1553,6 @@ Keyboard navigation and focus movement between Selectable Cards are defined at g
 
 ![Focus vs. Selected](card/focus-vs-selected-66439-55886.png)
 
-_Figure: Two vertical selectable Cards with a checkbox control side by side. Left, labelled "Focus": the unselected Card "STIHL Servicing" ("Includes checking device functionality, replacing parts, and cleaning", tag "Price on request") with an empty checkbox and a thin dark focus outline around the Card. Right, labelled "Selected + Focus": the Card "STIHL Check" ("A fundamental diagnostic check to ensure that all Stihl tools are functioning optimally.", tag "Price on request") with a checked orange checkmark, a thick dark selected border inside and the separate thin focus outline around it, so both states stay distinguishable._
-
 ### Touch Target
 
 The entire Selectable Card acts as the touch target, not only the visible Control.
@@ -1709,8 +1560,6 @@ The entire Selectable Card acts as the touch target, not only the visible Contro
 For general touchscreen guidance, see [Foundations: Touchscreen Device Considerations](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=56949-28389).
 
 ![Touch Target](card/touch-target-66439-55897.png)
-
-_Figure: Vertical selectable Card "STIHL Servicing" on a mobile phone screen, with a photo, a round selection control in the top right corner, the text "Includes checking device functionality, replacing parts, and cleaning..." and a "Price on request" tag. A hand tap icon touches the text area of the Card below the photo, away from the control, showing that the entire Card is the touch target, not only the visible control._
 
 ## Selectable Card Group
 
@@ -1733,8 +1582,6 @@ The control property determines whether the group uses [**Radio**](https://www.f
 - A **Selectable Card** is always used within a Selectable Card Group.
 
 ![Selectable Card Group](card/selectable-card-group-64762-38167.png)
-
-_Figure: Overview board "Selectable Card Group" with eight groups inside a dashed purple frame, each with the "Selectable Card Group Legend", a lorem ipsum hint and four unselected Selectable Cards with a "Promo Flag", image, title, "Metadata" and three "Flag" tags. "Orientation: Horizontal" shows four narrow cards side by side, "Orientation: Vertical" shows four wide cards with the image on the left stacked one below another. For each orientation there are four variants: control = radio (round buttons) and control = checkbox (square boxes), each with invalid = false (grey card borders) and invalid = true (a red "System Feedback Message" with error icon above the group, red card borders and red controls)._
 
 ### Further guidelines
 
@@ -1770,8 +1617,6 @@ The Selectable Card Group combines related Selectable Cards into a single select
 
 ![Anatomy](card/anatomy-66439-54413.png)
 
-_Figure: Anatomy of the Selectable Card Group with five numbered callouts, shown as a horizontal group of four cards with radio buttons in the invalid state (red card borders, first card selected with a thicker red border and filled radio button). Callout 1 points at the legend "Selectable Card Group Legend", callout 2 at the info button (circled i) next to the legend, callout 3 at the hint text (lorem ipsum), callout 4 at the "System Feedback Message" with error icon, and callout 5 at the group of Selectable Cards, each with "Promo Flag", title, "Metadata" and three "Flag" tags._
-
 ### Layout
 
 **Orientation**
@@ -1785,8 +1630,6 @@ Responsive changes to the arrangement and Card orientation are defined under [Re
 
 ![Layout](card/layout-66439-54431.png)
 
-_Figure: Two Selectable Card Group orientations with radio buttons, side by side, each with the "Selectable Card Group Legend" and a lorem ipsum hint. "Horizontal Orientation" arranges four narrow vertical cards in one row, with the image on top, a title truncated to "Charging and energy management in t...", "Metadata" and three "Flag" tags. "Vertical Orientation" stacks four wide horizontal cards one below another, with the image on the left and the full title "Optimizing Charging and Energy Management in the STIHL AP System"._
-
 ### Sizing & Constraints
 
 **Group Width**
@@ -1798,8 +1641,6 @@ When Cards reach their maximum width, they stop growing and remain left-aligned 
 See [Selectable Card: Sizing & Constraints](https://www.figma.com/design/85WZPFzg47eXkktIfwvDiq?node-id=63836-30335) for Card-specific minimum and maximum widths.
 
 ![Sizing & Constraints](card/sizing-constraints-66439-54458.png)
-
-_Figure: Three browser-window diagrams of the Selectable Card Group width on a column grid. Callout 1: three cards each labelled "fill" spread evenly across the "container width". Callout 2: a narrow "container width" in which the cards are at their minimum width, labelled "fill (min.186px)", so only two fit per row and the third card wraps to a second row. Callout 3: two wide cards labelled "fill (max.719px)" side by side across the "container width", the maximum width a card grows to._
 
 ## Behavior & Usage
 
@@ -1827,8 +1668,6 @@ Selection requirements and related error handling are defined under [Validation]
 
 ![Control Types](card/control-types-66439-54694.png)
 
-_Figure: Two Selectable Card Groups side by side, labeled Radio and Checkbox, each with the legend "Selectable Card Group Legend", a hint text and four vertical cards with a purple image placeholder, a heading starting "Charging and energy management in t..." and a truncated description. In the Radio group the first card is selected (thick dark border, orange filled radio button) and the other three show empty round radio buttons; in the Checkbox group the first three cards are selected (thick dark border, orange checkmark) and the fourth shows an empty square checkbox._
-
 ### Validation
 
 Validation is handled at the Selectable Card Group level. When the selection does not meet the defined requirements, the Group and its Selectable Cards enter an invalid state and a single Error Message is displayed below the Cards.
@@ -1848,8 +1687,6 @@ Individual Selectable Cards do not display separate validation messages.
 Validation timing follows the behavior of the surrounding form. Once the selection meets the defined requirements, the invalid state and Error Message are removed.
 
 ![Validation](card/validation-66439-54725.png)
-
-_Figure: Two Selectable Card Groups in the invalid state, labeled Radio and Checkbox, each with the legend "Selectable Card Group Legend", a hint text, a red error icon with a single error message below it and four horizontal cards with red borders and red unselected controls. The Radio group shows the error "Select an option" because no card is selected; the Checkbox group shows the error "Select no more than 3 options" and its four empty square checkboxes are outlined red._
 
 ### Responsive Behavior
 
@@ -1871,15 +1708,11 @@ See [Selectable Card: Sizing & Constraints](https://www.figma.com/design/85WZPFz
 
 ![Orientation](card/orientation-66439-54759.png)
 
-_Figure: Responsive behavior of a Selectable Card Group with checkboxes, shown with dashed purple outlines around the group and arrows between container widths. Under "Horizontal Orientation", four vertical cards sit side by side, then wrap into a two-by-two grid in a narrower container, then stack in one column in the narrowest container. Under "Vertical Orientation", four horizontal cards with the image on the left, the heading "Charging and energy management in the STIHL AP system" and the checkbox on the right are stacked in a wide container, keep that layout in a medium container with the heading wrapping to three lines, and switch to four stacked vertical cards in the narrowest container._
-
 #### Figma: Maintaining Card Size When Wrapping
 
 > For Horizontal Orientation, the component includes two **📐 Layout Helper**s in Figma by default. They ensure that Cards maintain the correct size when wrapping. The Layout Helpers are located within the Slot and can be accessed through the Layers panel. They are not available in the component’s Properties panel. Use **📐 Layout Helper** 1 **+ 📐 Layout Helpe**r 2 when two Card positions remain empty. U**se 📐 Layout Help**er 1 when one Card position remains empty. When using more than four Cards, add additional Layout Helpers as needed.
 
 ![Figma: Maintaining Card Size When Wrapping](card/figma-maintaining-card-size-when-wrapping-66439-54809.png)
-
-_Figure: Two horizontal Selectable Card Groups with the legend "Selectable Card Group Legend", each with three cards per row and an incomplete second row filled by dashed purple placeholders. Callout 1 marks the group with four cards, where the last two positions in the second row hold "layout helper 1" and "layout helper 2"; callout 2 marks the group with five cards, where the last position holds "layout helper 1". The helpers keep the cards at the correct size when wrapping._
 
 #### Spacing
 
@@ -1890,8 +1723,6 @@ Ensure that the appropriate Variable Mode is applied to your design.
 [See all Spacing Guidelines →](https://www.figma.com/design/JyyYtoCYbtJrzqHs38OXSQ/Grid---Spacing-%F0%9F%A7%AE?node-id=2-1934&t=ZxWmeoCh3JbSEpcm-4)
 
 ![Spacing](card/spacing-66439-54841.png)
-
-_Figure: The same horizontal Selectable Card Group with radio buttons shown at two breakpoints. Under "Breakpoint XL" the four cards with heading "Charging and energy management in the STIHL AP system" sit in one row with wider gaps between them; under "Breakpoint M" the cards are narrower, wrap into a two-by-two grid and have tighter gaps, because spacing follows the active Variable Mode rather than the container width._
 
 ### Placement
 
@@ -1904,8 +1735,6 @@ The Selectable Card Group is ideally placed within the appropriate Grid Content 
 [See all Grid Guidelines →](https://www.figma.com/design/JyyYtoCYbtJrzqHs38OXSQ/Grid---Spacing-%F0%9F%A7%AE?node-id=1-857&t=ZxWmeoCh3JbSEpcm-4)
 
 ![Placement](card/placement-66439-54867.png)
-
-_Figure: Three schematic browser windows over a column grid showing where a Selectable Card Group is placed, with a dashed purple outline and a colored label under each content area. Callout 1 shows four cards spanning the full width of the Main area. Callout 2 shows three cards in the Narrow Left area, in two variants: the area at the left edge of the grid and the area placed further in from the left. Callout 3 shows four cards in the Two Thirds area, with a stepper to the right of the content and Back and Next buttons below the cards._
 
 ## Accessibility
 
@@ -1921,19 +1750,13 @@ Each Selectable Card retains its own accessible name through its Heading.
 
 ![Legend](card/legend-66439-55024.png)
 
-_Figure: Two variants of a Selectable Card Group with three radio cards: Pickup ("Ready in: 2 hours", "Free", selected), Delivery ("No dealer available", "Free", disabled and greyed) and Shipping ("Arrives by: Thu, May 24", "Shipping: $50"). The left variant, "Default: Visible Legend", shows the legend text "Delivery Method" above the cards with a blue speech bubble reading "Legend content" pointing at it. The right variant, "Visible hidden but available to screen readers", has no visible legend text but the same speech bubble "Legend content" is attached to the group, indicating the legend is still exposed to assistive technology._
-
 **Do provide a Legend that clearly describes what users are selecting.**
 
 ![Legend](card/legend-66439-55054.png)
 
-_Figure: Do example, marked with a green "Do" label: a Selectable Card Group with the visible legend "Delivery Method" above three radio cards, Pickup ("Ready in: 2 hours", "Free", selected), Delivery ("No dealer available", "Free", disabled) and Shipping ("Arrives by: Thu, May 24", "Shipping: $50"). It is correct because the legend clearly describes what users are selecting._
-
 **Don’t remove the Legend from the accessibility tree when hiding it visually.**
 
 ![Legend](card/legend-66439-55070.png)
-
-_Figure: Don't example, marked with a red "Don't" label: a Selectable Card Group with three radio cards, Pickup (selected), Delivery (disabled, "No dealer available") and Shipping, and no visible legend. A blue speech bubble pointing at the group contains only an empty value (quotation marks around an underscore), meaning the legend has been removed from the accessibility tree. It is wrong because hiding the legend visually must not remove it from the accessibility tree._
 
 ### Keyboard Navigation
 
@@ -1948,8 +1771,6 @@ Tab moves focus into and out of the Radio Group rather than between individual R
 
 ![Keyboard Navigation](card/keyboard-navigation-66439-55095.png)
 
-_Figure: Keyboard navigation for radio Selectable Cards, with the purple instruction "Move focus between Radio Selectable Cards and automatically select the focused option:" followed by the key labels "Arrow left" or "Arrow right". Three cards sit in a row, each with a small image icon, the heading "Charging and energy management in the STIHL AP system", a truncated description, "Metadata" and three "Flag" tags. The first card is selected and focused (thick dark focus frame, orange radio button), and two curved arrows lead from it to the second and third cards, which are unselected (dashed outlines, empty radio buttons)._
-
 **Checkbox**
 
 Each Checkbox Selectable Card is an individual Tab stop.
@@ -1959,8 +1780,6 @@ Each Checkbox Selectable Card is an individual Tab stop.
 - Arrow keys do not navigate between Checkbox Selectable Cards.
 
 ![Keyboard Navigation](card/keyboard-navigation-66439-55115.png)
-
-_Figure: Three Checkbox Selectable Cards in a row, each with a checkbox in the top right corner, a small image placeholder, the title "Charging and energy management in the STIHL AP system", a truncated description, the text "Metadata" and three "Flag" labels. The first card has a thick dark focus outline and a checked checkbox, the other two have dashed purple outlines and empty checkboxes. Purple arrows from the first card to the second and from the second to the third, together with the notes "Move focus between Checkbox Selectable Cards: Tab" and "Space toggles the selection state of the focused Card: Space", show that Tab moves focus from card to card and Space toggles the focused card._
 
 ## Examples
 
@@ -1972,23 +1791,17 @@ Delivery selection during the checkout process (Radio).
 
 ![STIHL Website](card/stihl-website-66439-55139.png)
 
-_Figure: Selectable Card group with the label "Delivery Method" on a white panel, used for delivery selection in the STIHL Website checkout, with three radio cards side by side. "Pickup" (store icon, "Ready in: 2 hours", flag "Free") is selected with a thick dark outline and a filled orange radio button, "Delivery" (truck icon, "No dealer available", flag "Free") and "Shipping" (box icon, "Arrives by: Thu, May 24", flag "Shipping: $50") are unselected with empty radio buttons._
-
 ### STIHL App
 
 Service package selection for STIHL tools (Radio).
 
 ![STIHL App](card/stihl-app-66439-55144.png)
 
-_Figure: Three vertical Selectable Cards for choosing a service package in the STIHL App, each with a photo of a workshop technician at the top, a radio button in the top right corner, a title, a short description and a "Price on request" flag. "STIHL Servicing" ("Includes checking device functionality, replacing parts, and cleaning") is selected with a thick dark outline and a filled orange radio button, "STIHL Check" ("A fundamental diagnostic check to ensure all Stihl tools are functioning optimally.") and "STIHL Pro Servicing" ("Ensures safety compliance, preventive parts replacement, and thorough cleaning") are unselected, and "STIHL Pro Servicing" carries an orange flag "Our recommended service" over its photo._
-
 ### STIHL.de
 
 Tool selection during battery advisor steps (Checkbox).
 
 ![STIHL.de](card/stihl-de-66439-55155.png)
-
-_Figure: Tool selection step of the STIHL.de battery advisor on a white panel: an orange-edged heading "1 GERÄTEKATEGORIEN" with the text "Bitte wählen Sie alle Gerätekategorien aus, für die Sie sich interessieren.", a banner "SÄGEN UND SCHNEIDEN (6)" and below it horizontal Selectable Cards with a checkbox at the right and a product photo at the left, titled "MSA Motorsägen", "HLA Heckenschneider" and "HSA Heckenscheren", all unchecked. On the right a vertical stepper lists six steps numbered 1 to 6, each with "Label" and "Hint opt.", where step 1 is highlighted in orange._
 
 ## Product Card
 
@@ -2128,8 +1941,6 @@ Available elements and their positioning vary between Grid View and List View.
 
 ![Anatomy](card/anatomy-54990-20630.png)
 
-_Figure: Anatomy of the Product Card in Grid View, shown twice with a media slot above a text area and a footer; the left card is annotated and the right card shows the carousel variant. Callout 1 marks the Media Slot with 1a the image, 1b the battery logo and 1c the add-to-favorite heart button, with i marking an image and ii a carousel with scrollmarker dots as the media type. Callout 2 marks the Header Slot with 2a "Promo Flag", 2b "Productname", 2c the rating "3.5 (80)", 2d "Categorie", 2e "Short description of the product" and 2f the status "Available now"; callout 3 marks the Footer Slot with 3a the price "11.199,00 € incl. VAT", 3b the round orange add-to-cart button and 3c the "Compare" checkbox._
-
 **List view**
 
 1. **Media Slot**
@@ -2149,8 +1960,6 @@ _Figure: Anatomy of the Product Card in Grid View, shown twice with a media slot
    1. **Compare Checkbox**
 
 ![Anatomy](card/anatomy-55180-25794.png)
-
-_Figure: Anatomy of the Product Card in List View with three columns inside one wide card. Callout 1 marks the Media Slot on the left with 1a the image and 1b the battery logo; callout 2 marks the Header Slot in the middle with 2a "Promo Flag", 2b "Productname", 2c the rating "3.5 (80)", 2d "Categorie" and 2e a bulleted description; callout 3 marks the Footer Slot on the right with 3a the price "11.199,00 € incl. VAT", 3b the status "Available now", 3c the orange "Add to cart" button, 3d the add-to-favorite heart button next to it and 3e the "Compare" checkbox at the bottom._
 
 ### View types
 
@@ -2175,8 +1984,6 @@ Optimized for browsing and exploratory experiences.
 
 ![View types](card/view-types-54990-20687.png)
 
-_Figure: Product Card in Grid View: a large single card on the left with a chainsaw image, battery logo, heart button, "Promo Flag", "Productname", rating "3.5 (80)", "Categorie", "Short description of the product", "Available now", price "11.199,00 € incl. VAT", round add-to-cart button and "Compare" checkbox. On the right, a browser mockup labeled "desktop" shows four of these cards side by side in one row, and a mockup labeled "mobile" shows the cards stacked in a single column._
-
 **List view**
 
 Optimized for comparison and decision-making.
@@ -2197,8 +2004,6 @@ Optimized for comparison and decision-making.
 
 ![View types](card/view-types-55161-21932.png)
 
-_Figure: Product Card in List View: a wide single card on the left with a small chainsaw image and battery logo, "Promo Flag", "Productname", rating "3.5 (80)", "Categorie", a bulleted description, price "11.199,00 € incl. VAT", "Available now", an orange "Add to cart" button with a heart button, and a "Compare" checkbox. On the right, a browser mockup labeled "desktop" shows three of these cards stacked vertically, each spanning the width, and a mockup labeled "mobile" shows narrower stacked cards with a shorter "Add" button._
-
 ### Sizing & Constraints
 
 The Product Card defines recommended **minimum** and **maximum** widths per View Type to ensure readability and visual consistency. These values define sizing boundaries rather than fixed component dimensions.
@@ -2212,16 +2017,12 @@ Size constraints can inform responsive behavior, while view-specific responsive 
 
 ![Grid View](card/grid-view-54990-20824.png)
 
-_Figure: Two Grid View Product Cards at their width limits, both containing a chainsaw image, battery logo, heart button, "Promo Flag", "Productname", rating "3.5 (80)", "Categorie", "Short description of the product", "Available now", price "11.199,00 € incl. VAT", "Compare" checkbox and round add-to-cart button. The narrow card on the left is measured "Min. width: 148px" with a dashed horizontal dimension line below it, the large card on the right is measured "Max. width: 719px"._
-
 #### List View
 
 - **Minimum width:** 227px
 - **Maximum width:** 1435px
 
 ![List View](card/list-view-54990-20846.png)
-
-_Figure: Two List View Product Cards at their width limits. The narrow card on the left is measured "Min. width: 272px" and stacks its content in a small image column and a text column with the price, "Available now" and a short "Add" button with a heart button. The wide card on the right is measured "Max. width: 1435px" and shows image, "Promo Flag", "Productname", rating "3.5 (80)", "Categorie" and a bulleted description on the left, and price "11.199,00 € incl. VAT", "Available now", "Add to cart" button, heart button and "Compare" checkbox on the right._
 
 #### Height Guidance
 
@@ -2237,8 +2038,6 @@ Product Cards should maintain a consistent visual rhythm while supporting their 
    - Consistent heights are recommended within a collection
 
 ![Height Guidance](card/height-guidance-54990-20903.png)
-
-_Figure: Wireframe comparison of Product Card heights in a desktop browser frame and a mobile frame. Callout 1 "Grid View" shows four tall cards in a row with large image placeholders, text lines and a round orange button each, plus a single tall card on mobile; callout 2 "List View" shows three wide, low cards stacked vertically, each with a small image, text lines, an orange button and a checkbox, plus two such cards on mobile._
 
 ### Resizing Behavior
 
@@ -2256,8 +2055,6 @@ Applies to all card variants unless stated otherwise.
 
 ![Card Width Behavior](card/card-width-behavior-54990-21065.png)
 
-_Figure: Wireframe of Product Card width behavior in two sections. Under "Grid View", a "Card on its own" is measured "Fill to container (standard) or User Defined (width)", and "Card placed alongside other cards i.e. in a grid" shows four cards in a browser frame, each measured "Fill" within an overall "Container width". Under "List View", a wide "Card on its own" has the same measure "Fill to container (standard) or User Defined (width)", and "Card placed alongside other cards i.e. in a list" shows three stacked list cards measured "Fill" inside a larger "Container width" that also spans empty grid columns._
-
 #### Card Height Behavior
 
 Applies to all card variants unless stated otherwise.
@@ -2267,8 +2064,6 @@ Applies to all card variants unless stated otherwise.
 - If user-defined, the internal content fills the available vertical space.
 
 ![Card Height Behavior](card/card-height-behavior-54990-21452.png)
-
-_Figure: Wireframe of Product Card height behavior in two sections. Under "Grid View", "Card on its own (Hug)" has its height measured "Hug to content", "Card on its own (Fill)" is taller with its height measured "User Defined" and a vertical "Fill" arrow marking the stretching space above the price, and "Card placed alongside other cards i.e. in a grid" shows four cards of equal height with "Fill" arrows in the inner content area. Under "List View", "Card on its own (Hug)" is measured "Hug to content", "Card on its own (Fill)" is measured "User Defined" with a "Fill" arrow in the content column, and "Card placed alongside other cards i.e. grid" shows two rows of two list cards with "Fill" arrows._
 
 **Image Sizes and Behavior**
 
@@ -2281,8 +2076,6 @@ Image behavior differs depending on whether the Product Card is displayed in Gri
    - Supported image sizes: Large → 765px – 540px Medium → 539px – 420px Small → 419px – 272px This approach prioritizes structured comparison and efficient use of horizontal space.
 
 ![Card Height Behavior](card/card-height-behavior-54990-22574.png)
-
-_Figure: Image behavior of the Product Card in two parts. Callout 1 "Grid View" ("Grows with Card width") shows a grid card plus a diagram of its image area with a diagonal line and the label "Aspect Ratio locked", measured "Fill to Card" horizontally and "Hug to content" vertically. Callout 2 "List View" ("Grows with Card width") shows a list card and a diagram of its image area measured "Fixed Width" and "Fixed Height", followed by three list cards with the image sizes "large (from 765px to 540px)", "medium (from 539px to 420px)" and "small (from 419px to 272px)", where the image becomes smaller as the card gets narrower._
 
 ## Content and Assets
 
@@ -2302,8 +2095,6 @@ The example shown on the right illustrates a recommended content density for Pro
 
 ![Maximum Number of Elements](card/maximum-number-of-elements-54990-22500.png)
 
-_Figure: Product Card with the maximum content density in "Grid View" and "List View". Both cards show two battery logos, a chainsaw image, heart button, "Promo Flag", "Productname", rating "3.5 (80)", "Categorie", a description, "Available now", a "Set Price" block with the orange price "11.199,00 € incl. VAT", the struck-through old price "21.199,00 €" with "Save 50,00 € (14%)", and a "Compare" checkbox. The grid card ends with a round add-to-cart button, the list card has an "Add to cart" button with a heart button and a bulleted description._
-
 #### Minimum Number of Elements
 
 There is no defined minimum number of elements for Product Cards.
@@ -2311,8 +2102,6 @@ There is no defined minimum number of elements for Product Cards.
 **Required**: - Product Name (Heading) - Price Information - Description (List View only) **Strongly Recommended:** - Rating - Status
 
 ![Minimum Number of Elements](card/minimum-number-of-elements-54990-22507.png)
-
-_Figure: Product Card with the minimum content in "Grid View" and "List View". The grid card shows only the chainsaw image, "Productname", rating "3.5 (80)", the status "Available now" and the price "11.199,00 €". The list card shows the image, "Productname", rating "3.5 (80)" and a bulleted description on the left, and the price "11.199,00 €" with "Available now" on the right, without buttons, flags or compare checkbox._
 
 ### Elements
 
@@ -2342,8 +2131,6 @@ Use a Carousel when multiple images provide additional value and help users bett
 
 ![Elements](card/elements-54990-22517.png)
 
-_Figure: Grid View Product Cards showing the two media types of the Media Slot. Callout 1 "Image" marks a card with a single static chainsaw image. Callout 2 "Carousel" marks two cards that show the same chainsaw image with three scrollmarker dots (first one active) at the bottom of the media area, the second one with a zoomed-in image. All cards show "Productname", rating "3.5 (80)", "Available now" and the price "11.199,00 €"._
-
 **List View**
 
 The List View supports images only.
@@ -2352,19 +2139,13 @@ This view is optimized for product comparison and decision-making, where structu
 
 ![Elements](card/elements-62140-17233.png)
 
-_Figure: List View Product Cards compared by media type. Callout 1 "Image" marks a list card with a single chainsaw image, battery logo, "Productname", rating "3.5 (80)", "Categorie", a bulleted description, price "11.199,00 € incl. VAT", "Available now", "Add to cart" button, heart button and "Compare" checkbox. Callout 2 "Carousel" marks the same card with scrollmarker dots under the image, crossed out with a red X to show that carousels are not supported in List View._
-
 **Do use the same media type within the same set of cards.**
 
 ![Elements](card/elements-62140-18172.png)
 
-_Figure: Do: a grid of Product Cards on a white panel where all four visible cards in the first row use the same media type, a carousel with three scrollmarker dots under the product image. The cards show varying content such as the flags "Offer" and "New", names "MS 261 C-M", "MS 231", "MSA 300 without battery and charger" and "MS 162", rating "3.5 (80)", statuses "Available now", "In stock within 2–3 weeks" and "In-store only", the price "11.199,00 € incl. VAT" (the first card with an orange sale price and "Save 50,00 € (14%)") and orange or grey add-to-cart buttons. A green "Do" label marks the correct example._
-
 **Don’t mix different media types within the same set of cards.**
 
 ![Elements](card/elements-62140-18182.png)
-
-_Figure: Don't: a grid of Product Cards on a white panel that mixes media types, where only the third card "MSA 300 without battery and charger" shows carousel scrollmarker dots under its image while the other three cards ("MS 261 C-M" with the flag "Offer", "MS 231" and "MS 162" with the flag "New") show a plain single image. Ratings "3.5 (80)", statuses such as "Available now", "In stock within 2–3 weeks" and "In-store only", prices and add-to-cart buttons are the same as in the correct example. A red "Don't" label marks the incorrect example because it makes the set look inconsistent._
 
 **Media Content: Sizes**
 
@@ -2374,8 +2155,6 @@ _Figure: Don't: a grid of Product Cards on a white panel that mixes media types,
 
 ![Elements](card/elements-55243-29329.png)
 
-_Figure: Three columns connected by arrows show how product images are fitted into the fixed 4:3 image container. Callout 1 "Image Format: 4:3" is an empty placeholder container with an image icon. Callout 2 "Current Product assets" shows a horizontal chainsaw image filling the full width with purple bands above and below, a tall vertical hedge trimmer image with purple bands left and right, and a nearly square ride-on mower image with thin bands at the sides. Callout 3 "Balanced visuals" shows the same three products scaled and art-directed so they appear proportionally similar, with more white space around the chainsaw and mower._
-
 **Battery Logos**
 
 Battery logos indicate the battery system associated with a product.
@@ -2384,8 +2163,6 @@ Up to two battery logos may be displayed within the Media Slot and are always po
 
 ![Elements](card/elements-61290-16722.png)
 
-_Figure: Product cards in Grid View (three cards side by side) and List View (three cards stacked), each in the variants "no logo", "one logo" and "two logos". A dashed purple box in the top-left corner of the image area marks where battery logos sit: empty for no logo, one AK SYSTEM logo, or AK SYSTEM and AP SYSTEM logos together. Every card shows a chainsaw image, Promo Flag, Productname, 3.5 (80) rating, Categorie, availability "Available now", price "11.199,00 € incl. VAT" and a Compare checkbox; the Grid cards have a round orange add-to-cart button and heart icon, the List cards have a wide "Add to cart" button with a heart button and a bullet list of three description lines._
-
 **Add-to-Favorites Button**
 
 The Add-to-Favorites button is optional and allows users to save products to a favorites or wishlist collection for later consideration.
@@ -2393,8 +2170,6 @@ The Add-to-Favorites button is optional and allows users to save products to a f
 This feature can support product discovery and increase conversion potential by enabling users to revisit products at a later point in time.
 
 ![Elements](card/elements-55002-26533.png)
-
-_Figure: Product cards in Grid View (two cards) and List View (two cards stacked) show the Add-to-Favorites button, each outlined by a dashed purple box. In Grid View the heart icon sits at the top-right of the image area, in List View it sits as a square button next to the orange "Add to cart" button. The cards labelled "selected: false" show an outlined heart, the cards labelled "selected: true" show a filled black heart; all other content (Productname, 3.5 (80) rating, Categorie, description, "Available now", "11.199,00 € incl. VAT", Compare checkbox) is identical._
 
 **Max. Content**
 
@@ -2416,8 +2191,6 @@ _Figure: Product cards in Grid View (two cards) and List View (two cards stacked
    - decision-making support
 
 ![Elements](card/elements-55002-27538.png)
-
-_Figure: A Grid View card and a List View card with long content, annotated with limits. In Grid View the product name "MS 261 C-M without Battery and Charger Lorem ipsum dolor sit amet consectetur facilisis cum hendrerit consectetur amit..." is cut off with an ellipsis after three lines, and the description is also cut off with an ellipsis after three lines; annotations read "Product name: max. three lines" and "Description: max. three lines". In List View the product name "MS 261 C-M without Battery and Charger Lorem ipsum dolor sit amet consectetur facilisis cum hendrerit consectetur amit sol" fills three lines, annotated "Product name: max. three lines", and the description shows a bullet list of six items, annotated "Description: max. six bullets"._
 
 **Naming and category**
 
@@ -2443,8 +2216,6 @@ Regardless of the approach, naming and category structures must remain:
 
 ![Elements](card/elements-55193-27720.png)
 
-_Figure: Two Grid View product cards show two ways to structure name and category, each marked with dashed purple boxes. Callout 1: the product name "MS 261 C-M" sits in the Product Name slot and a separate small "Chainsaw" category line appears below the rating "3.5 (80)". Callout 2: the Product Name slot holds the combined "MS 261 C-M Chainsaw" and there is no category line. Both cards show "Powerful for chopping firewood", "Available now", "11.199,00 € incl. VAT", a Compare checkbox and an orange add-to-cart button._
-
 **Rating**
 
 Ratings can support user trust and positively influence conversion by helping users evaluate products more quickly.
@@ -2452,8 +2223,6 @@ Ratings can support user trust and positively influence conversion by helping us
 If the rating element is being used, it must always be displayed, even when no ratings are available yet.
 
 ![Elements](card/elements-55002-26547.png)
-
-_Figure: Two Grid View product cards with the rating row highlighted by a dashed purple box. The card labelled "rated = false" shows five grey stars and "0.0 (0)", so the rating element is still displayed when no ratings exist. The card labelled "rated = true" shows three and a half orange stars and "3.5 (80)". The rest of both cards is identical: Productname, Categorie, short description, "Available now", "11.199,00 € incl. VAT", Compare checkbox and add-to-cart button._
 
 **Description: List View**
 
@@ -2475,8 +2244,6 @@ Media query changes are independent of the Product Card's responsive breakpoints
 
 ![Elements](card/elements-55296-37837.png)
 
-_Figure: Titled "Media Query Change", two List View product cards connected by an arrow show how the description adapts. The wider card ("Description: Key specs as bullet list") has the image with an AK SYSTEM logo, name, rating, category, a dashed box around a bullet list of three spec lines, and a right column with price, availability, "Add to cart" plus heart button and a Compare checkbox. The narrower card ("Description: Key specs condensed") shows the specs as a single line "Lorem ipsum · Quam · Adipiscing ultricies" in a dashed box, with price, availability and the Add to cart and heart buttons stacked below and no Compare checkbox visible._
-
 **Status**
 
 Product Cards support different types of product availability and status information, including:
@@ -2491,8 +2258,6 @@ Product Cards support different types of product availability and status informa
 **Best Practice** When a product is marked as ”Out of stock” or “In stock soon”, it is recommended to provide an specified button (e.g. “Notify me”) that allows users to receive updates once the product becomes available again. The Notify Me action should replace the Add-to-Cart action, as the product is not currently available for purchase.
 
 ![Elements](card/elements-55002-26554.png)
-
-_Figure: Four Grid View product cards show the status types, each with the availability line outlined by a dashed purple box. "Available" shows a green dot with "Available now" and an orange add-to-cart button. "Out of stock" shows a red dot with "Out of stock" and a black round button with an envelope icon. "In stock soon" shows a grey dot with "In stock within 2-3 weeks" and the same black envelope button. "In store only" shows a store icon with "In-store only" and an orange add-to-cart button. All cards share the same chainsaw image, Productname, rating, category, description, price and Compare checkbox._
 
 **Button Text: List View**
 
@@ -2512,8 +2277,6 @@ To prevent buttons from becoming visually compressed on smaller screen sizes, th
    - Short label: **10 characters**
 
 ![Elements](card/elements-55002-27988.png)
-
-_Figure: Titled "media query change: shorter label", two List View product cards connected by an arrow show the Add-to-Cart button label shrinking. The left card has the button "Add to cart" with a cart icon next to a heart button, captioned "max. Characters: 18". The right card, with a smaller image and the same button width, has the shorter label "Add" with the cart icon, captioned "max. Characters: 10". Both show Productname, rating 3.5 (80), Categorie, "Lorem ipsum · Quam · Adipiscing ultricies", "11.199,00 € incl. VAT" and "Available now"._
 
 **Price variations**
 
@@ -2542,8 +2305,6 @@ Supported Price Elements:
 
 ![Elements](card/elements-55002-27739.png)
 
-_Figure: Two Grid View product cards with numbered callouts on the price area. In both cards callout 1 points to the small "Set Price" set indicator above the price. In the left card callout 2a points to the default price "11.199,00 €" and callout 3 to the "incl. VAT" text beside it. In the right card callout 2b points to the discounted price "11.199,00 €" shown in orange, callout 4 to the struck-through original price "21.199,00 €", callout 5 to the saving "Save 50,00 € (14%)", and callout 3 again to "incl. VAT"._
-
 **Compare Checkbox**
 
 The compare checkbox allows users to select Product Cards for product comparison.
@@ -2557,8 +2318,6 @@ Don\`t implement the comparison functionality on mobile devices, if avoidable.
 Due to limited screen space, comparing multiple products on smaller viewports can become difficult and reduce usability.
 
 ![Elements](card/elements-55002-27270.png)
-
-_Figure: Two Grid View product cards show the compare checkbox, outlined by a dashed purple box at the bottom-left of each card. The card labelled "Selected = false" has an empty "Compare" checkbox, the card labelled "Selected = true" has a checkbox with an orange check mark. Both cards otherwise show the same chainsaw image, heart icon, Productname, 3.5 (80) rating, Categorie, short description, "Available now", "11.199,00 € incl. VAT" and an orange add-to-cart button._
 
 ## Behavior & Usage
 
@@ -2577,8 +2336,6 @@ Product Cards do not support a disabled state. If the Product Detail Page is una
 See Foundations: Interaction & Interactive Content for the interaction models across Card types.
 
 ![Interactivity](card/interactivity-55272-30240.png)
-
-_Figure: A Grid View product card with a placeholder image and an AK SYSTEM battery logo, Promo Flag, Productname, 3.5 (80) rating, Categorie, short description, "Available now" and "11.199,00 € incl. VAT". Three independent actions are outlined in purple and numbered: callout 1 is the round orange add-to-cart button at the bottom-right (Add to Cart), callout 2 is the heart button at the top-right of the image (Add to Favorites), and callout 3 is the "Compare" checkbox at the bottom-left (Compare)._
 
 ### Usage in Context
 
@@ -2624,8 +2381,6 @@ Product Cards can be used across different layout contexts depending on the brow
 
 ![Usage in Context](card/usage-in-context-54990-22034.png)
 
-_Figure: Wireframes of browser and phone screens show where Product Cards appear, with a top row for Grid View and a bottom row for List View. Callout 1 "Standalone": a single card centred on the page, in both Grid and List View. Callout 2 "Grid": four cards per row on desktop and one card per row on mobile. Callout 3 "Carousel": four Grid View cards in a row with previous and next arrows and three scrollmarker dots below on desktop, and a partly visible next card with dots on mobile. Callout 4 "List": cards stacked vertically, each with image at left, text lines, and an orange button at right on desktop, and a compact stacked version on mobile._
-
 ### Responsive behavior
 
 Product Cards use a Product Card–specific responsive model that differs from the shared Card Responsive Behavior.
@@ -2639,8 +2394,6 @@ Product Cards use a Product Card–specific responsive model that differs from t
 - Product imagery and content scale proportionally within the available space
 
 ![Responsive behavior](card/responsive-behavior-54990-22427.png)
-
-_Figure: Four Grid View layouts of product cards labelled Breakpoint XL, Breakpoint L, Breakpoint M and Breakpoint S. XL shows four large cards per row, L shows four smaller cards per row with the price and "incl. VAT" on separate lines, M shows three cards per row, and S shows a single card per row, with the next row cut off in each case. Every card has an AK SYSTEM logo, heart icon, Promo Flag, Productname, 3.5 (80) rating, Categorie, short description, "Available now", price, Compare checkbox and orange add-to-cart button, scaled proportionally._
 
 **List View**
 
@@ -2663,8 +2416,6 @@ Media queries control the positioning and alignment of elements:
 
 ![Responsive behavior](card/responsive-behavior-55296-38098.png)
 
-_Figure: Top: List View product cards at Breakpoint XL, L, M and S. XL and L show image left, bullet-list specs in the middle, and price, availability, "Add to cart" with heart button and Compare checkbox in a right column; M and S show condensed single-line specs "Lorem ipsum · Quam · Adipiscing ultricies" with price, availability and buttons stacked below, and S uses the short button label "Add". Bottom, titled "Media Querries": four cards with placeholder images for the width ranges "1435px - 766px" (large image, three-column layout with bullet specs and Compare checkbox), "765px - 540px" (large image, condensed layout), "539px - 420px" (smaller image) and "419px - 272px" (smallest image)._
-
 ## Accessiblity
 
 ### Product Name = Accessible Label
@@ -2674,8 +2425,6 @@ The Product Name is **mandatory** for every Product Card. It provides the access
 **If a Product Card does not have a clear Product Name, it is not accessible.**
 
 ![Product Name = Accessible Label](card/product-name-accessible-label-55296-40755.png)
-
-_Figure: A single Grid View product card with a tall vertical hedge trimmer image, heart icon, Promo Flag, the bold product name "MSA 300 ohne Akku und Ladegerät", 3.5 (80) rating, Categorie, "Short description of the product", "In-store only" with a store icon, and "11.199,00 € incl. VAT". The round add-to-cart button at the bottom-right is greyed out and there is no Compare checkbox. The product name is the accessible label of the card._
 
 ### Keyboard Navigation
 
@@ -2688,8 +2437,6 @@ The embedded Carousel follows the accessibility requirements defined by the [Car
 
 ![Keyboard Navigation](card/keyboard-navigation-57285-25731.png)
 
-_Figure: Two Grid View product cards with a placeholder image and purple arrows showing keyboard focus order between dashed-outlined focus targets. Left card: focus enters at the "Compare" checkbox, moves to the add-to-cart button, then to the heart button at the top-right of the image. Right card, which contains an embedded carousel with scrollmarker dots at the bottom of the image: focus goes from the Compare checkbox to the add-to-cart button, then to the carousel scrollmarkers, then to the heart button._
-
 ## Examples
 
 > The use case examples shown feature the new Action Card concept and do not reflect the current state of the product.
@@ -2700,12 +2447,8 @@ Product Cards in a grid on a Product Overview Page.
 
 ![STIHL Website](card/stihl-website-54990-20583.png)
 
-_Figure: A STIHL website product overview page showing twelve Grid View product cards in three rows of four on a white page. Cards show chainsaws, hedge trimmers, ride-on lawn mowers and a pair of socks, some with battery logos (AK, AP, AI, ASI) and flags "Offer" or "New", names such as "MS 261 C-M", "MS 231", "MS 162" and "MSA 300 without battery and charger", a 3.5 (80) rating, a category, and a status such as "Available now", "In stock within 2–3 weeks" or "In-store only". Two cards show a discounted orange price "11.199,00 €" with struck-through "21.199,00 €" and "Save 50,00 € (14%)", the sock card shows a "Set Price" label, the "In stock within 2–3 weeks" and "In-store only" cards have a greyed-out cart button, and no card has a Compare checkbox._
-
 ### STIHL Website
 
 iMow Product Cards in a list with detailed specs.
 
 ![STIHL Website](card/stihl-website-55296-40861.png)
-
-_Figure: Three List View product cards stacked on a STIHL website page, each with a robotic lawn mower image at left. They are "iMOW® 4" with rating 3.7 (7) and price "799,00 € incl. VAT", "iMOW® 3" with rating 4.5 (14) and price "699,00 € incl. VAT", and "iMOW® 6" with rating 4.1 (10) and price "1.299,00 € incl. VAT". Each shows the category "Lawn Mower Robot", a five-item bullet list of key specs such as lawn size and slope, "Available now" (iMOW® 6 shows "In-store only"), an orange "Add to cart" button with a heart button, and a Compare checkbox._

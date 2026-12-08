@@ -13,12 +13,13 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: IBnCJCtr9fnRiNrlNqKy6S
 figmaNodeId: 9050:2
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:57:03.717Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=9050-2
+figmaVersion: "2430575693882673524"
+figmaVersionLabel: "Branch: DS-519 I Design I Web I Flush alignment standalone links"
+figmaVersionCreatedAt: 2026-12-08T10:38:38Z
+syncedAt: 2026-12-08T11:39:12.756Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/IBnCJCtr9fnRiNrlNqKy6S/Branch?node-id=9050-2
 ---
 
 # Logo
@@ -32,8 +33,6 @@ Overview:
 - The focus state is constructed the same way as the focus for [buttons](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=162-126).
 
 ![Logo](logo/logo-9050-5860.png)
-
-_Figure: Overview grid of the logo variants as orange squares with white marks. The Default row shows only the Main wide STIHL wordmark logo; the Reduced row shows the Main reduced "S" logo, the Sub-Connected "C" symbol, the Sub-MY STIHL garage symbol and the Sub-iMow "MY iMOW" logo._
 
 ### Further guidelines
 
@@ -54,15 +53,11 @@ When the logo is used as an interactive element (i.e. as a link to the homepage 
 
 ![Size for clickable logos](logo/size-for-clickable-logos-9763-111.png)
 
-_Figure: Two sizes of the default main STIHL logo side by side with height measurements: the smaller logo is 50px high (minimum) and the larger logo is 70px high (maximum), the allowed height range when the logo is used as a clickable element._
-
 ### Focus State
 
 The focus state uses the same styling as for buttons. A 2px wide border in the color grey-deep **(1)** with 2px distance **(2)** between the border an the component.
 
 ![Focus State](logo/focus-state-9050-881.png)
-
-_Figure: Focus state of the default main STIHL logo, shown once as "original" and once "zoomed". Callout 1 points at the 2px wide dark grey-deep focus border around the logo, and the two callouts 2 mark the 2px gap between that border and the logo._
 
 ## Favicon
 
@@ -74,8 +69,6 @@ Overview:
 
 ![Favicon](logo/favicon-9050-6243.png)
 
-_Figure: Favicon variants for four logos, STIHL ("S"), Connected ("C" symbol), My STIHL (garage symbol) and iMOw ("MY iMOW"), each as an orange square with a white mark in the sizes 16px, 32px, 128px, 180px, 192px and 512px._
-
 ## 100 Year Logo
 
 Overview:
@@ -84,8 +77,6 @@ Overview:
 - In digital applications, the logo will primarily appear in the top bar, as well as in teaser assets or within custom components designed for the anniversary campaign.
 
 ![100 Year Logo](logo/100-year-logo-36951-4223.png)
-
-_Figure: Matrix of the 100 Years logo in three colors (rows: black, orange, white on a dark background) and two date options (columns: date: false shows the "100 YEARS" mark only, date: true adds a line and the dates 1926-2026 below it)._
 
 **Additional Information:**
 
@@ -101,15 +92,11 @@ The 100-year logo must be at least **80 px wide** in digital applications.
 
 ![Minimum Size](logo/minimum-size-36986-4695.png)
 
-_Figure: Orange 100 Years logo without date with a horizontal measurement below it showing its minimum width of 80px._
-
 ### Save Zone
 
 For print applications, the safe zone is defined as 2% of the shorter side of the format in which the logo is placed. **In digital contexts**, where layouts and page sizes are dynamic, the safe zone should be **at least 1/4 of the logo’s height (x)** on all sides.
 
 ![Save Zone](logo/save-zone-36986-4720.png)
-
-_Figure: Two orange 100 Years logos, one without date and one with the dates 1926-2026, surrounded by a purple safe zone. The logo height is marked X and the safe zone on every side is 1/4x._
 
 ## Usage
 
@@ -126,5 +113,3 @@ The 100-year logo can be integrated into components and digital assets. When doi
 In the top bar, use the **black logo without the date in its minimum size version (80 px width)**. It is placed in the designated add-on slot of the top bar logo component. In development, this will be provided as a predefined property for the brand add-on and doesn’t need to be inserted manually
 
 ![Example: Top Bar Logo add on](logo/example-top-bar-logo-add-on-37209-1371.png)
-
-_Figure: Two top bar examples with the STIHL logo and the small orange 100 Years add-on. On the large breakpoint the add-on sits above and to the right of the STIHL logo, overlapping the top edge of the bar, with six icon items labelled "Label" on the right. On the small breakpoint the add-on sits directly next to the STIHL logo, with the five "Label" icon items in a row below._
