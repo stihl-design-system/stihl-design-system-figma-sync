@@ -47,9 +47,9 @@ export function runIntervalSeconds({ runs }: BranchTiming): number {
 
 /**
  * How long rendering a branch of this Figma file takes: the longest of the last
- * times, else by its number of pages. The longest, because Figma renders the
- * images of a branch that changed from scratch and hands them out much faster
- * when the same state is asked for again; the changed branch is what people
+ * times, else by its number of pages. The longest, because the same state of a
+ * branch rendered in less than half the time when it was requested again
+ * (Figma seems to keep the images), and a branch that changed is what people
  * compare.
  */
 export function renderSeconds(source: string, timing: BranchTiming): number {
