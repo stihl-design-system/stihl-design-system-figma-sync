@@ -12,12 +12,13 @@ keywords:
 figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
+figmaBranchKey: TlVGSJm4Jw7t1pm576J1Cb
 figmaNodeId: 7171:9055
-figmaVersion: "2419476884217641914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:06.364Z
-sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7171-9055
+figmaVersion: "2417690314186680917"
+figmaVersionLabel: "Branch: DS-1544 Design | Global | Integration Slots Feature: Banner"
+figmaVersionCreatedAt: 2026-11-03T17:21:10Z
+syncedAt: 2026-12-08T11:47:51.437Z
+sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV/branch/TlVGSJm4Jw7t1pm576J1Cb/Branch?node-id=7171-9055
 ---
 
 # Banner
@@ -32,7 +33,7 @@ sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7171-9055
 
 ![Banner](banner/banner-7171-10866.png)
 
-_Figure: Overview of the Banner pattern as a matrix of full-width bars in three variants (default dark, secondary light grey, highlight orange), four viewports (XL, L, M, S) and close-button true or false. The columns are "content: promo" (centered "Promo Banner Link" with icon and chevron), "content: placeholder" (purple dashed "Placeholder" slot) and "content: USPs" (three "Text Element" items, shown only for the secondary variant), with the close button as an X at the right edge when enabled and bar width shrinking with the viewport._
+> **Figma Slots in this component** This component supports Figma slots, which allow specific areas to be flexibly populated with your own content. You can find more information on how to use and customize slots in the official Figma documentation. [**Go to the Figma guide**](https://help.figma.com/hc/en-us/articles/38231200344599-Create-and-use-slots-to-build-flexible-components-in-Figma-Design)
 
 ### Further guidelines
 
@@ -71,8 +72,6 @@ The Promo Banner consists of two main parts:
 
 ![Elements](banner/elements-7171-11173.png)
 
-_Figure: Two banners with numbered callouts. Callout 1 on the left marks the container, a light grey bar holding a purple "Placeholder" area for content such as text, links or buttons. Callout 2 on the right marks the optional close button (X) at the right end of a second banner with an image icon, "Promo Banner Link" and a right chevron._
-
 #### Variants
 
 There are three main variants:
@@ -83,23 +82,17 @@ There are three main variants:
 
 ![Variants](banner/variants-7171-11184.png)
 
-_Figure: Three full-width promo banners stacked vertically, each with an image icon, the centered link text "Promo Banner Link" with a chevron, and a close button on the right. Callout 1 marks the dark Default banner, callout 2 the light grey Secondary banner and callout 3 the orange Highlight banner._
-
 ### Alignment & Placement
 
 The Promo Banner is positioned **above the top bar** and spans the **full width of the viewport**.
 
 ![Alignment & Placement](banner/alignment-placement-7171-11198.png)
 
-_Figure: On the XL viewport the dark Promo Banner with the link "Promo Banner Link" and a close button sits above the top bar, which holds the STIHL logo, "This is a Platform name", a "Search Site" field and icon buttons labelled "Label". The nav bar with "Button nav" items sits below it, and a purple bar labelled "Full" shows that the banner spans the full width of the viewport._
-
 #### Content Alignment
 
 On **viewports XL, L, M, content is centered (1)** within the banner. **On viewport S, it is left-aligned (2)** to make better use of available space.
 
 ![Content Alignment](banner/content-alignment-7171-11212.png)
-
-_Figure: Two dark promo banners with the link "Promo Banner Link" and a close button. Callout 1 marks the wider banner (viewports XL, L, M) whose content is centered on a dashed vertical line labelled "center"; callout 2 marks the narrower banner (viewport S) whose content is left-aligned to a dashed line labelled "left"._
 
 ### Sizing
 
@@ -109,8 +102,6 @@ The banner has a **maximum height of 48px on XL, L, and M viewports (1)**. On **
 
 ![Height](banner/height-7171-11229.png)
 
-_Figure: Two dark promo banners with the text "Longer Promo Banner Copy Lorem ipsum dolor sit amet". The wider banner (M viewport) keeps the text on one line and has a height marked "48px"; the narrower banner (S viewport) wraps the text onto two lines and its height is marked "dynamic"._
-
 ## Content and Assets
 
 ### Maximum Character
@@ -119,16 +110,12 @@ The maximum character count should not exceed **65 characters**. Depending on th
 
 ![Maximum Character](banner/maximum-character-7171-11253.png)
 
-_Figure: Two banners illustrating character length. The dark banner holds one long text, "Longer Banner Copy Lorem ipsum dolor sit amet, consectetur lorem", with a link chevron and close button. The light grey banner splits the copy into three short items, "Longer Banner Copy", "Lorem ipsum dolor sit" and "amet consectetur lorem", each with its own icon, followed by a close button._
-
 ### Overflow
 
 1. On **XL, L, and M viewports**, banner content remains on a **single line (no overflow)**.
 1. On **S viewports, overflow is allowed** and the banner will expand in height, but is limited to a **maximum of two lines of text**.
 
 ![Overflow](banner/overflow-7171-11260.png)
-
-_Figure: Two dark promo banners with a percent icon, the text "Longer Promo Banner Copy Lorem ip sum dolor sit amet, consectetur", a chevron and a close button. Callout 1 marks the wide banner (XL, L, M) where the text stays on a single line; callout 2 marks the narrow banner (S) where the text wraps onto two lines and the banner grows in height._
 
 ### Pairing
 
@@ -142,23 +129,17 @@ A **maximum of two banners** can be displayed at the same time:
 
 ![Pairing](banner/pairing-7171-11272.png)
 
-_Figure: Two page headers, each with two banners stacked above the top bar (STIHL logo, "This is a Platform name", "Search Site") and nav bar ("Button nav"). The first has the dark Default banner "Promo Banner Link" (callout 1) and the second has the orange Highlight banner (callout 2); in both a light grey Secondary banner with three "Text Element" items (callout 3) sits below it._
-
 #### Combinations
 
 Do not combine the Default and Highlight variants.
 
 ![Combinations](banner/combinations-7171-11291.png)
 
-_Figure: Don't: an orange Highlight banner and a dark Default banner, both with "Promo Banner Link", are stacked above the top bar and nav bar. This is wrong because the Default and Highlight variants must not be combined._
-
 #### Actions and hierachy
 
 Avoid including multiple actions per banner. Focus on a single, clear call to action.
 
 ![Actions and hierachy](banner/actions-and-hierachy-7171-11304.png)
-
-_Figure: Don't: a single dark banner above the top bar contains three links, "Link to the Promotion", "Link to the participate Raffel" and "Copy Code: STIHL25 for free shipping" with a copy icon, plus a close button. This is wrong because a banner should offer one clear call to action, not multiple actions._
 
 ### Pattern
 
@@ -172,8 +153,6 @@ An **icon (1),** paired with a **link component (2)** that directs users to the 
 
 ![Promo](banner/promo-7171-11335.png)
 
-_Figure: Two promo banners, a dark one reading "Only this week free delivery" with a delivery truck icon and an orange one reading "Up to 40% off all Chainsaw models" with a percent icon, each with a chevron and close button. In both, callout 1 points at the icon and callout 2 points at the link text._
-
 #### USPs
 
 The USP (Unique Selling Proposition) pattern uses the Secondary banner variant. It can contain **up to three text elements with icons** to visually support the content.
@@ -182,8 +161,6 @@ This pattern is most often used to communicate USPs or other non-essential or su
 
 ![USPs](banner/usps-7171-11348.png)
 
-_Figure: Secondary banner on a grey background used as a USP bar, with three icon plus text elements side by side, "Versandkostenfreie ab 49€" (box icon), "Lieferung oder Abholung vor Ort" (truck icon) and "30 Tage Rückgaberecht" (return arrow icon), and a close button at the right end._
-
 #### Status
 
 Don’t display status messages (e.g. success, error, or warning) in the Promotion Banner. Use the Notification component instead, as it is already optimized with the correct ARIA roles and is properly interpreted by assistive technologies.
@@ -191,8 +168,6 @@ Don’t display status messages (e.g. success, error, or warning) in the Promoti
 > **Note:** An optimized Information variant for specific use cases with documentation will be added in the future.
 
 ![Status](banner/status-7171-11355.png)
-
-_Figure: Header on a desktop viewport (xl) with a yellow warning Notification above the top bar and nav bar, titled "Important Safety Notice" with a text and link about a product recall and a close button, shown instead of a promotional banner. The top bar has the STIHL logo, "This is a Platform name", a "Search Site" field and icon buttons labelled "Label", and the nav bar has seven "Button nav" items._
 
 ## Behavior
 
@@ -204,23 +179,17 @@ _Figure: Header on a desktop viewport (xl) with a yellow warning Notification ab
 
 ![Dismissibility](banner/dismissibility-7171-11370.png)
 
-_Figure: Default promo banner on a dark background at viewport l, centered truck icon with the link "Only this week free delivery" and a chevron, and a close button at the right end that makes the banner dismissible._
-
 #### Focus order
 
 In a promo banner, the focus order should **start with the first interactive element in the banner (1) followed by the next interactive element (2) in this case the close button**. The text itself is not focusable but must be accessible to screen readers.
 
 ![Focus order](banner/focus-order-7171-11376.png)
 
-_Figure: Default promo banner with the focus order marked by two numbered callouts. Callout 1 points at the link "Only this week free delivery", the first focusable element, and callout 2 points at the close button at the right end, the second focusable element; both show a focus outline._
-
 #### Status
 
 If a **Notification is used in the banner area to display a status message**, no Promotional Banner should be shown at the same time. This ensures clarity and avoids competing messages.
 
 ![Status](banner/status-7171-11384.png)
-
-_Figure: Don't example: a yellow warning Notification ("Important Safety Notice" with a recall text and link) is displayed directly above an orange highlight promo banner ("Promo Banner Link") and the top bar and nav bar at viewport l. A Notification used for a status message must not appear together with a promotional banner because the two compete for attention._
 
 ### Viewport behavior
 
@@ -229,8 +198,6 @@ _Figure: Don't example: a yellow warning Notification ("Important Safety Notice"
 When a Default or Highlight banner is used alone, it remains visible across all viewports.
 
 ![Primary or Highlight banner](banner/primary-or-highlight-banner-7171-11399.png)
-
-_Figure: Orange highlight promo banner ("Promo Banner Link" with a close button) shown above the top bar and nav bar on viewport l, and below it the same banner above the top bar on viewport s, showing that a banner used alone stays visible on both viewports._
 
 #### Secondary Banner
 
@@ -241,8 +208,6 @@ When using the secondary banner alone or in combination with another banner:
 
 ![Secondary Banner](banner/secondary-banner-7171-11411.png)
 
-_Figure: Orange highlight banner with a grey secondary banner below it (three "Text Element" items with icons and a close button) above the top bar and nav bar on viewport l, marked with callout 1. An arrow leads to viewport s, marked with callout 2, where only the orange highlight banner remains above the top bar and the secondary banner is hidden._
-
 ### Scroll behavior
 
 1. **Default (Start)** On initial loading of the page the banner is visible.
@@ -251,8 +216,6 @@ _Figure: Orange highlight banner with a grey secondary banner below it (three "T
 1. **Back to top** Only when reaching the top of the page the banner is shown again.
 
 ![Scroll behavior](banner/scroll-behavior-7171-11432.png)
-
-_Figure: Four numbered states of a page header during scrolling. 1: "Banner", "Top Bar" and "Nav Bar" all visible. 2 (after scrolling down, mouse icon with a double down chevron): only "Top Bar". 3 (after scrolling up, mouse icon with a double up chevron): "Top Bar" and "Nav Bar" without the banner. 4 (back at the top): "Banner", "Top Bar" and "Nav Bar" visible again._
 
 ## Usage Guidelines
 
@@ -268,8 +231,6 @@ Components are chosen based on their level of urgency:
 
 ![Functionality & Priority](banner/functionality-priority-9902-2911.png)
 
-_Figure: Three components ordered by urgency. Callout 1 marks a dialog with the heading "Heading", a close icon, a purple "Placeholder" content area and three buttons (a filled one and an outlined one on the left, an outlined one on the right). Callout 3 marks a grey info notification with the text "This is a notification message that guides the user.", a close icon and two buttons, below it a smaller toast with an info icon and the text "All files lorem ipsum", and a second callout 3 marks a dark promo banner with an image icon, "Promo Banner Link", a right chevron and a close icon._
-
 ### Use Cases
 
 #### System / Mandatory
@@ -281,8 +242,6 @@ _Figure: Three components ordered by urgency. Callout 1 marks a dialog with the 
 
 ![System / Mandatory](banner/system-mandatory-9902-2929.png)
 
-_Figure: Examples of system and mandatory messages. A grey info notification reads "The system will be unavailable on Monday, October 20, from 2:00 PM to 4:00 PM." with a close icon, a green success toast reads "Settings have been saved." with a close icon, and a yellow warning notification with a warning icon reads "Recall notice: Product XY has been recalled. Please visit www.example.com for safety and return details." On the right a white dialog with the heading "Cookies help us improve your experience." explains that clicking "Accept all" agrees to the use of cookies as described in the "Cookie Policy" link, with the buttons "Accept all" (filled) and "Manage preferences" (outlined)._
-
 #### Marketing / Engagement
 
 - **Sales & promotions** → Banner
@@ -292,16 +251,12 @@ _Figure: Examples of system and mandatory messages. A grey info notification rea
 
 ![Marketing / Engagement](banner/marketing-engagement-9902-2943.png)
 
-_Figure: Three full-width banners stacked vertically: a dark default banner with a mail icon and the text "Join our Newsletter" followed by a chevron, an orange highlight banner with a percent icon and "Up to 40% off all Chainsaw models" followed by a chevron, and a light grey banner with three USPs side by side, "Versandkostenfreie ab 49€" with a box icon, "Lieferung oder Abholung vor Ort" with a delivery truck icon and "30 Tage Rückgaberecht" with a return arrow icon. None of the banners has a close button._
-
 #### Informational
 
 - **Product / feature updates (non-critical)** → Banner
 - **Tips, nudges, reminders** → Banner
 
 ![Informational](banner/informational-9902-2951.png)
-
-_Figure: A light grey secondary banner without close button, with a bell icon, the bold text "We’ve just rolled out something new!" followed by the regular text "Check out the latest updates and improvements" and a chevron at the end._
 
 ## Examples
 
@@ -312,5 +267,3 @@ _Figure: A light grey secondary banner without close button, with a bell icon, t
 Banner focused on promotions, campaigns and USPs
 
 ![Examples](banner/examples-7171-11487.png)
-
-_Figure: E-shop page at breakpoint xl showing banners above the navigation: a dark default promo banner "Up to 40% off all Chainsaw models" with a close button, then a grey secondary USP banner with "Free shipping on orders over €49", "Delivery or local pickup available" and "30-day return policy". Below are the top-bar (STIHL logo, "Search Site" field, Contact, Dealer, Wishlist, Cart with badge "3", STIHL World, Login) and nav-bar (Products, Accessories, Professionals, Advice, Support), followed by a hero with the headline "OUTDOOR TIME. CHAINSAWS FROM STIHL." and a product teaser card "QUALITY AND EASE OF USE" with an "Offer" flag, "MS 180", "399,00 €", "from €399.00\*" and a highlight button "To the Offer"._

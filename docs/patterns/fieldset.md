@@ -13,12 +13,13 @@ keywords:
 figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
+figmaBranchKey: TlVGSJm4Jw7t1pm576J1Cb
 figmaNodeId: 8:154
-figmaVersion: "2419476884217641914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:49.041Z
-sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=8-154
+figmaVersion: "2417690314186680917"
+figmaVersionLabel: "Branch: DS-1544 Design | Global | Integration Slots Feature: Banner"
+figmaVersionCreatedAt: 2026-11-03T17:21:10Z
+syncedAt: 2026-12-08T11:48:49.405Z
+sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV/branch/TlVGSJm4Jw7t1pm576J1Cb/Branch?node-id=8-154
 ---
 
 # Fieldset
@@ -32,8 +33,6 @@ Overview:
 - It is possible to nest field sets, if the content thematically fit together.
 
 ![Fieldset](fieldset/fieldset-8-2331.png)
-
-_Figure: Top: the main fieldset component with the legend "Fieldset Legend Default Style", a description and five stacked inputs each with the label "Label", next to callout 1 stating that the fieldset is a container component, a pattern/template of the most common items that can be detached and filled with the form elements needed, with styling and spacing guidelines in the documentation. Bottom, "Examples of content variations": three fieldsets, one with five "Variation: Input" fields, one with Heading Style M legend containing a "Variation: Radio Group" with two "Radio Label" options (first checked), three inputs and a "Variation: Checkbox", and one with legend "Variation: Heading Style Utility M" and five labeled inputs._
 
 ### Further guidelines
 
@@ -77,8 +76,6 @@ Common components used in a fields can be:
 
 ![Anatomy](fieldset/anatomy-8-2588.png)
 
-_Figure: Fieldset anatomy with five numbered callouts: 1 points at the legend "Fieldset Legend Default Style", 2 at the optional info button right of the legend, 3 at the description text, 4 at the system feedback error message "Overall field set system feedback message" with an error icon, and 5 at the form element group highlighted in purple, containing two labeled inputs, a "Radio Group Legend" with three "Radio Label" options, another labeled input and a "Checkbox Label"._
-
 ### Legend styling
 
 #### Default vs. heading style
@@ -94,8 +91,6 @@ The field set legend can be styled customary:
 
 ![Default vs. heading style](fieldset/default-vs-heading-style-8-2607.png)
 
-_Figure: Two fieldsets side by side, each with legend "Fieldset Legend Default Style", a description and two labeled inputs. Callout 1 (left, default Utility M legend) marks a 2px gap between legend and description; callout 2 (right, used with heading styles) marks the increased 6px gap._
-
 ### Spacing recommendations
 
 #### Adjusted spacing depending on content
@@ -103,8 +98,6 @@ _Figure: Two fieldsets side by side, each with legend "Fieldset Legend Default S
 **Complex field sets profit from wider spacing** to clarify structure and clearer visual hierarchy.
 
 ![Adjusted spacing depending on content](fieldset/adjusted-spacing-depending-on-content-8-2628.png)
-
-_Figure: Do example: a complex fieldset with legend "Fieldset Legend Heading Style", a "Radio Group Legend" with two "Radio Label" options (first checked), three labeled inputs and a "Checkbox Label", with wider vertical spacing of 24 between each element group, which is right because complex fieldsets need wider spacing for clear structure and hierarchy._
 
 #### Do not use compact spacing in complex field sets.
 
@@ -116,8 +109,6 @@ The checkbox group is a variation of the field set.
 
 ![Do not use compact spacing in complex field sets.](fieldset/do-not-use-compact-spacing-in-complex-field-sets-8-2681.png)
 
-_Figure: Don't example: the same complex fieldset (legend "Fieldset Legend Heading Style", radio group, three labeled inputs, "Checkbox Label") with compact vertical spacing of 16 between elements, which is wrong because complex fieldsets should not use compact spacing; the checkbox group component has optimized compact spacing for that case._
-
 #### Combination of input fields
 
 Do not mix ‘size small’ and ‘size medium’ input fields in one fieldset in the same viewport.
@@ -125,8 +116,6 @@ Do not mix ‘size small’ and ‘size medium’ input fields in one fieldset i
 Note: It is okay to mix sizes in different steps, in e.g. a wizard, as long as they’re not in the same step.
 
 ![Combination of input fields](fieldset/combination-of-input-fields-8-2734.png)
-
-_Figure: Don't example: a fieldset with legend "Fieldset Legend Default Style", a description and five labeled inputs where the first two and the last are medium size and the third and fourth are visibly smaller, which is wrong because small and medium input sizes must not be mixed in one fieldset in the same viewport._
 
 ### Sizing
 
@@ -140,8 +129,6 @@ In the Figma component, the maximum width is set to the recommended 544px. ([Lin
 
 ![Maximum width](fieldset/maximum-width-3442-2932.png)
 
-_Figure: Two layouts of a fieldset (legend "Fieldset Legend Default Style", description, three labeled inputs) placed in the "CONTENT AREA NARROW" of a column grid. In the upper one the inputs fill the container width; in the lower one the container is wider, the inputs stop at the "recommended max. width 544px", and the dimension line "Container Width" spans the full content area._
-
 #### Maximum width of text container
 
 To ensure good readability the maximum width of the legend text container and description text container should not exceed 476px (14px\*34 calculation based on the font size).
@@ -150,13 +137,9 @@ To ensure good readability the maximum width of the legend text container and de
 
 ![Maximum width of text container](fieldset/maximum-width-of-text-container-8-2752.png)
 
-_Figure: Do example: a fieldset with the legend "Fieldset Legend Default Style" and a two-line description above five stacked inputs, each with a "Label". The legend and description text container is measured as "max. 476px (14px\*34)" wide and is narrower than the inputs below it._
-
 Do not exceed 476px, even when the module or grid is wider.
 
 ![Maximum width of text container](fieldset/maximum-width-of-text-container-8-2772.png)
-
-_Figure: Don't example: the same fieldset with the legend "Fieldset Legend Default Style", a description and five stacked inputs with "Label", but the description text container is stretched to the full width of the inputs and measured as "greater than 476px". This is wrong because the text container exceeds the 476px maximum, which hurts readability._
 
 ### Mobile behavior
 
@@ -168,8 +151,6 @@ In both cases the elements are positioned within the narrow grid, that is optimi
 
 ![Mobile behavior](fieldset/mobile-behavior-8-2811.png)
 
-_Figure: Two layouts of the same fieldset on a light red column grid: "desktop-small (1024-1535px)" and "mobile (320-767px)". On desktop the heading "LEGEND" is followed by the "Radio Group Legend" with two radio labels side by side, then input fields where "Label" fields can sit next to each other (a narrow and a wide field, a wide and a narrow field) and a select with the placeholder "Select", all inside a narrow column of the grid. On mobile the same elements are stacked vertically at full width, with the radio labels listed one below the other and every input on its own row._
-
 ## Content and Assets
 
 ### Simple text
@@ -179,8 +160,6 @@ _Figure: Two layouts of the same fieldset on a light red column grid: "desktop-s
 - Test the understandability of the copy in the form at all times.
 
 ![Simple text](fieldset/simple-text-8-2877.png)
-
-_Figure: Example of simple text: an input with the label "Machine number" and the short hint "For example: MS 170" above an empty input field._
 
 ### Nesting fieldsets
 
@@ -194,15 +173,11 @@ Examples
 
 ![Nesting fieldsets](fieldset/nesting-fieldsets-8-2885.png)
 
-_Figure: Nested fieldset structure with the heading "FIELDSET LEGEND HEADING STYLE" above two side-by-side inputs labelled "Label" and a single full-width "Label" input at the bottom. Callout 1 marks the pair of horizontally placed input fields, and callout 2 marks an inner group "Fieldset Legend Default Style" with a hint and five "Checkbox Label" items, a checkbox group in its own fieldset. The heading-style legend belongs to the main fieldset that spans all fields and fieldsets._
-
 ### Required indicator
 
 The whole field set can be set to required. In order to communicate this an **asterisk (1)** is shown next to the legend. When using the code component the asterisk will be shown automatically when component is set to required.
 
 ![Required indicator](fieldset/required-indicator-8-2910.png)
-
-_Figure: Two fieldsets side by side, one with the legend "Fieldset Legend Default Style\*" in default style and one in heading style, each containing a "Radio Group" with a description and two "Radio Label" options (first selected), three inputs with "Label" and a "Checkbox Label". Callout 1 points at the asterisk shown next to each legend, marking the whole fieldset as required._
 
 ### Inline link in the description
 
@@ -211,8 +186,6 @@ A fieldset description can contain an inline link **(1)**, depending on the use-
 [Inline Links→](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=168-6140)
 
 ![Inline link in the description](fieldset/inline-link-in-the-description-8-2925.png)
-
-_Figure: A fieldset with the legend "Fieldset Legend Heading Style" and a description that ends with the text "This is an Inline Link." with an external-link icon. Callout 1 points at the inline link; below it are a "Radio Group Legend" with two "Radio Label" options (first selected), three inputs with "Label" and a "Checkbox Label"._
 
 ## Behavior
 
@@ -227,8 +200,6 @@ If a fieldset contains invalid inputs, System Feedback should be shown in two wa
 1. **Input-specific System Feedback** – messages shown next to each invalid input, explaining the exact issue.
 
 ![Fieldset Validation](fieldset/fieldset-validation-8-2374.png)
-
-_Figure: A fieldset with the legend "Legende" and the description "Description (Optional)" containing invalid input; the other fields are blurred and one input with "Label" has a red border. Callout 1 points at the "Overall fieldset system feedback message" shown with an error icon below the description, and callout 2 points at the "System feedback message" shown below the invalid input._
 
 #### Overall System Feedback Variations
 
@@ -250,8 +221,6 @@ While both variations are supported, the **Notification Error Summary** is the p
 
 ![Overall System Feedback Variations](fieldset/overall-system-feedback-variations-8-2412.png)
 
-_Figure: Two variants of overall system feedback for a fieldset with the legend "Fieldset Legend Default Style" and the invalid inputs "Identification number" and "Name" (plus a valid "Branch" input), each with a "System feedback message". Callout 1 is the inline feedback "Invalid entries in your registration form. Please check the details below." below the legend; callout 2 is a Notification error summary above the fieldset with "Invalid entries. Please check the details below." and the links "Identification number not recognised." and "Name is missing."._
-
 ## Examples
 
 ### Checkout form
@@ -259,5 +228,3 @@ _Figure: Two variants of overall system feedback for a fieldset with the legend 
 This is an example of four following field sets, in a checkout form.
 
 ![Checkout form](fieldset/checkout-form-8-2468.png)
-
-_Figure: Checkout form "ORDER PROCESS" with the note "\*Mandatory Information", shown on desktop-small (1024-1535px) and mobile (320-767px) over a light red column grid with the STIHL logo header. It consists of four fieldsets: "BILLING ADDRESS" (checkbox "I am a business client", Title\* radios "Mr.", "Mrs.", "other", Surname\*, Name\*, Country\* select, ZIP-Code\*, City\*, Street name\*, Street number\*, Addition to address (optional), Phone Number (optional) with the hint "Please enter the phone in the following format (e.g. +49013909023)"), "DELIVERY ADDRESS" (checkbox "Billing Address and Delivery Adress are Identical" and the same fields), "Terms of Service" (checkbox "Accept Terms and Conditions") and "Newsletter" (checked checkbox "Sign up for the Newsletter"). On desktop radios and short fields such as ZIP-Code with City and Street name with Street number sit side by side, on mobile every element is stacked vertically._
