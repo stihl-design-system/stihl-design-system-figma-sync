@@ -246,3 +246,54 @@ export function AcceptAllDialog({
     </DSDialog>
   );
 }
+
+interface RemoveReviewDialogProps {
+  isOpen: boolean;
+  /** Title of the branch review */
+  title: string;
+  busy: boolean;
+  onRemove: () => void;
+  onClose: () => void;
+}
+
+/** Taking a branch review off the overview hides it for the whole team, so it asks first */
+export function RemoveReviewDialog({
+  isOpen,
+  title,
+  busy,
+  onRemove,
+  onClose,
+}: RemoveReviewDialogProps) {
+  return (
+    <DSDialog
+      isOpen={isOpen}
+      onClose={onClose}
+      header={
+        <DSHeading tag='h2' size='small'>
+          Remove this review from the overview?
+        </DSHeading>
+      }
+      footer={
+        <div className={styles.actions}>
+          <DSButton type='button' variant='outline' onClick={onClose}>
+            Cancel
+          </DSButton>
+          <DSButton type='button' loading={busy} onClick={onRemove}>
+            Remove review
+          </DSButton>
+        </div>
+      }
+    >
+      <div className={styles.form}>
+        <DSText>
+          The review of the Figma branch "{title}" disappears from the overview
+          for everyone.
+        </DSText>
+        <DSText size='small'>
+          The review itself stays: its link keeps working, with the decisions
+          made so far. The branch can be compared again at any time.
+        </DSText>
+      </div>
+    </DSDialog>
+  );
+}

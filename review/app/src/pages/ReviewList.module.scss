@@ -33,28 +33,38 @@
   list-style: none;
 }
 
-// DSLinkCard defaults to `height: fit-content`; stretch it to the grid row so
-// all cards in a row share the same height, with meta data and flags aligned
-// at the bottom.
+// All cards of a row share its height; the footer sits at the bottom, so dates and actions line up
 .card {
   height: 100%;
 }
 
+.cardContent {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: ds.$spacing-16;
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: ds.$spacing-8;
+}
+
 .cardFooter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: ds.$spacing-8 ds.$spacing-16;
+  align-items: center;
+  justify-content: space-between;
   margin-block-start: auto;
 }
 
-.item {
-  position: relative;
-}
-
-// Sits in the top right corner of a branch review; the heading leaves room for it
-.remove {
-  position: absolute;
-  top: ds.$spacing-8;
-  right: ds.$spacing-8;
-}
-
-.beside {
-  padding-inline-end: ds.$spacing-32;
+.flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: ds.$spacing-8;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }

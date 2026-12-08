@@ -1,9 +1,12 @@
 import {
+  DSActionCard,
   DSButton,
-  DSLinkCard,
+  DSFlag,
+  DSHeading,
   DSNotification,
   DSSkeleton,
   DSText,
+  DSTextUtility,
   DSTitle,
 } from '@stihl-design-system/components';
 import { useCallback, useEffect, useState } from 'react';
@@ -13,9 +16,10 @@ import {
 } from '../../../shared/manifest.ts';
 import { api } from '../api.ts';
 import { BranchCompare } from '../components/BranchCompare.tsx';
+import { RemoveReviewDialog } from '../components/Dialogs.tsx';
+import { RouteLink } from '../components/RouteLink.tsx';
 import { formatDate, REVIEW_STATUS, undecided } from '../lib/format.ts';
 import { usePageTitle } from '../lib/usePageTitle.ts';
-import { navigate } from '../router.ts';
 import styles from './ReviewList.module.scss';
 
 function progress(review: ReviewSummary): string {
@@ -33,6 +37,8 @@ export function ReviewList() {
   const [error, setError] = useState<string>();
   // The branch review that was just taken off the overview, while it can be brought back
   const [removed, setRemoved] = useState<ReviewSummary>();
+  // The branch review the dialog asks about before it is taken off the overview
+  const [asking, setAsking] = useState<ReviewSummary>();
   const [busy, setBusy] = useState<string>();
   // Counts up when a branch review leaves or returns: the branch section knows which comparisons still hold
   const [changes, setChanges] = useState(0);
@@ -53,11 +59,16 @@ export function ReviewList() {
         (next) => {
           setReviews(next);
           setRemoved(hide ? review : undefined);
+          setAsking(undefined);
           setError(undefined);
           setChanges((count) => count + 1);
         },
-        (failure: unknown) =>
-          setError(failure instanceof Error ? failure.message : String(failure))
+        (failure: unknown) => {
+          setAsking(undefined);
+          setError(
+            failure instanceof Error ? failure.message : String(failure)
+          );
+        }
       )
       .finally(() => setBusy(undefined));
   };
@@ -112,63 +123,80 @@ export function ReviewList() {
           <ul className={styles.reviews}>
             {reviews.map((review) => {
               const status = REVIEW_STATUS[review.status];
+              const heading = `review-${review.id}`;
               return (
-                <li key={review.id} className={styles.item}>
-                  <DSLinkCard
-                    href={`/r/${review.id}`}
+                <li key={review.id}>
+                  <DSActionCard
+                    aria={{ 'aria-labelledby': heading }}
                     className={styles.card}
-                    cardClassNames={{
-                      footerWrapper: styles.cardFooter,
-                      heading:
-                        review.branch !== null ? styles.beside : undefined,
-                    }}
-                    heading={{
-                      headingText: review.title,
-                      headingTag: 'h2',
-                      headingSize: 'small',
-                    }}
-                    flags={[
-                      { children: status.label, color: status.color },
-                      ...(review.branch !== null
-                        ? [{ children: 'Figma branch', color: 'status-info' }]
-                        : []),
-                      ...(review.id === latest
-                        ? [{ children: 'Latest', color: 'promo-neutral' }]
-                        : []),
-                    ]}
-                    flagListAriaLabel='Status'
-                    description={`${describeChanges(review.counts, review.texts)}. ${progress(review)}.`}
-                    metaData={`Created ${formatDate(review.createdAt)}${review.requestedBy ? `, requested by ${review.requestedBy}` : ''}`}
-                    onClick={(event) => {
-                      if (!event.metaKey && !event.ctrlKey && !event.shiftKey) {
-                        event.preventDefault();
-                        navigate(`/r/${review.id}`);
-                      }
-                    }}
-                  />
-                  {review.branch !== null && (
-                    // Beside the card, not in it: the whole card is a link
-                    <div className={styles.remove}>
-                      <DSButton
-                        type='button'
-                        variant='ghost'
-                        size='small'
-                        iconName='cross'
-                        hideLabel
-                        tooltip='Remove from this overview'
-                        loading={busy === review.id}
-                        onClick={() => move(review, true)}
-                      >
-                        Remove the review of {review.title} from this overview
-                      </DSButton>
-                    </div>
-                  )}
+                    classNameContentWrapper={styles.cardContent}
+                  >
+                    {/* Makes the whole card the link to the review; the action in the footer stays its own control */}
+                    <DSActionCard.PrimaryAction
+                      linkComponent={<RouteLink to={`/r/${review.id}`} />}
+                    >
+                      Open the review {review.title}
+                    </DSActionCard.PrimaryAction>
+                    <DSActionCard.Header className={styles.cardHeader}>
+                      <DSHeading tag='h2' size='small' id={heading}>
+                        {review.title}
+                      </DSHeading>
+                      <DSText>
+                        {describeChanges(review.counts, review.texts)}.{' '}
+                        {progress(review)}.
+                      </DSText>
+                      <ul className={styles.flags} aria-label='Status'>
+                        <li>
+                          <DSFlag color={status.color}>{status.label}</DSFlag>
+                        </li>
+                        {review.branch !== null && (
+                          <li>
+                            <DSFlag color='status-info'>Figma branch</DSFlag>
+                          </li>
+                        )}
+                        {review.id === latest && (
+                          <li>
+                            <DSFlag color='promo-neutral'>Latest</DSFlag>
+                          </li>
+                        )}
+                      </ul>
+                    </DSActionCard.Header>
+                    <DSActionCard.Footer className={styles.cardFooter}>
+                      <DSTextUtility size='small'>
+                        Created {formatDate(review.createdAt)}
+                        {review.requestedBy &&
+                          `, requested by ${review.requestedBy}`}
+                      </DSTextUtility>
+                      {review.branch !== null && (
+                        <DSButton
+                          type='button'
+                          variant='ghost'
+                          size='small'
+                          iconName='cross'
+                          isFlush
+                          aria={{
+                            'aria-label': `Remove the review of ${review.title} from this overview`,
+                          }}
+                          onClick={() => setAsking(review)}
+                        >
+                          Remove
+                        </DSButton>
+                      )}
+                    </DSActionCard.Footer>
+                  </DSActionCard>
                 </li>
               );
             })}
           </ul>
         )}
       </div>
+      <RemoveReviewDialog
+        isOpen={asking !== undefined}
+        title={asking?.title ?? ''}
+        busy={busy !== undefined}
+        onRemove={() => asking && move(asking, true)}
+        onClose={() => setAsking(undefined)}
+      />
     </main>
   );
 }
