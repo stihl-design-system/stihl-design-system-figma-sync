@@ -170,10 +170,9 @@ export function ReviewList() {
                       {review.branch !== null && (
                         <DSButton
                           type='button'
-                          variant='ghost'
+                          variant='outline'
                           size='small'
                           iconName='cross'
-                          isFlush
                           aria={{
                             'aria-label': `Remove the review of ${review.title} from this overview`,
                           }}
