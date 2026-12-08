@@ -13,12 +13,13 @@ keywords:
 figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
+figmaBranchKey: TlVGSJm4Jw7t1pm576J1Cb
 figmaNodeId: 7:19
-figmaVersion: "2419476884217641914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:50.375Z
-sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7-19
+figmaVersion: "2417690314186680917"
+figmaVersionLabel: "Branch: DS-1544 Design | Global | Integration Slots Feature: Banner"
+figmaVersionCreatedAt: 2026-11-03T17:21:10Z
+syncedAt: 2026-12-08T11:07:42.541Z
+sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV/branch/TlVGSJm4Jw7t1pm576J1Cb/Branch?node-id=7-19
 ---
 
 # Title
@@ -31,8 +32,6 @@ Overview:
 - The stand line is a special character implemented in the STIHL Contraface Digital Display Title font.
 
 ![Title](title/title-7-87.png)
-
-_Figure: Overview of the Title component in a 2 by 2 grid, each cell showing the text "Title Component" followed by the short stand line dash. The top row uses Font-styling "Heading XL" and the bottom row "Heading L"; the left column is for viewports desktop-large, desktop-medium and desktop-small, the right column for tablet and mobile, where the text is set slightly smaller._
 
 ### Related elements
 
@@ -53,8 +52,6 @@ In the component the two elements are separate to ensure proper function in Figm
 
 ![Anatomy](title/anatomy-7-119.png)
 
-_Figure: Anatomy of the Title component, shown as the text "Title Component" with a short dash beneath its left edge. Callout 1 points at the title text and callout 2 points at the stand line, the dash below it._
-
 ### Stand Line
 
 As the brand’s definitive typographical distinguishing feature, primary, emotional headlines are always presented in as large a format as possible in STIHL Contraface Digital Display Title.
@@ -66,8 +63,6 @@ The stand line is a special character implemented in the STIHL Contraface Digita
 Mac: Alt + F PC: Alt + 0131 More guidelines can be found in the [STIHL Brand Portal](https://brandportal.stihl.com/de/basiselemente/typografie)
 
 ![Stand Line](title/stand-line-7-128.png)
-
-_Figure: A white square showing the stand line, a short thick horizontal black bar, next to the heading "SPECIAL CHARACTER" and the keyboard shortcuts for typing it: "Mac: Alt + F" and "PC: Alt + 0131"._
 
 ### Spacing Guidelines
 
@@ -91,7 +86,5 @@ Spacing **below** the Title
 The exact spacing depends on context — always prioritize clarity and readability.
 
 ![Spacing Guidelines](title/spacing-guidelines-9322-53.png)
-
-_Figure: Four page mockups with a STIHL header, the "Title Component" with stand line and a grey content area, annotated with spacing tokens. Callout 1 (top row) is the variant with breadcrumbs "Home / ... / Previous level / Current": "spacing-24" sits between header and breadcrumbs, "spacing-dynamic-m" between breadcrumbs and title, and below the title either "spacing-dynamic-xs" (left) or "spacing-0" (right, content directly below). Callout 2 (bottom row) is the variant without breadcrumbs: "spacing-dynamic-l" sits between header and title, and below the title again either "spacing-dynamic-xs" (left) or "spacing-0" (right). Measurements in the figure: 0px._
 
 ## Examples

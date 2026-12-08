@@ -17,12 +17,13 @@ keywords:
 figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
+figmaBranchKey: TlVGSJm4Jw7t1pm576J1Cb
 figmaNodeId: 5381:18
-figmaVersion: "2419476884217641914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:44.953Z
-sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=5381-18
+figmaVersion: "2417690314186680917"
+figmaVersionLabel: "Branch: DS-1544 Design | Global | Integration Slots Feature: Banner"
+figmaVersionCreatedAt: 2026-11-03T17:21:10Z
+syncedAt: 2026-12-08T11:07:38.206Z
+sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV/branch/TlVGSJm4Jw7t1pm576J1Cb/Branch?node-id=5381-18
 ---
 
 # Navigation
@@ -65,15 +66,11 @@ Depending on the product context and content complexity, the navigation system c
 
 ![Navigation Structural Patterns](navigation/navigation-structural-patterns-6830-53517.png)
 
-_Figure: \[unverified\] Wireframe of the Mega Navigation structural pattern, labelled "Header" and made up of a "Top Bar", a "Nav Bar", an optional "Utility Menu (Optional)" and an open "Mega Menu" panel below the Nav Bar._
-
 **Dropdown Navigation**
 
 **Recommended for:** Smaller brand and marketing platforms or portals with moderate content depth. **Must have:** Top Bar, Nav Bar, Dropdown Menu **Optional:** Utility Menu
 
 ![Navigation Structural Patterns](navigation/navigation-structural-patterns-6830-53546.png)
-
-_Figure: \[unverified\] Wireframe of the Dropdown Navigation structural pattern, labelled "Header" and made up of a "Top Bar", a "Nav Bar", an optional "Utility Menu (Optional)" and a "Dropdown Menu" opening below the Nav Bar._
 
 **Sidebar Navigation**
 
@@ -81,15 +78,11 @@ _Figure: \[unverified\] Wireframe of the Dropdown Navigation structural pattern,
 
 ![Navigation Structural Patterns](navigation/navigation-structural-patterns-6830-53575.png)
 
-_Figure: \[unverified\] Wireframe of the Sidebar Navigation structural pattern, labelled "Header" and made up of a "Top Bar", an optional "Nav Bar (Optional)", an optional "Utility Menu (Optional)" and a "Sidebar" for the section navigation._
-
 **Reduced Navigation**
 
 **Recommended for:** Focused flows like checkout, onboarding, or standalone tools. **Must have:** Top Bar
 
 ![Navigation Structural Patterns](navigation/navigation-structural-patterns-6830-53487.png)
-
-_Figure: \[unverified\] Wireframe of the Reduced Navigation structural pattern, where the "Header" consists only of a "Top Bar"._
 
 #### Contribute
 
@@ -105,15 +98,9 @@ The navigation is optimized for browsing and product discovery. It provides acce
 
 ![Mega Navigation: Examples](navigation/mega-navigation-examples-6558-29974.png)
 
-_Figure: \[unverified\] E-Shop example of the Mega Navigation on desktop in its closed state ("Desktop closed"): a secondary promo-banner with the USPs "Free shipping on orders over €49", "Delivery or local pickup available" and "30-day return policy", a top-bar with "Search Site", "Contact", "Dealer", "Wishlist", "Cart" (badge "3"), "STIHL World" and "Login", and a nav-bar with "Products", "Accessories", "Professionals", "Advice" and "Support", above a hero with the "Offer" flag, product "MS 180" at "399,00 €" and a highlight button "To the Offer"._
-
 ![Mega Navigation: Examples](navigation/mega-navigation-examples-6833-52880.png)
 
-_Figure: \[unverified\] E-Shop example of the Mega Navigation on desktop with the utility menu open ("Desktop open"): the top-bar action items "Contact", "Dealer", "Wishlist" and "Cart" (badge "3") sit left of a vertical divider, and the "Login" item is active with a chevron, expanding a right-aligned utility-menu containing a filled "Log in" button, a ghost "Create Account" button, a horizontal divider and the links "My Orders", "My saved items" and "My reservations"; the promo-banner, "Search Site" and the nav-bar items "Products", "Accessories", "Professionals", "Advice" and "Support" remain visible._
-
 ![Mega Navigation: Examples](navigation/mega-navigation-examples-6833-53286.png)
-
-_Figure: \[unverified\] E-Shop example of the Mega Navigation on mobile ("Mobile closed & open"): the closed state shows a top-bar with logo, "Search Site", "Cart" (badge "3"), "Login" and a "Menu" button above the "Offer" hero for "MS 180" at "399,00 €", and the open state shows a full-width menu listing "Products", "Accessories", "Professionals", "Advice" and "Support" with right-pointing nav buttons, a divider, and the horizontal action items "STIHL World" (with chevron), "Dealer", "Wishlist" and "Contact"._
 
 ## Dropdown Navigation: Examples
 
@@ -125,15 +112,9 @@ A content-driven structure highlights brand identity, services, press, and compa
 
 ![Dropdown Navigation: Examples](navigation/dropdown-navigation-examples-6833-54416.png)
 
-_Figure: Corporate example of the Dropdown Navigation on desktop in its closed state ("Desktop closed"): an orange STIHL logo with "Corporate", a "Search Site" field in the centre, the "Contact" and "English" items at the right, and below them a nav-bar with the chevron items "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press", followed by a hero photo with the title "Welcome to STIHL"._
-
 ![Dropdown Navigation: Examples](navigation/dropdown-navigation-examples-6833-55224.png)
 
-_Figure: Desktop open state of the corporate header in a browser frame: the STIHL logo with "CORPORATE", a "Search Site" field, "Contact" and the "English" action item with an open arrow, and a nav bar with "About STIHL", "Sustainability" (open), "Careers", "STIHL Journal" and "Press". The "Sustainability" dropdown lists "STIHL sustainability strategy", "Education and people", "Economic sustainability", "Social engagement", "Climate strategy", "Environmental protection" and "STIHL and the rainforest". The language utility menu is also open below "English" with a "Search Language" field, "Global Sites" ("Global / English", "Global / Español", "Global / Français", "Global / Portugals") and "Local Sites" ("Deutschland / Deutsch" selected, "Argentina / Español"). The page below shows a hero image with the title "WELCOME TO STIHL"._
-
 ![Dropdown Navigation: Examples](navigation/dropdown-navigation-examples-6833-54513.png)
-
-_Figure: \[unverified\] Corporate example of the Dropdown Navigation on mobile ("Mobile closed & open"): the closed state shows a compact top-bar with logo, "Search Site" and a "Menu" button above the "Welcome to STIHL" hero, and the open state shows a full-width menu with right-pointing nav buttons "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press", a divider, and the horizontal action items "English" and "Contact"._
 
 ## Sidebar Navigation: Examples
 
@@ -147,11 +128,7 @@ The sidebar provides fast access to categories and search functions, supporting 
 
 ![Sidebar Navigation: Examples](navigation/sidebar-navigation-examples-7133-35827.png)
 
-_Figure: Desktop layout of the STIHL Service Communication tool: a top-bar with STIHL logo, platform name SERVICE COMMUNICATION, a search field ("Search for products, descriptions, documents") and the icon actions Picklist, Bookmarks, Help and the user avatar "MM", above a nav-bar with Catalogue, Bar & Chain Finders, Utilities and Support News. Below it a left sidebar titled "MS 180" with an info icon lists Assemblies (active, 30), Parts Lists (234), Documents (5), Technical Data, Repair Times, Bar & chain combinations, Service kits (2), Service Packages, Support News (5), Cutting Attachments (23) and Special Tools (46), next to the main content with breadcrumb, the heading "Assemblies", a search field, a "System choice" / "A - Z" toggle and a grid of assembly cards such as Muffler and Rewind Starter._
-
 ![Sidebar Navigation: Examples](navigation/sidebar-navigation-examples-7133-36200.png)
-
-_Figure: Two mobile screens of the Service Communication tool, closed and open. The closed screen shows the top-bar with logo and platform name, a "Search Site" field and a "Menu" button, then breadcrumb, the title "MS 180", "Add to bookmarks", "Download as PDF", a search field, a "System choice" / "A - Z" toggle and cards. The open screen shows a side menu with a close icon, the entries Catalogue, Bar & Chain Finders, Utilities and Support News with chevrons, and below a divider Picklist, Bookmarks and Help, while the page behind is dimmed._
 
 **Connected Portal**
 
@@ -159,11 +136,7 @@ A logged-in user portal designed to navigate between tools and manage STIHL prod
 
 ![Sidebar Navigation: Examples](navigation/sidebar-navigation-examples-6833-55606.png)
 
-_Figure: Desktop layout of the STIHL Connected portal: a top-bar with the Connected logo and platform name CONNECTED, the "STIHL World" menu and the user avatar "MM", and an expandable left sidebar with the group Fleet Management (Equipment active with sub-item Filtered lists, badge 3, Connected Hub, Energy Evaluation), the group Organization (Teams, Employees, Organization Settings, Maintenance Settings), and Contact and Legal Information at the bottom. The main area shows the heading "EQUIPMENT (12)" with Filter, search, Add equipment and Export list buttons above a sortable table with the columns Nickname, Model, Category, Drive and Serial number._
-
 ![Sidebar Navigation: Examples](navigation/sidebar-navigation-examples-6833-55655.png)
-
-_Figure: Two mobile screens of the Connected portal, closed and open. The closed screen shows the top-bar with the Connected logo, "STIHL World", the avatar "MM" and a "Menu" button above the heading "EQUIPMENT (12)", a Filter button, a search field and a table with the Nickname column. The open screen shows a side menu with a close icon and the groups Fleet Management (Equipment active, Filtered lists with badge 3, Connected Hub, Energy Evaluation), Organization (Teams, Employees, Organization Settings, Maintenance Settings) and Contact and Legal Information, with the page behind dimmed._
 
 ## Reduced Navigation: Examples
 
@@ -175,11 +148,7 @@ A minimal, linear flow that guides users step-by-step through the purchase proce
 
 ![Reduced Navigation: Examples](navigation/reduced-navigation-examples-6838-60728.png)
 
-_Figure: Desktop checkout page with a reduced top-bar that contains only the STIHL logo and a lock icon with the text "Sicherer Checkout-Prozess", without navigation or utility actions. Below it the page shows the link "Zurück zum Warenkorb", the heading "BESTELLPROZESS", step 1 "Lieferoptionen", the article FSA 50, AutoCut C 3-2 and two delivery options, "Lieferung" (selected) and "Abholung im Fachhandel"._
-
 ![Reduced Navigation: Examples](navigation/reduced-navigation-examples-6838-61101.png)
-
-_Figure: Mobile checkout page with a reduced top-bar that contains only the STIHL logo and a lock icon with the text "Sicherer Checkout-Prozess". Below it the page shows the link "Zurück zum Warenkorb", the heading "BESTELLPROZESS", a stepper with the steps 1 to 5, the heading "LIEFEROPTIONEN", the subheading "VERSANDFÄHIGE ARTIKEL" and a product image of a trimmer._
 
 ## Header: Overview
 
@@ -191,8 +160,6 @@ It includes links to key sections — like **Home**, **Products**, or **Services
 
 ![Header: Overview](navigation/header-overview-6583-79294.png)
 
-_Figure: Schematic of the Header, labelled "Header": a wide container with a "Top Bar" at the top and below it a "Nav Bar (Optional)". A "Utility Menu (Optional)" box overlaps the right end of the Top Bar and Nav Bar and extends below them._
-
 ### Header Variants
 
 #### Top Bar – Only The basic version of the Header.
@@ -201,15 +168,11 @@ In addition to displaying **logos** and **platform names**, the Top Bar includes
 
 ![Top Bar – Only The basic version of the Header.](navigation/top-bar-only-the-basic-version-of-the-header-6576-37764.png)
 
-_Figure: Top Bar as the basic version of the Header: the STIHL logo with the platform name "PLATFORM NAME", a rounded search field "Search Site" with a magnifier icon and a "Contact" icon action with an envelope._
-
 #### Top Bar + Nav Bar Adds a primary navigation layer to the Top Bar.
 
 The Nav Bar represents the **primary level of navigation** and defines the core structure of the site or application. It includes links to key sections — such as Products, Services, or Blog — guiding users through the main content and helping them understand the overall offering. [Go to Nav Bar →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=6583-59828)
 
 ![Top Bar + Nav Bar Adds a primary navigation layer to the Top Bar.](navigation/top-bar-nav-bar-adds-a-primary-navigation-layer-to-the-top-b-6583-79722.png)
-
-_Figure: Top Bar with a Nav Bar below it. The Top Bar shows the STIHL logo, a "Search Site" field and the icon actions Contact, Dealer, Wishlist and Cart with a badge showing 3. The Nav Bar underneath lists the primary navigation entries Products, Accessories, Professionals, Advice and Support._
 
 #### Top Bar + Nav Bar (Optional) + Utility Menu A fully featured header, enhanced with a Utility Menu.
 
@@ -217,15 +180,11 @@ The Utility Menu is a popover component that provides quick access to **essentia
 
 ![Top Bar + Nav Bar (Optional) + Utility Menu A fully featured header, enhanced with a Utility Menu.](navigation/top-bar-nav-bar-optional-utility-menu-a-fully-featured-heade-6583-79430.png)
 
-_Figure: Desktop header with the STIHL logo, a "Search Site" field, the top bar items "Contact", "Dealer", "Wishlist", "Cart" with a badge of 3, the open "STIHL World" action item and "Login", above a nav bar with "Products", "Accessories", "Professionals", "Advice" and "Support". The utility menu opens below "STIHL World" as a popover with the title "STIHL World", the action items "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App" and "Product Advisor" with app icons, a separator and the "All Services & Apps" button with an external link icon._
-
 #### Top Bar – reduced Minimal header for focused user flows.
 
 The reduced variant of the Top Bar is typically used in **focused flows**, such as the checkout process, where minimizing navigation elements helps reduce distractions. [Go to Top bar →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=6576-38939)
 
 ![Top Bar – reduced Minimal header for focused user flows.](navigation/top-bar-reduced-minimal-header-for-focused-user-flows-6583-79419.png)
-
-_Figure: Reduced Top Bar (grid variant main, breakpoint l, brand add-on false, number areas 1) for a focused flow: only the orange STIHL logo on the left and a lock icon with the text "Sicherer Checkout-Prozess" next to it, with no search, action items or avatar, above an empty page area._
 
 #### Contribute
 
@@ -236,8 +195,6 @@ Contribute to improving this component by sharing your feedback, asking question
 > The Header is provided as a frame that includes the two components: Top Bar and Nav Bar. This structure allows for easy customization and flexibility when adapting or modifying the components within the header container.
 
 ![Header: Pattern](navigation/header-pattern-6240-50805.png)
-
-_Figure: The Header pattern at four viewports. At "viewport: XL" and "viewport: L" a Top Bar (logo, "Search Site" field, six icon action items labelled "Label" with a divider before the last two) sits above a Nav Bar row of seven "Button nav" items. At "viewport: M" and "viewport: S" only the Top Bar is shown, with the search field moved below the logo and action items, and fewer action items at S._
 
 ### Further guidelines
 
@@ -265,8 +222,6 @@ Overview:
 - **Common elements include:** Search, Cart, Wishlist, Language Selector, and User Profile.
 
 ![Header: Top Bar](navigation/header-top-bar-5381-2193.png)
-
-_Figure: Overview of the Top Bar main component on a matrix: columns "brand add-on: false" (logo only) and "brand add-on: true" (logo plus "This is a Platform name"), rows "number areas: 1" and "number areas: 2" each for "grid variant: main" and "grid variant: full". Each cell shows the four breakpoints from XL down to S; one-area bars have logo and action items, two-area bars add the "Search Site" field, which moves below the logo at M and S, and with the add-on at S the platform name wraps onto two lines._
 
 ### Further guidelines
 
@@ -308,8 +263,6 @@ The Top Bar consists of the following layout areas, which build on each other in
 
 ![Anatomy](navigation/anatomy-6576-39330.png)
 
-_Figure: Anatomy of the Top Bar (grid variant main, breakpoint xl, brand add-on false, number areas 2) with three coloured areas: a is the Brand Area (green) holding the STIHL logo, b is the Primary Area (yellow) holding the "Search Site" field, and c is the Secondary Area (blue) holding the action items Contact, Dealer, Wishlist, Cart (badge 3), STIHL World with a chevron, and the "MM" avatar._
-
 ### Area Configuration & Content
 
 When using the Top Bar the user can chose between using one or two areas besides the brand area. There are two layout ways to use these areas:
@@ -336,8 +289,6 @@ Alignment and spacing may vary based on the elements included.
 
 ![Two-Area Layout](navigation/two-area-layout-7624-39982.png)
 
-_Figure: Three Top Bars in the two-area layout, each with a Brand Area (a, logo plus "Brand Add-on") on the left and a Primary Area (b) to its right. Callout 1 points at the Top Bar Nav action items (Contact, Dealer, Wishlist, Cart with badge 3, STIHL World, "MM" avatar), callout 2 at the "Search Site" field in the second bar and at the icon-text combination "Secure Checkout" in the third bar._
-
 #### Three-Area Layout
 
 **Includes**:
@@ -362,8 +313,6 @@ Secondary Area
 
 ![Three-Area Layout](navigation/three-area-layout-7624-41127.png)
 
-_Figure: Top Bar in the three-area layout: the Brand Area (a, green) with the STIHL logo, the Primary Area (yellow) with the "Search Site" field, and the Secondary Area (c, blue) with the Top Bar Nav items Contact, Dealer, Wishlist, Cart (badge 3), STIHL World and the "MM" avatar. Callout 1 points at the search field in the Primary Area and callout 2 at the Top Bar Nav in the Secondary Area._
-
 ### Responsive Behaviour
 
 The Top Bar adapts fluidly across viewports. Its behavior depends on the number of active areas (Brand, Primary, Secondary) and the presence of brand add-ons.
@@ -383,8 +332,6 @@ Primary Area
    - **Breakpoint** **s**: Brand Area and Primary Area are stacked vertically for clarity and space management
 
 ![Top Bar responsive behavior – Two-area layout](navigation/top-bar-responsive-behavior-two-area-layout-6576-39553.png)
-
-_Figure: Responsive behavior of the two-area Top Bar, as schematic area blocks next to real bars at breakpoints xl, l, m and s. Callout 1, "Two-area layout (Default)": Brand Area and Primary Area stay side by side in one row at every breakpoint. Callout 2, "Two-area layout (with Brand Add-On)": the Brand Area includes the Brand Add-On ("This is a Platform name") and stays in one row at xl, l and m, but at s the Primary Area is stacked below the Brand Area._
 
 #### Top Bar responsive behavior – Three-area layout
 
@@ -406,8 +353,6 @@ Secondary Area
 
 ![Top Bar responsive behavior – Three-area layout](navigation/top-bar-responsive-behavior-three-area-layout-6576-39460.png)
 
-_Figure: Responsive behavior of the three-area Top Bar, as schematic blocks (Brand Area, Primary Area, Secondary Area) next to real bars at breakpoints xl, l, m and s. Callout 1, "Three-area layout (Default)": all three areas are in one row at xl and l; at m and s the Primary Area with the "Search Site" field drops below the Brand Area and Secondary Area. Callout 2, "Three-area layout (with Brand Add-On)": same at xl and l and at m; at s the Brand Area with Brand Add-On is on top and the Primary Area and Secondary Area sit side by side below it._
-
 #### Combinations and flexibility
 
 The responsive behaviors described above are **recommended best practices** and have been tested for usability and performance.
@@ -417,8 +362,6 @@ However, specific use cases may require different responsive approaches. Its com
 For example, if the Search function should be prominent on desktop but takes a secondary role on tablet and mobile, it can be displayed as a full **Search Field** on desktop and as an **Action Item** on smaller screens.
 
 ![Combinations and flexibility](navigation/combinations-and-flexibility-6576-39628.png)
-
-_Figure: Example of a per-breakpoint customization: at breakpoint xl the Top Bar shows the full "Search Site" field in the Primary Area between Brand Area and Secondary Area, while at breakpoint s the same search is shown as a "Search" action item (magnifier icon) in the Primary Area next to the logo, highlighted with a purple frame and an arrow from the xl search field._
 
 ### Grid Variants
 
@@ -442,19 +385,13 @@ The Top Bar can be configured using two layout variants:
 
 ![Grid Variants](navigation/grid-variants-6885-67932.png)
 
-_Figure: Callout 1: Top Bar with grid variant "main" (breakpoint l), whose content aligns with the main content area, shown above a peach "MAIN" content block that is inset from the edges. Callout 2a: grid variant "Full" at the same width, where logo and action items sit near the screen edges above a lilac "FULL" block spanning the whole width. Callout 2b: the Full variant at a narrow breakpoint (s), with logo, two action items and a "Menu" item, the "Search Site" field below, and a full-width "FULL" block._
-
 #### Do not modify the breakpoint properties of nested components.
 
 ![Do not modify the breakpoint properties of nested components.](navigation/do-not-modify-the-breakpoint-properties-of-nested-components-13494-38411.png)
 
-_Figure: Don't example: the "Property panel of the top-bar component" (grid variant main, breakpoint xl, brand add-on on, number areas 1) with the nested components top-bar\_logo, top-bar\_logo-helper and top-bar\_brand-add-on expanded. The internal (do not modify) breakpoint dropdowns of each nested component are highlighted in purple, marking that these nested breakpoint properties must not be changed individually._
-
 #### Do modify the overall breakpoint property that’s affecting all nested components.
 
 ![Do modify the overall breakpoint property that’s affecting all nested components.](navigation/do-modify-the-overall-breakpoint-property-that-s-affecting-a-13528-38623.png)
-
-_Figure: Do example: the "Property panel of the top-bar component" (grid variant main, breakpoint xl, brand add-on on, number areas 1) with the nested components expanded. Only the top-level breakpoint dropdown (xl) is highlighted in purple, marking that the overall breakpoint property is the one to change, as it affects all nested components._
 
 ### Scroll behaviour
 
@@ -470,8 +407,6 @@ The Header adapts dynamically to the user's scroll direction to optimize visibil
 **Animation type:** move up/down **Duration:** 400ms **Easing:** motion-functional-ease-out
 
 ![Motion](navigation/motion-7624-39905.png)
-
-_Figure: Four stacked states of the navigation scroll behavior, each a white frame with colored bars labeled "Top Bar" and "Nav Bar". Callout 1 shows Top Bar above Nav Bar at the page top; callout 2 shows only the Top Bar after scrolling down (mouse icon with a downward double chevron); callout 3 shows Top Bar and Nav Bar again after scrolling up (upward double chevron above a mouse icon); callout 4 shows Top Bar and Nav Bar in the final state._
 
 ## Top Bar: Brand Area
 
@@ -489,8 +424,6 @@ The Brand Area consists of two interchangeable elements, offering maximum flexib
 
 ![Elements](navigation/elements-6576-39360.png)
 
-_Figure: Brand Area elements on a light background. Callout 1 points at the orange STIHL logo alone; the second group shows the logo with a brand add-on in three variants: 2a "This is a Platform name" as a single-line title, 2b "Official importer" with the second line "Company name goes here" as a double-line title, and 2c a dashed purple "Placeholder" instance for an additional logo._
-
 ### Logo
 
 #### Don’t modify the ‘logo’ element directly.
@@ -499,13 +432,9 @@ Otherwise it may cause unexpected behaviour.
 
 ![Don’t modify the ‘logo’ element directly.](navigation/don-t-modify-the-logo-element-directly-13268-46392.png)
 
-_Figure: Don't example: "Top Bar - Logo selected" shows a top bar with the STIHL logo selected directly (highlighted in purple) next to six icon items labeled "Label", and the "Property panel of the logo component" shows the logo component with its type dropdown (default) highlighted and logos set to main. Modifying the logo element directly this way may cause unexpected behaviour._
-
 #### Do modify the ‘logo’ element through the Top Bar component property panel.
 
 ![Do modify the ‘logo’ element through the Top Bar component property panel.](navigation/do-modify-the-logo-element-through-the-top-bar-component-pro-13494-38914.png)
-
-_Figure: Do example: "Top Bar - Entire component selected" shows the whole top bar highlighted in purple (STIHL logo and six icon items labeled "Label"), and the "Property panel of the top-bar component" (grid variant main, breakpoint xl, brand add-on on, number areas 1) has the logo variant dropdown (main) under top-bar\_logo-helper highlighted. The logo is modified through the Top Bar property panel._
 
 ### Brand Add-On
 
@@ -514,8 +443,6 @@ _Figure: Do example: "Top Bar - Entire component selected" shows the whole top b
 On the right are examples of how the Brand Add-On can be used.
 
 ![Brand Add-On](navigation/brand-add-on-6583-53824.png)
-
-_Figure: Four top bar examples using the Brand Add-On: "STIHL shop with anniversary add-on" (STIHL logo with a 100 Years mark, search field "Search Site", and icons Contact, Dealer search, Wishlist, Cart, STIHL World, Login); "STIHL Connected portal" (STIHL Connected logo and title with two "Label" icons); "STHIL US shop with dealer information" (STIHL logo with dealer name "Metropolitan Lumber & Supply", "Open until 6:00pm", five-star rating "(2)", search field and six "Label" icons); and "STHIL Official Importer" (STIHL logo with "Official importer" and "Company name goes here", search field and six "Label" icons)._
 
 ### Brand Add-On max length
 
@@ -526,8 +453,6 @@ To ensure proper spacing and visual consistency, the following character limits 
 
 ![Brand Add-On max length](navigation/brand-add-on-max-length-6576-39660.png)
 
-_Figure: Maximum lengths for Brand Add-On titles next to the STIHL logo. Callout 1 is the single-line title "This is a Platform name" with a limit of "Max. 24 Characters"; callout 2 is the double-line title "Official importer" / "Company name goes here" with "Line 1: Max. 14 Characters" and "Line 2: Max. 18 Characters"._
-
 ### Link Behavior
 
 Both the logo and the brand add-on can be linked. While it’s technically possible to assign different link destinations to each element, it is strongly recommended to use the same destination for both. Users generally perceive the logo and add-on as a unified element and expect a consistent linking behavior.
@@ -536,8 +461,6 @@ The most common link destination is the product’s main homepage.
 
 ![Link Behavior](navigation/link-behavior-7673-39283.png)
 
-_Figure: The STIHL logo with the brand add-on title "This is a Platform name", each outlined in purple as a separate link target: "Link 1" for the logo and "Link 2" for the add-on title. Both are linkable, and they should preferably share the same destination._
-
 ### Additional Logo usage
 
 To add another logo, replace “.placeholder: generic” by using Swap Instance.
@@ -545,8 +468,6 @@ To add another logo, replace “.placeholder: generic” by using Swap Instance.
 Ensure the additional logo remains smaller than the main logo. To obtain a visual balance the placeholder component includes a built-in safety padding (xl–m: 4px, s: 2px).
 
 ![Additional Logo usage](navigation/additional-logo-usage-13470-37471.png)
-
-_Figure: Adding another logo to the top bar for "breakpoint: xl – m". In the upper top bar the dashed purple "Placeholder" (.placeholder: generic) next to the STIHL logo is replaced via a "Swap instance" panel (Navigation library, 100-years-logo), and in the lower top bar the swapped 100 Years logo sits smaller than the STIHL logo; both show a "Safety Padding" dashed marker beside the additional logo, followed by six "Label" icons._
 
 ## Top Bar: Primary and Secondary (Optional) Area
 
@@ -558,8 +479,6 @@ The Top Bar uses the Input Search Component from the [Core Component Library](ht
 
 ![Search](navigation/search-6576-39375.png)
 
-_Figure: A Top Bar (xl, two areas) with the STIHL logo, a pill-shaped "Search Site" input and action items, above a comparison of "Input Search Core Componets" (a rectangular "Search site" field with a search icon) and "Input Search Adjusted for the Top Bar" (the same field with a fully rounded corner radius). An arrow points from the core input to the adjusted one, which is shown in the states Enabled (thin outline), Hover (grey fill) and Focus (thicker outline)._
-
 #### Icon with Text (for Reduced Navigation)
 
 This element can be placed inside the Primary Area of the Top Bar.
@@ -568,8 +487,6 @@ This element can be placed inside the Primary Area of the Top Bar.
 
 ![Icon with Text (for Reduced Navigation)](navigation/icon-with-text-for-reduced-navigation-6576-39393.png)
 
-_Figure: A reduced Top Bar (xl, one area) containing only the STIHL logo and a lock icon with the text "Secure Checkout" in the Primary Area, with no search field or other action items._
-
 #### Top Bar Nav
 
 The Top Bar Nav can be placed in the Primary or Secondary Area of the Top Bar, depending on layout and content.
@@ -577,8 +494,6 @@ The Top Bar Nav can be placed in the Primary or Secondary Area of the Top Bar, d
 It consists of a group of **Action Items (1), Avatar (2), and Divider (3).**
 
 ![Top Bar Nav](navigation/top-bar-nav-6885-68867.png)
-
-_Figure: A Top Bar (xl, two areas) with logo, search field and, on the right, the Top Bar Nav with the action items Contact, Dealer, Wishlist, Cart (with a count badge of 3) and STIHL World (with chevron), a vertical divider and an initials avatar "MM". Callout 1 marks the Action Items, callout 2 the Avatar and callout 3 the Divider._
 
 1. **Action Items** An Action Item can be either a button or a link, depending on its function — whether it navigates to a page or triggers a Utility Menu. They are mainly used for user tools and system-level actions such as Login, Cart, Wishlist and Language Selector. Each item includes the following elements:
    1. **Icon**
@@ -589,23 +504,17 @@ _Figure: A Top Bar (xl, two areas) with logo, search field and, on the right, th
 
 ![Top Bar Nav](navigation/top-bar-nav-6885-69051.png)
 
-_Figure: Four Action Items in the enabled state, each with an icon above a label: Contact (1a icon, 1b label), STIHL World (a chevron, 1c, marks that it opens a dropdown menu), Cart (a number indicator "3", 1d) and Notifications (a small orange minimized indicator dot, 1e)._
-
 1. **Avatar** The Avatar is displayed once the user is logged into their account. The component supports two variations:
    1. **Initials:** This is the default fallback when no profile image is available. The generation logic for user initials is not handled within the design system. It is the responsibility of the product development team.
    1. **Image:** Displayed when image upload is supported and the user has uploaded a profile picture.
 
 ![Top Bar Nav](navigation/top-bar-nav-6885-69313.png)
 
-_Figure: Two Avatar variants side by side: 2a is the initials variant showing "MM" in a circle with a grey outline, 2b is the image variant showing a profile photo of a smiling person with curly hair in a circle._
-
 1. **Divider** The Divider visually separates items within the Top Bar Navigation:
    - **Left-side items (a):** Variable, product-specific
    - **Right-side items (b):** Core items such as STIHL World and Login/Avatar that appear consistently across platforms
 
 ![Top Bar Nav](navigation/top-bar-nav-6885-69223.png)
-
-_Figure: Two Top Bar Nav groups with the Divider separating left and right items, each side outlined by a purple box. At breakpoint xl, 3a is Contact, Dealer, Wishlist and Cart (variable, product-specific items) and 3b is STIHL World and the avatar "MM" (core items). At breakpoint s, 3a is Cart (badge 3) and Login, and 3b is Menu, below the logo and a "Search Site" field._
 
 ### Content & Assets
 
@@ -616,8 +525,6 @@ The label for an Action Item should be no longer than **20 characters**.
 To ensure clarity and usability, it’s recommended to collaborate with a UX writer to craft concise, meaningful labels that clearly communicate the item’s purpose. Labels should be brief and noun-based, avoiding action-oriented phrases or call-to-action language.
 
 ![Max. length Action Item label](navigation/max-length-action-item-label-6576-39672.png)
-
-_Figure: A Top Bar at xl and a small-breakpoint Top Bar with the Dealer action item (pin icon) whose label is translated into several languages to show label lengths: Händlersuche, Dealer Search, Busca distribuidores, Hitta återförsäljare and Etsi jälleenmyyjä. The small Top Bar shows "Busca distribuidores", "Menú" and the search field "Búsqueda", demonstrating that labels stay short._
 
 #### Action Item visibility
 
@@ -638,8 +545,6 @@ The number of visible Action Items depends on:
 
 ![Action Item visibility](navigation/action-item-visibility-6576-39683.png)
 
-_Figure: The Top Bar with two areas at four breakpoints. Breakpoint xl, l and m show the full set of action items (Contact, Dealer search, Wishlist, Cart, STIHL World, Login), with the search field beside the logo at xl and l and on its own row at m. Breakpoint s reduces the items to Cart, Login and Menu, with the search field on a second row._
-
 ### Examples and Use Cases
 
 #### Search behaviour
@@ -651,8 +556,6 @@ The same behaviour applies to smaller screens.
 **Please note:** This behaviour is not yet available in code.
 
 ![Search behaviour](navigation/search-behaviour-6576-48656.png)
-
-_Figure: Search behaviour on desktop and on a mobile screen. In both, the search field contains the typed text "Ab |" with a clear and a search icon, and a popover below it lists suggestions in two groups: "Products" with four entries and "Advice" with two entries, each shown as "Abxxxx" with the typed letters bold. The desktop header also shows the logo, "Contact", "Dealer support", "Wishlist", "Cart", "STIHL World" and "Login" above a nav bar with "Products" and "Accessories"; the mobile header shows the logo, "Cart", "Login" and "Menu" with the search field below it._
 
 #### Login
 
@@ -671,8 +574,6 @@ On **breakpoint s** and **m**, Utility Menus are not used. Instead:
 
 ![Login](navigation/login-6583-58194.png)
 
-_Figure: Login flow in six numbered steps from top to bottom. 1: the "Login" Action Item in the Top Bar is clicked. 2: it opens a Utility Menu with the buttons "Log in" and "Create Account" and the links My Orders, My saved items and My reservations. 3: these lead to the Login and registration page with email and password fields. 4: after login the Action Item is replaced by the avatar "MM". 5: the avatar is clicked. 6: it opens a Utility Menu with the user name "Max Mustermann", "Konto verwalten", a profile picture, the links My Orders, My saved items and My reservations, the app version and a "Sign out" button._
-
 #### Language selector
 
 The **“Language” Action Item (1)** opens a **Utility Menu (2)** when clicked, containing a search field and a list of language options.
@@ -682,8 +583,6 @@ Once a language is selected, the chosen option is displayed as the **label** wit
 **Please note:** This is a temporary solution that will be reviewed and optimized in future sprints.
 
 ![Language selector](navigation/language-selector-6583-57826.png)
-
-_Figure: Three header states in sequence with arrows between them. In the first, callout 1 points at the "English" action item (with globe icon) between "Contact" and "Wishlist", hovered by a pointer; the caption reads "Clicking the “Language” Action Item opens a Utility Menu". In the second, the corporate header shows "English" open with a utility menu (callout 2) containing the "Search Language" field, "Global Sites" ("Global / English", "Global / Español", "Global / Français", "Global / Portugals") and "Local Sites" ("Deutschland / Deutsch" selected, "Argentina / Español"); the caption reads "The selected language appears as the label in Action Item." In the third, the header is German ("Seite durchsuchen", "Kontakt", "Favoriten") and callout 3 points at the action item now labelled "Deutsch"._
 
 ## Top Bar: Accessibility
 
@@ -697,8 +596,6 @@ _Figure: Three header states in sequence with arrows between them. In the first,
 
 ![Focus Order](navigation/focus-order-7434-43960.png)
 
-_Figure: Top Bar with the focus order marked by blue callouts: 1 is the "Skip to content" Skip Link at the top left, 2 the logo, 3 the "Search Site" input, and 4a to 4f the Secondary Area items Contact, Dealer, Wishlist, Cart (badge 3), STIHL World and Login, each shown with a focus outline from left to right._
-
 ### Keyboard Navigation
 
 Users can navigate through focusable elements in the Top Bar using the keyboard:
@@ -711,29 +608,17 @@ Users can navigate through focusable elements in the Top Bar using the keyboard:
 
 ![Keyboard Navigation](navigation/keyboard-navigation-7434-43998.png)
 
-_Figure: Five Top Bar examples of keyboard navigation: "Tab" moves focus to the next focusable element (Contact to Dealer), "Tab" + "Shift" moves to the previous one (Dealer back to Contact), "Space" or "Enter" opens the Utility Menu from the focused Login item (an empty dashed panel appears below it), "Esc" closes the open Login menu (Log in, Create Account, My Orders, My saved items, My reservations), and "Enter" on the focused Wishlist item navigates to a page (shown as a dashed content area)._
-
 ## Building elements
 
 ![Building elements](navigation/building-elements-7366-46192.png)
 
-_Figure: Building elements of the Top Bar logo area: "Top Bar – Logo" shows the STIHL logo with the text "THIS IS A PLATFORM NAME" at breakpoint s and at breakpoint m - xl (larger); "Top Bar – Logo Helper" shows the logo variants Main, Main reduced, Connected, MySTIHL and iMow at breakpoint s and m - xl; "Top Bar – Brand Add-on" shows the variants title - single ("THIS IS A PLATFORM NAME"), title - double ("OFFICIAL IMPORTER" with "COMPANY NAME GOES HERE") and placeholder at both breakpoints, with a note "Name Max. Characters: 24"._
-
 ![Building elements](navigation/building-elements-7366-46542.png)
-
-_Figure: Building element "Top Bar – Search": a rounded "Search Site" input with a search button, next to a square-cornered standard "Search site" input and a warning notification "Developement Status" explaining that the input search component is manually overwritten for the Top Bar (rounded corners, all states and styles retained) and that an optimized variant will be added later; on the right, the enabled, hover and focus states are shown for the "entire search" and for the "button in input search" (the hover or focus highlight applies to the whole field or only to the button)._
 
 ![Building elements](navigation/building-elements-7366-46669.png)
 
-_Figure: Building element "Top Bar – Nav": rows of icon Action Items labelled "Label" with a vertical divider separating the last two, shown for "alignment: right" (all items grouped on the right) and "alignment: center"; an example Top Bar with logo, search and Contact, Dealer, Wishlist, Cart (badge), STIHL World and an "MM" avatar illustrates the placement._
-
 ![Building elements](navigation/building-elements-7366-46667.png)
 
-_Figure: Building element "Top Bar – Text with icon": a "Placerholder text" element with icon and an info notice stating that it should not be used alongside navigation items, is reserved for critical information such as security messages during checkout, and has a maximum of 60 characters; the example shows a Top Bar with the STIHL logo and a lock icon with the text "Secure Checkout"._
-
 ![Building elements](navigation/building-elements-7366-46677.png)
-
-_Figure: Building element "Top Bar – Avatar" with a warning notification "Development Status" that the component exists only in Figma and is not yet implemented as a standalone component in code; the Avatar (round "MM" initials) is shown in the states enabled, hover, active and focus, the Avatar Building Block in the variants initials and image (a photo), and an example Top Bar ends with the "MM" avatar._
 
 ## Header: Nav Bar
 
@@ -748,11 +633,7 @@ Overview:
 
 ![Header: Nav Bar](navigation/header-nav-bar-6263-49220.png)
 
-_Figure: Main Component of the Nav Bar: a row of seven "Button nav" items shown for variant: main and variant: full at breakpoint: xl and breakpoint: l (the xl bars are wider than the l bars), with an info notice that the Nav Bar is visible only on desktop and is moved into the mobile menu on tablet and mobile, linking to the Mobile documentation._
-
 ![Header: Nav Bar](navigation/header-nav-bar-6263-49227.png)
-
-_Figure: "Nav Bar – Group" with seven "Button nav" items in four overflow states: overflow right: false and overflow left: false shows all items; overflow right: true shows a dark right arrow button over a partly cut last item; overflow left: true shows a dark left arrow button over a partly cut first item; both true shows arrow buttons on both sides._
 
 ### Further guidelines
 
@@ -790,8 +671,6 @@ The Nav Bar is a key element in the header pattern and is composed of the follow
 
 ![Elements](navigation/elements-6583-60085.png)
 
-_Figure: Two Nav Bar rows (breakpoint L) with seven "Button nav" items each. In the top row, callout 1 points at the highlighted Nav Bar Group that contains all items. In the bottom row, callout 2 points at one "Button nav" item shown in a highlighted state and callout 3 points at the dark Icon Button with a left chevron at the left edge, which indicates hidden items that overflow._
-
 ### Grid Variants
 
 The Nav Bar can be configured using two layout variants:
@@ -814,8 +693,6 @@ The Nav Bar can be configured using two layout variants:
 
 ![Grid Variants](navigation/grid-variants-6885-70468.png)
 
-_Figure: Three header layouts, each with STIHL logo, "Search Site" field, icon buttons labelled "Label" and a Nav Bar of seven "Button nav" items. Callout 1 is the "main" variant at breakpoint L, where content sits within the main content area with white space left and right. Callout 2a is the "Full" variant at breakpoint L, where the header spans the full screen width. Callout 2b is the "Full" variant at breakpoint S, where the logo, two icon buttons and a "Menu" button are in the top row and the search field sits below._
-
 ## Nav Bar: Content and Assets
 
 ### Amount of items in the Nav Bar
@@ -829,15 +706,11 @@ While the Nav Bar is flexible and supports a dynamic number of items, we recomme
 
 ![Amount of items in the Nav Bar](navigation/amount-of-items-in-the-nav-bar-6583-60167.png)
 
-_Figure: Header at breakpoint L (main variant) with STIHL logo, "Search Site" field and utility buttons "Contact", "Dealer", "Wishlist", "Cart" (badge "3"), "STIHL World" and "Login". The Nav Bar below shows six items that fit comfortably: "Chainsaws", "Lawn Mowers", "Hedge Trimmers", "Batteries & Chargers", "Vacuum Shredders" and "Grass Trimmers"._
-
 ### Maximum character in the label
 
 For navigation links and menu items, aim to keep label text **between 20 and 25 characters** whenever possible. Shorter labels help maintain a clean layout and ensure readability across devices. However, longer labels may be necessary in specific cases, such as names or when supporting translations into other languages. Always make sure labels fit well within the available space and remain clear to users in all supported languages.
 
 ![Maximum character in the label](navigation/maximum-character-in-the-label-6583-60172.png)
-
-_Figure: Three example Nav Bar labels with their character counts, under the note "recommended maximum 25 character:": "Akkus und Ladegeräte" (DE: 22 characters), "Batteries and Chargers" (EN: 24 characters) and "Baterias e carregadores" (PT: 25 characters)._
 
 ### Overflow
 
@@ -849,23 +722,17 @@ In this case, **navigation buttons (left and/or right)** appear, enabling users 
 
 ![Overflow](navigation/overflow-6583-60177.png)
 
-_Figure: Three Nav Bars (breakpoint L) with items "Chainsaws", "Vacuum Shredders", "Hedge Trimmers", "Batteries & Chargers", "Lawn Mowers", "Grass Trimmers" and "Pressure Washers". "overflow right" shows a dark right chevron button at the right edge, with the last item cut off. "overflow left" shows a dark left chevron button at the left edge, with the first item cut off. "overflow left and right" shows both chevron buttons._
-
 ### Link vs. Button
 
 The Nav Bar Items ca be implemented as either a **link (1)** or a **button (2)**. When used as a **button,** it includes a **chevron icon** to indicate that it triggers a Dropdown Menu or Mega Menu.
 
 ![Link vs. Button](navigation/link-vs-button-7267-36160.png)
 
-_Figure: Header at breakpoint L (main variant) whose Nav Bar contains "Products", "Accessories", "Professionals", "Advice" and "Support". Callout 1 points at "Products", a plain link item without an icon. Callout 2 points at "Professionals", a button item with a chevron icon that indicates it opens a Dropdown Menu or Mega Menu._
-
 ### Motion
 
 **Animation type:** move left/right **Duration:** 400ms **Easing:** motion-functional-ease-out
 
 ![Motion](navigation/motion-7695-40327.png)
-
-_Figure: Nav Bar (breakpoint L) with items "Chainsaws", "Vacuum Shredders", "Hedge Trimmers", "Batteries & Chargers", "Lawn Mowers", "Grass Trimmers" and "Pressure Washers", with left and right chevron buttons at both edges. A purple double-headed arrow below the bar shows the items moving horizontally, left and right, when scrolling._
 
 ## Nav Bar: Accessibility
 
@@ -875,8 +742,6 @@ _Figure: Nav Bar (breakpoint L) with items "Chainsaws", "Vacuum Shredders", "Hed
 1. **Buttons Nav** Focus moves from left to right across each visible item in the Button Nav group. This includes both links and buttons (e.g., dropdown triggers).
 
 ![Focus Order](navigation/focus-order-7434-45587.png)
-
-_Figure: Two headers (breakpoint L, main variant) whose Nav Bar overflows to the right, with items "Products", "Accessories", "Professionals", "Advice", "Support", "Chainsaws" and "Vacuum Shredders". In the top one, callout 1 points at the outline around the whole Nav Bar, the scroll container that is focusable. In the bottom one, callouts 2a to 2g point at the focus outline of each individual item, from "Products" to "Vacuum Shredders", in left to right order._
 
 ### Keyboard Navigation
 
@@ -889,8 +754,6 @@ Users can navigate through focusable elements in the Nav Bar using the keyboard:
 - to navigate to a page by pressing **“Enter”**
 
 ![Keyboard Navigation](navigation/keyboard-navigation-7434-45618.png)
-
-_Figure: Keyboard interaction diagram for the nav bar ("Products", "Accessories", "Professionals", "Advice", "Support", "Chainsaws", "Vacuum Shredders" with a scroll arrow at the right), one row per action. "Move to next focusable element:" Tab, with the focus moving from "Products" to "Accessories". "Move to previous focusable element:" Tab + Shift, with the focus moving back from "Accessories" to "Products". "Scroll the container horizontally:" Arrow left or Arrow right, shown twice with a double-headed arrow and the bar scrolled so that "Products" is partly cut off behind a left scroll button. "Open Menu with:" Space or Enter, with a dashed menu area appearing below "Products". "Close Menu with:" Esc, with "Products" open and its dropdown listing "STIHL sustainability strategy" (focused), "Education and people", "Economic sustainability", "Social engagement", "Climate strategy", "Environmental protection" and "STIHL and the rainforest", and an arrow pointing to a close (x) symbol. "Navigate to page:" Enter, with a wide dashed page area appearing below the focused "Products"._
 
 ## Header: Utility Menu
 
@@ -906,8 +769,6 @@ _Figure: Keyboard interaction diagram for the nav bar ("Products", "Accessories"
 > **Development Status:** This pattern is currently Figma-only and not available as a standalone code component. In development, it’s implemented using the Popover component with a configurable container.
 
 ![Header: Utility Menu](navigation/header-utility-menu-7158-33072.png)
-
-_Figure: Utility Menu, a popover opened from an anchor element (action-item, vertical, with icon, "Label" and chevron), shown with alignment left and alignment right, each with "expanded: true" (anchor active, popover open) and "expanded: false" (anchor enabled, popover closed). The popover content, "Utility Menu Content", has a "Main Title", a "Placeholder" slot, dividers, two "Group Title" sections with four "Label" action items each, a "Text" line and a ghost "Button" with an icon at the bottom._
 
 ### Related elements
 
@@ -942,8 +803,6 @@ It consists of two key elements:
 
 ![Elements](navigation/elements-7399-38617.png)
 
-_Figure: Utility Menu with alignment=left in the expanded state, showing an anchor element with an image icon, the label "Label" and an upward chevron, with a popover below it. Callout 1 points at the anchor element; callout 2 points at the utility menu container, which holds the "Main Title", a purple dashed "Placeholder" slot, a separator, the "Group Title" and four "Label" action items._
-
 #### Utility Menu Container
 
 The Utility Menu Container is flexible and can be customized. The current design in Figma is based on current user needs. The container includes the following elements:
@@ -958,8 +817,6 @@ The Utility Menu Container is flexible and can be customized. The current design
 1. **Button Component** Used for actions such as login, logout, or call-to-action elements.
 
 ![Utility Menu Container](navigation/utility-menu-container-7399-40871.png)
-
-_Figure: Utility Menu container shown as a white popover with callouts on its left. Callout 1a points at the bold "Main Title", callout 2 at the dashed purple area labelled "Placeholder -" (the text is cut off at the popover edge), callout 1b at the first "Group Title", callout 3 at one of the four "Label" action items of that group, callout 1c at the grey "Text" line, and callout 4 at the "Button" with an icon at the bottom. Separators divide the placeholder, the two groups of four "Label" items each (the second with its own "Group Title"), the "Text" line and the button._
 
 ### Sizing
 
@@ -976,8 +833,6 @@ These limits ensure the utility menu remains readable and visually balanced, reg
 
 ![Min and Max width](navigation/min-and-max-width-7399-38627.png)
 
-_Figure: Two expanded Utility Menus, each below an anchor element with the label "Label", showing the width limits. The narrow menu on the left is marked "min. 200px", and the wide menu on the right is marked "max. 540px"; both contain "Main Title", a "Placeholder" slot that fills the full width, "Group Title" and four "Label" items._
-
 #### Maximum height
 
 The height of the Utility Menu is determined by its content. However, to ensure proper display and avoid visual overflow, the following rule applies:
@@ -987,8 +842,6 @@ The height of the Utility Menu is determined by its content. However, to ensure 
 If the content exceeds the available space, the Utility Menu Container becomes scrollable, preventing it from extending beyond the visible area.
 
 ![Maximum height](navigation/maximum-height-7399-38648.png)
-
-_Figure: Browser window with an open anchor element "Label" (icon with chevron up) at the top right and its Utility Menu popover below, containing "Main Title", a "Placeholder", two groups of "Group Title" with four "Label" items each, "Text" and a "Button" that is cut off at the bottom. A purple dashed line marks the bottom of the menu and an arrow dimension "min. 48px" shows the minimum distance between the menu container and the bottom edge of the viewport._
 
 ### Alignment
 
@@ -1000,8 +853,6 @@ This responsive behavior ensures optimal positioning and prevents content from b
 
 ![Alignment](navigation/alignment-7399-38689.png)
 
-_Figure: Two identical Utility Menus in a browser window, each opened from an anchor element labelled "Label" with "Main Title", "Placeholder", "Group Title" and four "Label" items. On the left, marked "alignment: left", the menu is aligned with the left edge of its anchor near the left side of the viewport; on the right, marked "alignment: right", the menu is aligned with the right edge of its anchor near the right side of the viewport so it stays fully visible._
-
 ## Utility Menu: Content and Assets
 
 ### Placeholder (Optional)
@@ -1011,8 +862,6 @@ The placeholder area is optional and designed to accommodate a variety of conten
 > **Please note:** The avatar area examples shown in this documentation are early drafts provided by stakeholders and are intended for illustrative purposes only. Functionality, specific elements, and accessibility requirements have not been evaluated, and these examples are not intended to serve as finalized design components.
 
 ![Placeholder (Optional)](navigation/placeholder-optional-7472-40034.png)
-
-_Figure: Three Utility Menu popovers side by side. The first shows the plain placeholder ("Main Title", dashed purple "Placeholder", "Group Title" with three "Label" items). Callout 1 marks a placeholder that holds a "Search Language" search field above "Global Sites" ("Global / English", "Global / Español", "Global / Français", "Global / Portugals") and "Local Sites" ("Deutschland / Deutsch" selected, "Argentina / Español"). Callout 2 marks a placeholder that holds an avatar area with the name "Max Mustermann", the link "Konto verwalten" and an "MM" avatar with an edit icon, followed by the groups "iMOW Account" ("Rechtliche Unterlagen", "Cookies verwalten") and "STIHL Account" ("Sicherheit & Passwort", "Nutzungsbedingungen", "STIHL Fachhandel"), "App-Version: 1.80.2" and a "Sign out" button._
 
 ## Utility Menu: Behavior
 
@@ -1036,8 +885,6 @@ Instead, they follow one of two patterns:
 
 ![Breakpoints m and s](navigation/breakpoints-m-and-s-7422-36672.png)
 
-_Figure: Top section "Breakpoints l and xl": a browser window with a Utility Menu popover containing a placeholder, and two arrows leading to "Breakpoints m and s", one labelled "Dialog" to a mobile screen with a centered dialog with a close icon and placeholder (callout 1), and one labelled "Page" to a full mobile page with placeholder (callout 2). Callout 1 example, "Example Language selector": on l and xl the "English" action item opens a Utility Menu with "Search Language", "Global Sites" and "Local Sites" lists ("Deutschland / Deutsch" selected), on m and s it becomes a dialog titled "Language" with a close icon, a search "Input" and the same lists. Callout 2 example, "Example Login": on l and xl the "Login" action item opens a Utility Menu with "Log in", "Create Account", "My Orders", "My saved items" and "My reservations", on m and s it redirects to a page "LOGIN AND REGISTRATION" with the header ("Cart", "Login", "Menu"), a "Search Site" field and a sign in form with "Email" and "Password"._
-
 ### Responsiveness
 
 ## Utility Menu: Accessibility
@@ -1054,8 +901,6 @@ The overall focus order follows a left-to-right and top-to-bottom pattern, depen
 
 ![Focus Order](navigation/focus-order-7456-44092.png)
 
-_Figure: Utility Menu for a signed-in user ("Tim Timber") with focus outlines on every focusable element, showing the focus order. Callouts 1a and 1b mark the "Konto verwalten" link and the avatar edit button in the placeholder area, 2a to 2e mark the action items "Rechtliche Unterlagen", "Cookies verwalten", "Sicherheit & Passwort", "Nutzungsbedingungen" and "STIHL Fachhandel" from top to bottom, and callout 3 marks the "Sign out" button at the end; "iMOW Account", "STIHL Account" and "App-Version: 1.80.2" are non-focusable text._
-
 ### Keyboard Navigation
 
 Users can navigate through focusable elements in the Utility Menu using the keyboard:
@@ -1066,8 +911,6 @@ Users can navigate through focusable elements in the Utility Menu using the keyb
 - to close or exit a Utility Menu by pressing **“Esc”**
 
 ![Keyboard Navigation](navigation/keyboard-navigation-7456-44138.png)
-
-_Figure: Four keyboard interaction examples for the Utility Menu. "Tab" moves focus to the next focusable element, shown as focus moving from the "Log in" button to the "Create Account" button in the menu; "Tab" + "Shift" moves to the previous element, shown as focus moving back from "Create Account" to "Log in"; "Space" or "Enter" opens the menu from the "Login" anchor in the STIHL top bar, revealing the menu; "Esc" closes the open menu and the arrow leads out of it._
 
 ## Utility Menu: Examples
 
@@ -1084,8 +927,6 @@ Content structure:
 
 ![App Switcher](navigation/app-switcher-7399-38747.png)
 
-_Figure: Desktop header with the STIHL logo, the "Search Site" field, "Contact", "Dealer", "Wishlist", "Cart" with a badge of 3, the open "STIHL World" action item and "Login". The App Switcher popover below it has callouts on its left: 1 the bold title "STIHL World", 2 the separator below the title, 3 the action items with app images ("STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor"), and 4 the button "All Services & Apps" with an external link icon at the bottom._
-
 ### Log-in
 
 Clicking on "Login" in the Top Navigation opens a Utility Menu with quick access to account-related actions.
@@ -1096,8 +937,6 @@ Content structure:
 1. **Important Links** Action Items related to the user account
 
 ![Log-in](navigation/log-in-7423-36932.png)
-
-_Figure: Desktop top bar with the STIHL logo, a "Search Site" field, action items "Contact", "Dealer", "Wishlist", "Cart" (with number indicator 3), a divider, "STIHL World" and an active "Login" item with an open chevron. Below Login a Utility Menu is open with callout 1 pointing at the filled "Log in" button and the ghost "Create Account" button, and callout 2 pointing at the Important Links "My order", "My saved items" and "My reservation", separated from the buttons by a horizontal divider._
 
 ### Account and Settings
 
@@ -1113,8 +952,6 @@ Content structure:
 
 ![Account and Settings](navigation/account-and-settings-7407-38626.png)
 
-_Figure: Top bar of a "CORPORATE" site with search, "Contact", "English", "Wishlist", "Cart", "STIHL World" and an avatar with initials MM, whose Utility Menu is open. Callout 1 marks the custom account section with "Max Mustermann", the "Konto verwalten" link and an editable avatar, callout 2 the group labels "iMOW Account" and "STIHL Account", callout 3 the icon action items such as "Rechtliche Unterlagen", "Cookies verwalten", "Sicherheit & Passwort", "Nutzungsbedingungen" and "STIHL Fachhandel", callout 4 the text "App-Version: 1.80.2", and callout 5 the "Sign out" button at the bottom._
-
 ### Language Selector
 
 The Language Selector allows users to choose between a country-specific or global page, paired with a preferred language.
@@ -1128,8 +965,6 @@ Content structure:
 > **Please note:** This is a temporary solution that will be reviewed and optimized in future sprints.
 
 ![Language Selector](navigation/language-selector-7402-43883.png)
-
-_Figure: Corporate header (STIHL logo with "CORPORATE", "Search Site" field, nav bar "About STIHL", "Sustainability" (highlighted), "Careers", "STIHL Journal", "Press") with the "English" action item open at the top right and its Language Selector popover below. Callout 1 points at the "Search Language" search input, callout 2 at the group label "Global Sites", and callout 3 at the action item "Global / English"; the list continues with "Global / Español", "Global / Français", "Global / Portugals", then the group "Local Sites" with "Deutschland / Deutsch" selected (orange bar) and "Argentina / Español". The action items have no icons._
 
 ## Header Mobile & Tablet: Overview
 
@@ -1149,8 +984,6 @@ Full **Mobile Menu** documentation is available [here](https://www.figma.com/des
 
 ![Header Mobile & Tablet: Overview](navigation/header-mobile-tablet-overview-6897-84351.png)
 
-_Figure: Schematic of how header content is distributed on mobile and tablet. The "Header" holds only "Top Bar Items (Primary)" and an optional "Utility Menu Items (Optional)" block, while the "Mobile Menu" contains "Nav Bar Items (Optional)" with "Utility Menu Items (Optional)" nested inside, followed by "Top Bar Items (Secondary)"._
-
 ### Mobile Header Variants
 
 #### Top Bar Items – Only The basic version of the Header.
@@ -1159,15 +992,11 @@ On tablets and mobile devices, only the most relevant **Top Bar Items** remain v
 
 ![Top Bar Items – Only The basic version of the Header.](navigation/top-bar-items-only-the-basic-version-of-the-header-6897-84371.png)
 
-_Figure: Mobile "Header" with the STIHL logo and "PLATFORM NAME", a "Search Site" field and a "Menu" button with a hamburger icon, next to the opened "Mobile Menu" panel with a close icon that lists only "STIHL World", "Dealer" and "Wishlist" with icons, the lower-priority top bar items moved into the menu._
-
 #### Top Bar Items + Nav Bar Items Adds a primary navigation layer to the Top Bar.
 
 All **Nav Bar Items** relocate to the Mobile Menu on tablet and mobile, becoming accessible when the menu is opened. [Go to Nav Bar →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=6583-59828)
 
 ![Top Bar Items + Nav Bar Items Adds a primary navigation layer to the Top Bar.](navigation/top-bar-items-nav-bar-items-adds-a-primary-navigation-layer--6897-84384.png)
-
-_Figure: Mobile "Header" with the STIHL logo, "Cart" with a badge of 3 and a "Menu" button above a "Search Site" field, next to the opened "Mobile Menu" that lists the nav bar items "Products", "Accessories", "Professionals", "Advice" and "Support" in bold, a separator, and then the top bar items "STIHL World", "Dealer" and "Wishlist" with icons._
 
 #### Top Bar Items + Nav Bar Items (Optional) + Utility Menu Items A fully featured header with enhanced utility.
 
@@ -1175,15 +1004,11 @@ On mobile and tablet devices, **Utility Menu Items** do not open as popovers. In
 
 ![Top Bar Items + Nav Bar Items (Optional) + Utility Menu Items A fully featured header with enhanced utility.](navigation/top-bar-items-nav-bar-items-optional-utility-menu-items-a-fu-6897-84398.png)
 
-_Figure: Three mobile screens: the "Header" with the STIHL logo, "Cart" with a badge of 3, "Login" and "Menu" above a "Search Site" field; the "Mobile Menu" listing "Products", "Accessories", "Professionals", "Advice", "Support", a separator, and "STIHL World", "Dealer", "Wishlist"; and a "Dialog" opened over the menu from "STIHL World", titled "STIHL World" with a close icon, listing the action items with app images "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and the button "All Services & Apps" with an external link icon._
-
 #### Top Bar – reduced Minimal header for focused user flows.
 
 Since there are fewer elements, all of them remain visible across all breakpoints. [Go to Top bar →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=6576-38939)
 
 ![Top Bar – reduced Minimal header for focused user flows.](navigation/top-bar-reduced-minimal-header-for-focused-user-flows-6897-84417.png)
-
-_Figure: Reduced top bar at breakpoint s containing only the STIHL logo and a lock icon with the text "Sicherer Checkout-Prozess", with no search, menu or other items, as used for focused flows like checkout._
 
 #### Related elements
 
@@ -1221,8 +1046,6 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Responsiveness](navigation/responsiveness-6897-80662.png)
 
-_Figure: Two annotated header layouts. "Desktop (breakpoint l & xl)": the top bar items ("Contact", "Dealer", "Wishlist", "Cart", "STIHL World", "Login") are highlighted orange with callout 1, the nav bar ("Products", "Accessories", "Professionals", "Advice", "Support") is highlighted blue with callout 2, and the open "STIHL World" Utility Menu popover is highlighted green with callout 3. "Tablet and Mobile (breakpoint s & m)": the closed header ("1st level (Mobile Menu closed)") shows only "Cart" and "Login" as top bar items (1a) and a "Menu" button (4a); an arrow leads to the "2nd level (Mobile Menu open)" with a close icon (4), the nav bar items in blue (2) and the remaining top bar items "STIHL World", "Dealer", "Wishlist", "Contact" in orange (1b); an arrow from "STIHL World" leads to a "Dialog" titled "STIHL World" in green (3) listing the app items and "All Services & Apps"._
-
 ### Scroll behaviour
 
 1. **Default (Top of Page):** Top Bar is visible
@@ -1235,8 +1058,6 @@ _Figure: Two annotated header layouts. "Desktop (breakpoint l & xl)": the top ba
 
 ![Motion](navigation/motion-6931-97157.png)
 
-_Figure: Three-step scroll behavior of the "Top Bar" with mouse icons: in 1 the Top Bar is visible, in 2 the user scrolls down with a downward chevron and the bar has moved away leaving an empty frame, and in 3 the user scrolls up with an upward chevron and the Top Bar is visible again._
-
 ## Mega Navigation: Overview
 
 **Recommended for:** Large E-Commerce and Brand platforms with deep page hierarchies **Must have:** Top Bar, Nav Bar, Mega Menu **Optional:** Utility Menu
@@ -1244,8 +1065,6 @@ _Figure: Three-step scroll behavior of the "Top Bar" with mouse icons: in 1 the 
 Mega Navigation provides structured access to deeply nested navigation items, helping users explore deeper levels of content with ease.
 
 ![Mega Navigation: Overview](navigation/mega-navigation-overview-6869-65558.png)
-
-_Figure: Schematic of the Mega Navigation structure: a Header containing a stacked Top Bar and Nav Bar, with the large Mega Menu area directly below it and an optional Utility Menu (Optional) box overlapping the right end of the Nav Bar and the top right of the Mega Menu._
 
 ### Mega Navigation Variants
 
@@ -1255,8 +1074,6 @@ It provides access to one to two levels of site navigation, offering users a cle
 
 ![Top Bar + Nav Bar + Mega Menu This is the standard version of the Mega Menu.](navigation/top-bar-nav-bar-mega-menu-this-is-the-standard-version-of-th-7364-35484.png)
 
-_Figure: Standard Mega Menu with Top Bar, Nav Bar and Mega Menu: the Top Bar shows the STIHL logo, a "Search Site" field and Contact, Dealer, Wishlist and Cart (badge 3) items, and the Nav Bar lists Products (open, active), Accessories, Professionals, Advice and Support. Below, the Mega Menu shows a left column with Sawing and cutting (active), Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions, Merchandise and All products, and on the right the group title "Sawing and cutting" with six links from Chainsaws and Power Saws to Axes, Hatchets, Hammers, and Forestry Tools._
-
 #### Top Bar + Nav Bar + Mega Menu + Utility Menu This is the standard version, enhanced with a Utility Menu.
 
 The Utility Menu is a popover component that offers quick access to essential user functions and system-level actions, such as Login or Language selection
@@ -1264,8 +1081,6 @@ The Utility Menu is a popover component that offers quick access to essential us
 This version combines comprehensive navigation with enhanced usability features, streamlining access to both content and core user functions. [Go to Utility Menu →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7158-32869)
 
 ![Top Bar + Nav Bar + Mega Menu + Utility Menu This is the standard version, enhanced with a Utility Menu.](navigation/top-bar-nav-bar-mega-menu-utility-menu-this-is-the-standard--7401-41152.png)
-
-_Figure: Desktop header with a top bar (logo, "Search Site" field, Contact, Dealer, Wishlist, Cart with badge "3", the "STIHL World" button and "Login"), a nav bar ("Products" open, "Accessories", "Professionals", "Advice", "Support") and a full-width mega menu below it. The mega menu lists "Sawing and cutting" (active), "Mowing and planting", "Cleaning and clearing", "Garden size", "Offers and promotions", "Merchandise" and "All products" on the left, and the group "Sawing and cutting" with "Chainsaws and Power Saws", "Pole Saws", "Hedge Trimmers and Cutters", "Combination and Multi-Tool Systems", "Pruners, Garden Shears, Loppers, and Branch Saws" and "Axes, Hatchets, Hammers, and Forestry Tools" on the right. The Utility Menu is a popover open under the "STIHL World" button, titled "STIHL World" with STIHL Website, MY STIHL, STIHL Connected, iMOW® Web App, Product Advisor and the link "All Services & Apps"._
 
 ## Mega Menu: Component
 
@@ -1281,8 +1096,6 @@ _Figure: Desktop header with a top bar (logo, "Search Site" field, Contact, Deal
 > **Development Status:** This component currently exists only in Figma and has not yet been implemented as a standalone component in code.
 
 ![Mega Menu: Component](navigation/mega-menu-component-6263-50689.png)
-
-_Figure: Mega Menu component at "viewport: XL" and "viewport: L": each has a left list of seven "Label" action items with chevrons (the first active with an orange bar) and a large dashed purple "Placeholder" area on the right, which is narrower at L. An info note states that the Mega Menu is visible only on desktop and is moved into the Mobile Menu on tablet and mobile._
 
 ### Related elements
 
@@ -1311,8 +1124,6 @@ The Mega Menu is divided into two main sections:
 
 ![Elements](navigation/elements-6885-71180.png)
 
-_Figure: Mega Menu with two numbered callouts: callout 1 points at the left list of "Label" action items (Navigation, third navigation level), and callout 2 points at the dashed "Placeholder" area on the right, which holds fourth-level items, images or teasers._
-
 ### Placement and sizing
 
 1. **Placement** The Mega Menu is always positioned left aligned and directly below the Nav Bar.
@@ -1327,15 +1138,11 @@ _Figure: Mega Menu with two numbered callouts: callout 1 points at the left list
 
 ![Placement and sizing](navigation/placement-and-sizing-6897-71478.png)
 
-_Figure: Open Mega Menu below the Top Bar and Nav Bar (Products active, Sawing and cutting active) with a "Placeholder" area, and a "MAIN" content-area bar beneath. Callout 1 marks the Mega Menu position directly below the Nav Bar, callout 2 marks its content aligned with the MAIN content area, and callout 3 marks the sizing: min. 380px max. 640px for the menu height and min. 64px for the space below the menu._
-
 ### Content Overflow
 
 If the content exceeds the available height, it should become scrollable by enabling a vertical scrollbar.
 
 ![Content Overflow](navigation/content-overflow-6897-78721.png)
-
-_Figure: \[unverified\] Rendered blank (plain light grey background with no visible content); per the surrounding text it is meant to illustrate that Mega Menu content taller than the available height becomes scrollable with a vertical scrollbar, and that overflow should be avoided by reducing items or using multiple columns of Action Items for 3rd-level navigation._
 
 > Overflowing menus should be avoided whenever possible, as they hinder ease of use and reduce scannability.
 
@@ -1345,8 +1152,6 @@ It’s recommended to either reduce the number of menu items or make better use 
 
 ![Content Overflow](navigation/content-overflow-7367-35912.png)
 
-_Figure: \[unverified\] Rendered blank (plain light grey background with no visible content); per the surrounding text it is meant to illustrate that Mega Menu content taller than the available height becomes scrollable with a vertical scrollbar, and that overflow should be avoided by reducing items or using multiple columns of Action Items for 3rd-level navigation._
-
 ### Usage
 
 #### Avoid Mixing Menu Types
@@ -1354,8 +1159,6 @@ _Figure: \[unverified\] Rendered blank (plain light grey background with no visi
 Nav Bar Items should trigger a consistent Menu Type — either all Dropdown Menus or all Mega Menus. Do not combine both.
 
 ![Avoid Mixing Menu Types](navigation/avoid-mixing-menu-types-7979-40713.png)
-
-_Figure: Don't example: two desktop headers side by side with different menu types in the same nav bar. In the left header "Products" is open and shows a mega menu with "Sawing and cutting" active and its list of product groups; in the right header "Accessories" is open and shows a small dropdown menu ("STIHL sustainability strategy", "Education and people", "Economic sustainability", "Social engagement", "Climate strategy", "Environmental protection", "STIHL and the rainforest"). This is wrong because Nav Bar Items must all open the same menu type, either all dropdown menus or all mega menus._
 
 ### Motion
 
@@ -1379,8 +1182,6 @@ _Figure: Don't example: two desktop headers side by side with different menu typ
 
 ![Transition to other Mega Menu](navigation/transition-to-other-mega-menu-6897-72346.png)
 
-_Figure: Mega Menu with seven "Label" action items and a "Placeholder" area, annotated with three motions: "Enter Menu" on click, container moves in from top, content fades in after delay (1ms), 400ms, motion-functional-ease-out; "Close" on click, moves out to top, 400ms, motion-functional-ease-in; and "Transition to other Mega Menu" on click, instant._
-
 ## Mega Menu: Navigation Hierarchy
 
 The Mega Menu supports different navigation hierarchies based on content depth and complexity. Each level in the structure is reflected in both **the navigation and breadcrumb trail**, helping users understand where they are and how to move between sections.
@@ -1403,8 +1204,6 @@ Mega Menu levels are reflected in the breadcrumb trail to support user orientati
 
 ![Three-Level Navigation](navigation/three-level-navigation-7247-36325.png)
 
-_Figure: Desktop header (breakpoint l) with the Products menu open as a list of seven plain action items (Sawing and cutting, Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions, Merchandise, All products) without chevrons, with markers A (header, Level 1: Service Homepage), B (nav bar item, Level 2: Primary Navigation Page) and C (menu list, Level 3: Category Page). On the right an "Example IA" tree shows A at the root with several B children and three C children under the first B, and below a second header labelled "Correspondence with breadcrumbs (Optional)" connects the logo, Products and Sawing and cutting to the breadcrumb Home / Products / Sawing and cutting._
-
 ### Four-Level Navigation
 
 Designed for more complex content ecosystems, the 4-level navigation introduces an additional layer of categorization.
@@ -1425,16 +1224,12 @@ Mega Menu levels are reflected in the breadcrumb trail to support user orientati
 
 ![Four-Level Navigation](navigation/four-level-navigation-7247-36394.png)
 
-_Figure: Desktop header (breakpoint l) with the Products mega menu open in a four-level structure: the left column lists Sawing and cutting (active, orange marker, chevron), Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions, Merchandise (all with chevrons) and All products (no chevron), while the right column under the title "Sawing and cutting" lists Chainsaws and Power Saws (hover state, pointer cursor), Pole Saws, Hedge Trimmers and Cutters, Combination and Multi-Tool Systems, Pruners, Garden Shears, Loppers, and Branch Saws, and Axes, Hatchets, Hammers, and Forestry Tools. Markers A (header), B (nav bar), C (left column) and D (right column items) map to Levels 1 to 4 (Service Homepage, Primary Navigation Page, Category Page, Subcategory Page) in an "Example IA" tree, and a second header below shows the matching breadcrumb Home / Products / Sawing and cutting / Chainsaws and Power Saws._
-
 ### Chevron Usage
 
 1. **Action Item with Chevron:** Leads to deeper menu level, to indicate expandable level
 1. **Action iItem without Chevron:** Direct page link, no submenu
 
 ![Chevron Usage](navigation/chevron-usage-7247-37646.png)
-
-_Figure: Open mega menu with a left column of action items and a right column titled "Sawing and cutting" listing its subcategories. Callout 1 magnifies the chevron on the active item "Sawing and cutting", which leads to a deeper menu level, and callout 2 magnifies "All products", which has no chevron and is a direct page link without submenu; Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions and Merchandise also carry chevrons._
 
 ## Mega Menu: Content and Assets
 
@@ -1452,8 +1247,6 @@ _Figure: Open mega menu with a left column of action items and a right column ti
 
 ![Three-Level Navigation](navigation/three-level-navigation-6897-80147.png)
 
-_Figure: Desktop header with the Products mega menu open in a three-level structure: seven action items (Sawing and cutting, Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions, Merchandise, All products) without chevrons or active state in the left column, and a dashed placeholder area to their right. Callout 1 marks the 1:1 image placeholder in the right half of the placeholder area, where optional visual content such as images, teasers or videos can go, and callout 2 marks the third-level action items, which show no active state because there is no fourth level._
-
 #### Four-Level Navigation
 
 1. **Fourth-Level Links** In a four-level navigation structure, the Mega Menu placeholder can include a headline for orientation, followed by a list of Action Items. These links guide users to specific pages at the fourth level of the site hierarchy.
@@ -1464,8 +1257,6 @@ _Figure: Desktop header with the Products mega menu open in a three-level struct
 1. **Behavior of Third-Level Action Items** When a fourth navigation level is present, third-level Action Items display an active state, as there is a deeper level to reflect the user’s selection.
 
 ![Four-Level Navigation](navigation/four-level-navigation-7247-34735.png)
-
-_Figure: Desktop header with the Products mega menu open in a four-level structure: left column of action items with chevrons (Sawing and cutting active with orange marker, Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions, Merchandise, All products), and a dashed placeholder area containing the headline "Sawing and cutting" with the fourth-level links Chainsaws and Power Saws, Pole Saws, Hedge Trimmers and Cutters, Combination and Multi-Tool Systems, Pruners, Garden Shears, Loppers, and Branch Saws and Axes, Hatchets, Hammers, and Forestry Tools, plus a 1:1 image placeholder on the right. Callout 1 marks the headline and fourth-level link list, callout 2 marks the optional visual content (image placeholder), and callout 3 marks the active third-level action item._
 
 ## Mega Menu: Accessibility
 
@@ -1485,8 +1276,6 @@ The overall focus order follows a top-to-bottom and left-to-right pattern, depen
 
 ![Focus Order](navigation/focus-order-7446-39344.png)
 
-_Figure: Open mega menu with focus outlines drawn around every focusable element and numbered markers giving the focus order: 1a is the active Sawing and cutting item, 3a to 3f are the remaining third-level items in order (Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions, Merchandise, All products), 2a to 2f are the fourth-level links under the "Sawing and cutting" title (Chainsaws and Power Saws, Pole Saws, Hedge Trimmers and Cutters, Combination and Multi-Tool Systems, Pruners, Garden Shears, Loppers, and Branch Saws, Axes, Hatchets, Hammers, and Forestry Tools), and callout 3 marks the image placeholder on the right; the header behind is blurred._
-
 ### Keyboard Navigation
 
 > These guidelines will be reviewed and refined during the implementation phase.
@@ -1501,8 +1290,6 @@ Users can navigate through focusable elements in the Mega Menu using the keyboar
 
 ![Keyboard Navigation](navigation/keyboard-navigation-7446-39390.png)
 
-_Figure: Five keyboard interaction examples, each with a key label above a menu: "Tab" ("Move to next focusable element:") moves focus from Sawing and cutting to Mowing and planting; "Tab" + "Shift" ("Move to previous focusable element:") moves focus back from Mowing and planting to Sawing and cutting; "Arrow left" or "Arrow right" and "Arrow down" or "Arrow up" ("Switch between levels + items:") move focus between the left column and the right column (to Chainsaws and Power Saws) and between items; "Enter" ("Open Utility Menu with:") moves focus from the Products nav item into the dashed menu area; "Esc" ("Close Utility Menu with:") closes the open menu, with an arrow pointing out of the menu to a close mark._
-
 ## Mega Menu: Example
 
 ### E-Shop
@@ -1510,8 +1297,6 @@ _Figure: Five keyboard interaction examples, each with a key label above a menu:
 The navigation is optimized for browsing and product discovery. It provides access to categories, search, cart, and user account.
 
 ![E-Shop](navigation/e-shop-7700-44318.png)
-
-_Figure: E-shop desktop header with a promo banner above it ("Free shipping on orders over €49", "Delivery or local pickup available", "30-day return policy"), the top bar with logo, "Search Site" field and Contact, Dealer, Wishlist, Cart (badge 3), STIHL World and Login, and the nav bar Products (open), Accessories, Professionals, Advice, Support. The Products mega menu shows seven category items with chevrons on the left (Sawing and cutting active) and the title "Sawing and cutting" with six subcategory links on the right, overlaying page content with images below._
 
 ## Mega Navigation Mobile & Tablet: Overview
 
@@ -1536,8 +1321,6 @@ Full **Mobile Menu** documentation is available [here](https://www.figma.com/des
 
 ![Mega Navigation Mobile & Tablet: Overview](navigation/mega-navigation-mobile-tablet-overview-6924-86683.png)
 
-_Figure: Schematic of how navigation content is distributed on mobile and tablet across three panels. Header contains "Top Bar Items (Primary)" at the top and "Utility Menu Items (Optional)" in the middle; Mobile Menu contains "Nav Bar Items" with "Utility Menu Items (Optional)" inside it and "Top Bar Items (Secondary)" below; "Mobile Menu - Drilldown" contains "Mega Menu Items"._
-
 ### Mega Navigation Variants
 
 #### Top Bar Items + Nav Bar Items + Mega Menu Items This is the standard version of the Mega Menu.
@@ -1546,15 +1329,11 @@ On mobile screens, the Mega Menu’s wide-screen overlay is replaced with a dril
 
 ![Top Bar Items + Nav Bar Items + Mega Menu Items This is the standard version of the Mega Menu.](navigation/top-bar-items-nav-bar-items-mega-menu-items-this-is-the-stan-7373-42468.png)
 
-_Figure: Three mobile screens of the Mega Menu navigation, labelled "Header", "Mobile Menu" and "Mobile Menu - Drilldown". The header has the logo, Cart with badge "3", "Login", a "Menu" button and a "Search Site" field. The open mobile menu lists "Products", "Accessories", "Professionals", "Advice" and "Support" with chevrons, then a divider and the secondary items "STIHL World", "Dealer", "Wishlist" and "Contact". The drilldown screen, with a back arrow "Main Menu" and a close button, shows the title "Products" and one level at a time: "Sawing and cutting", "Mowing and planting", "Cleaning and clearing", "Garden size", "Offers and promotions", "Merchandise" and "All products"._
-
 1. **Top Bar Items + Nav Bar Items + Mega Menu Items + Utility Menu Items** This is the fully featured version, enhanced with a Utility Menu.
 
 On mobile and tablet devices, **Utility Menu Items** do not open as popovers. Instead, they either open as dialogs (e.g., for language selection) or redirect to a full page (e.g., for login or profile), depending on the use case. [Go to Utility Menu →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7158-32869)
 
 ![Top Bar Items + Nav Bar Items + Mega Menu Items This is the standard version of the Mega Menu.](navigation/top-bar-items-nav-bar-items-mega-menu-items-this-is-the-stan-7401-42093.png)
-
-_Figure: Four mobile screens of the Mega Menu navigation with Utility Menu, labelled "Header", "Mobile Menu", "Mobile Menu - Drilldown" and "Dialog". The header has the logo, Cart with badge "3", "Login", "Menu" and a "Search Site" field; the mobile menu lists "Products", "Accessories", "Professionals", "Advice", "Support" and below a divider "STIHL World", "Dealer", "Wishlist", "Contact"; the drilldown shows "Products" with "Sawing and cutting" through "All products" under a back arrow "Main Menu". The dialog opens on top of the dimmed mobile menu with the heading "STIHL World", a close button, the entries "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and the link "All Services & Apps"._
 
 #### Related elements
 
@@ -1589,8 +1368,6 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Responsiveness](navigation/responsiveness-6924-85787.png)
 
-_Figure: Responsiveness overview with numbered callouts, colour-coded by area: orange for Top Bar Items, blue for Nav Bar Items, purple for Mega Menu Items, green for the Utility Menu. The upper part, "Desktop (breakpoint l & xl)", shows the full header with the mega menu and the "STIHL World" popover open (callouts 1 top bar, 2 nav bar, 3 mega menu, 4 utility menu). The lower part, "Tablet and Mobile (breakpoint s & m)", shows the header with only Cart and Login visible (1a) next to the "Menu" button (4a), the "2nd level (Mobile Menu open)" with nav bar items (2) and the moved top bar items STIHL World, Dealer, Wishlist and Contact (1b), the "3rd level (Mobile Menu open - Drilldown 1)" and "4th level (Mobile Menu open - Drilldown 2)" with the mega menu levels (3a, 3b), and a "Dialog" titled "STIHL World" opened from the STIHL World item._
-
 ## Dropdown Navigation: Overview
 
 **Recommended for:** Smaller brand and marketing platforms or portals with moderate content depth **Must have:** Top Bar, Nav Bar, Dropdown Menu **Optional:** Utility Menu
@@ -1601,8 +1378,6 @@ It supports a single level of navigation and is best suited for simple site stru
 
 ![Dropdown Navigation: Overview](navigation/dropdown-navigation-overview-6897-80609.png)
 
-_Figure: Schematic of the Dropdown Navigation structure: a Header containing a Top Bar above a Nav Bar, a Dropdown Menu box hanging below the left side of the Nav Bar, and an optional Utility Menu (Optional) box overlapping the right end of the Top Bar and Nav Bar._
-
 ### Dropdown Navigation Variants
 
 #### Top Bar + Nav Bar + Dropdown Menu This is the standard version of the Dropdown Menu.
@@ -1610,8 +1385,6 @@ _Figure: Schematic of the Dropdown Navigation structure: a Header containing a T
 Dropdown Menus is triggered via Button Nav Items in the Nav Bar, each revealing a short list of links related to the selected section.
 
 ![Top Bar + Nav Bar + Dropdown Menu This is the standard version of the Dropdown Menu.](navigation/top-bar-nav-bar-dropdown-menu-this-is-the-standard-version-o-7422-37754.png)
-
-_Figure: Desktop header of the standard Dropdown Menu with the STIHL logo, CORPORATE, a Search Site field and Contact in the Top Bar, and a Nav Bar with About STIHL, Sustainability, Careers, STIHL Journal and Press. Sustainability is active with an up chevron and opens a dropdown list: STIHL sustainability strategy, Education and people, Economic sustainability, Social engagement, Climate strategy, Environmental protection and STIHL and the rainforest._
 
 #### Top Bar + Nav Bar + Dropdown Menu + Utility Menu This is the standard version, enhanced with a Utility Menu.
 
@@ -1622,8 +1395,6 @@ In contrast, Dropdown Menus are used for site navigation and are triggered via B
 This setup separates content navigation from user functions, ensuring a clearer and more efficient user experience. [Go to Utility Menu →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7158-32869)
 
 ![Top Bar + Nav Bar + Dropdown Menu + Utility Menu This is the standard version, enhanced with a Utility Menu.](navigation/top-bar-nav-bar-dropdown-menu-utility-menu-this-is-the-stand-7422-38402.png)
-
-_Figure: Desktop header of STIHL Corporate with a top bar (logo, "corporate", "Search Site" field, "Contact" and an open "English" button) and a nav bar with "About STIHL", "Sustainability" (open), "Careers", "STIHL Journal" and "Press". Two popovers are open: a dropdown menu under "Sustainability" ("STIHL sustainability strategy", "Education and people", "Economic sustainability", "Social engagement", "Climate strategy", "Environmental protection", "STIHL and the rainforest"), and the Utility Menu under "English" with a "Search Language" field, the group "Global Sites" ("Global / English", "Global / Español", "Global / Français", "Global / Portugals") and the group "Local Sites" with "Deutschland / Deutsch" selected and "Argentina / Español"._
 
 ## Dropdown Menu: Component
 
@@ -1637,8 +1408,6 @@ _Figure: Desktop header of STIHL Corporate with a top bar (logo, "corporate", "S
 > **Development Status:** This pattern is currently Figma-only and not available as a standalone code component. In development, it’s implemented using the Popover component with a configurable container.
 
 ![Dropdown Menu: Component](navigation/dropdown-menu-component-6263-62120.png)
-
-_Figure: Dropdown Menu component variants: anchor-element button-nav with alignment: left and alignment: right, each shown expanded: true (Label button with up chevron and a list of eight Label items below, aligned to the left or right edge of the button) and expanded: false (Label button with down chevron, no list). Below, Dropdown Menu Content shows the plain list of eight Label items._
 
 ### Related elements
 
@@ -1667,8 +1436,6 @@ Contribute to improving this component by sharing your feedback, asking question
 
 ![Elements](navigation/elements-6583-85991.png)
 
-_Figure: Expanded Dropdown Menu with callout 1 pointing at the Label button with up chevron (the Anchor Element, a Button Nav) and callout 2 pointing at the white list of eight Label items below it (the List)._
-
 ### Sizing
 
 #### Min. and max. width
@@ -1684,8 +1451,6 @@ These limits ensure the dropdown remains readable and visually balanced, regardl
 
 ![Min. and max. width](navigation/min-and-max-width-7388-47354.png)
 
-_Figure: Two expanded Dropdown Menus showing width limits: a narrow list measured min. 200px and a wide list measured max. 540px, each below a Label button with up chevron and containing eight Label items._
-
 #### Maximum height
 
 The height of the Dropdown Menu is determined by its content. However, to ensure proper display and avoid visual overflow, the following rule applies:
@@ -1695,8 +1460,6 @@ The height of the Dropdown Menu is determined by its content. However, to ensure
 If the content exceeds the available space, the Dropdown Menu becomes scrollable, preventing it from extending beyond the visible area.
 
 ![Maximum height](navigation/maximum-height-7388-47359.png)
-
-_Figure: Expanded Dropdown Menu inside a browser window, with a Label button and a long list of Label items that extends toward the bottom of the viewport and shows a scrollbar. A measurement marks min. 48px between the bottom of the dropdown and the bottom edge of the screen._
 
 ### Alignment
 
@@ -1708,8 +1471,6 @@ This responsive behavior ensures optimal positioning and prevents content from b
 
 ![Alignment](navigation/alignment-6583-85997.png)
 
-_Figure: Browser window with two expanded Dropdown Menus: on the left a Label button with its list aligned to the button's left edge (alignment: left), and on the right a Label button near the right screen edge with its list aligned to the button's right edge (alignment: right) so it stays fully inside the viewport._
-
 ### Usage
 
 #### Avoid Mixing Menu Types
@@ -1717,8 +1478,6 @@ _Figure: Browser window with two expanded Dropdown Menus: on the left a Label bu
 Nav Bar Items should trigger a consistent Menu Type — either all Dropdown Menus or all Mega Menus. Do not combine both.
 
 ![Avoid Mixing Menu Types](navigation/avoid-mixing-menu-types-7999-41871.png)
-
-_Figure: Don't example: two desktop headers side by side with different menu types in the same nav bar. The left header has "Products" open with a mega menu ("Sawing and cutting" active, product groups on the right); the right header has "Accessories" open with a small dropdown menu ("STIHL sustainability strategy" to "STIHL and the rainforest"). This is wrong because Nav Bar Items must trigger one consistent menu type, either all dropdown menus or all mega menus, never a mix._
 
 ## Dropdown Menu: Accessibility
 
@@ -1729,8 +1488,6 @@ When a Dropdown Menu is opened using the keyboard, the first focusable element i
 The overall focus order follows a top-to-bottom pattern.
 
 ![Focus Order](navigation/focus-order-7446-41809.png)
-
-_Figure: Dropdown menu popover with seven entries, each outlined with a focus frame and labelled by a numbered callout in focus order from top to bottom: 1 "STIHL sustainability strategy", 2 "Education and people", 3 "Economic sustainability", 4 "Social engagement", 5 "Climate strategy", 6 "Environmental protection", 7 "STIHL and the rainforest"._
 
 ### Keyboard Navigation
 
@@ -1743,8 +1500,6 @@ Users can navigate through focusable elements in the Dropdown Menu using the key
 
 ![Keyboard Navigation](navigation/keyboard-navigation-7446-41855.png)
 
-_Figure: Four keyboard interaction diagrams. "Move to next focusable element" with the key Tab: focus moves from "STIHL sustainability strategy" to "Education and people" in a dropdown menu. "Move to previous focusable element" with Tab + Shift: focus moves back from "Education and people" to "STIHL sustainability strategy". "Open Utility Menu with" Space or Enter: with focus on the nav bar item "Products", an arrow points to the menu area that opens below it. "Close Utility Menu with" Esc: with the "Products" menu open and "Sawing and cutting" focused in the list ("Mowing and planting", "Cleaning and clearing", "Garden size", "Offers and promotions", "Merchandise", "All products"), an arrow points to a close (x) symbol._
-
 ## Dropdown Menu: Examples
 
 > The use case examples shown feature the new navigation concept and do not reflect the current state of the product.
@@ -1754,8 +1509,6 @@ _Figure: Four keyboard interaction diagrams. "Move to next focusable element" wi
 On the STIHL Corporate and Career website, when the navigation structure is simple and does not require a mega menu, a Dropdown Menu is used to reveal a secondary layer of navigation.
 
 ![STIHL Corporate](navigation/stihl-corporate-7388-48224.png)
-
-_Figure: Desktop header of STIHL Corporate with the "Corporate" brand add-on, "Search Site" field, "Contact" and "English", and a nav bar with "About STIHL", "Sustainability" (open), "Careers", "STIHL Journal" and "Press". A dropdown menu under "Sustainability" shows "STIHL sustainability strategy", "Education and people", "Economic sustainability", "Social engagement", "Climate strategy", "Environmental protection" and "STIHL and the rainforest"._
 
 ## Dropdown Navigation Mobile & Tablet: Overview
 
@@ -1780,8 +1533,6 @@ Full **Mobile Menu** documentation is available [here](https://www.figma.com/des
 
 ![Dropdown Navigation Mobile & Tablet: Overview](navigation/dropdown-navigation-mobile-tablet-overview-7422-38981.png)
 
-_Figure: Schematic of the Dropdown Navigation on mobile and tablet in three phone-shaped panels. The "Header" holds "Top Bar Items (Primary)" at the top, with "Utility Menu Items (Optional)" as a box below it. The "Mobile Menu" contains "Nav Bar Items" with "Utility Menu Items (Optional)" nested inside, followed by "Top Bar Items (Secondary)" at the bottom. The "Mobile Menu – Drilldown" is filled entirely by "Dropdown Menu Items"._
-
 ### Mega Navigation Variants
 
 #### Top Bar Items + Nav Bar Items + Dropdown Menu Items This is the standard version of the Dropdown Menu.
@@ -1790,15 +1541,11 @@ On mobile screens, the Dropdown popover is replaced with a drilldown navigation 
 
 ![Top Bar Items + Nav Bar Items + Dropdown Menu Items This is the standard version of the Dropdown Menu.](navigation/top-bar-items-nav-bar-items-dropdown-menu-items-this-is-the--7422-44871.png)
 
-_Figure: Three mobile screens of the standard Dropdown Navigation. The "Header" shows the orange STIHL logo with "CORPORATE", a "Search Site" field and a "Menu" button. The "Mobile Menu" lists the Nav Bar items "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press", each with a right chevron, plus a close button, and below a divider the secondary items "English" and "Contact". The "Mobile Menu – Drilldown" shows the second level with a "Main Menu" back arrow and close button, the heading "Sustainability" and the entries "STIHL sustainability strategy", "Education and people", "Economic sustainability", "Social engagement", "Climate strategy", "Environmental protection" and "STIHL and the rainforest"._
-
 1. **Top Bar Items + Nav Bar Items + Dropdown Menu Items + Utility Menu Items** This is the fully featured version, enhanced with a Utility Menu.
 
 On mobile and tablet devices, **Utility Menu Items** do not open as popovers. Instead, they either open as dialogs (e.g., for language selection) or redirect to a full page (e.g., for login or profile), depending on the use case. [Go to Utility Menu →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7158-32869)
 
 ![Top Bar Items + Nav Bar Items + Dropdown Menu Items This is the standard version of the Dropdown Menu.](navigation/top-bar-items-nav-bar-items-dropdown-menu-items-this-is-the--7422-45483.png)
-
-_Figure: Four mobile screens of the Dropdown Navigation with Utility Menu items. The "Header" shows the STIHL "CORPORATE" logo, a "Search Site" field and a "Menu" button. The "Mobile Menu" lists "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press" with chevrons, and "English" and "Contact" below a divider. The "Mobile Menu – Drilldown" shows "Sustainability" with its seven sub-entries under a "Main Menu" back arrow. The "Dialog" opens over the Mobile Menu after tapping "English" and is titled "Language", with a search input, the group "Global Sites" (Global / English, Español, Français, Portugals) and the group "Local Sites" with "Deutschland / Deutsch" selected and "Argentina / Español"._
 
 #### Related elements
 
@@ -1833,8 +1580,6 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Responsiveness](navigation/responsiveness-7402-43961.png)
 
-_Figure: Responsive behavior of the Dropdown Navigation, with colour-coded areas (Top Bar items salmon, Nav Bar items blue, Dropdown Menu purple, Utility Menu green) and blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items ("Search Site" field, "Contact" and the open "English" item), callout 2 the Nav Bar ("About STIHL", "Sustainability" open, "Careers", "STIHL Journal", "Press"), callout 3 the Dropdown Menu with seven Sustainability entries from "STIHL sustainability strategy" to "STIHL and the rainforest", and callout 4 the Utility Menu below "English" with "Search Language", "Global Sites" and "Local Sites" ("Deutschland / Deutsch" selected). Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows the STIHL logo with the "Search Site" field (1a) and the "Menu" button (4), an arrow leading to "2nd level (Mobile Menu open)", which lists the Nav Bar items "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press" with chevrons (2) and below a divider the relocated "English" and "Contact" items (1b); arrows lead from "About STIHL" to "3rd level (Mobile Menu open - Drilldown 1)", showing a "Main Menu" back arrow, the heading "Sustainability" and its seven entries (3, with callout 5 at the panel's top right), and from "English" to a "Dialog" titled "Language" with a search input, "Global Sites" and "Local Sites" lists (3)._
-
 ## Sidebar Navigation: Overview
 
 **Recommended for:** Portals, dashboards, or tools with many sections **Must have:** Top Bar, Sidebar **Optional:** Nav Bar, Utility Menu
@@ -1845,8 +1590,6 @@ The Sidebar Navigation is always used in combination with the Header, while the 
 
 ![Sidebar Navigation: Overview](navigation/sidebar-navigation-overview-6869-65976.png)
 
-_Figure: Schematic of the Sidebar Navigation layout. The "Header" at the top contains a "Top Bar" with a "Nav Bar (Optional)" below it. A tall "Sidebar" sits below the header on the left edge. A "Utility Menu (Optional)" box hangs from the right end of the header, overlapping the Top Bar and Nav Bar._
-
 ### Sidebar Navigation Variants
 
 #### Top Bar + Nav Bar (Optional) + Sidebar Menu This is the standard version of the Sidebar Menu.
@@ -1854,8 +1597,6 @@ _Figure: Schematic of the Sidebar Navigation layout. The "Header" at the top con
 The Sidebar Menu combines vertical and horizontal navigation. Useful when a platform includes both global categories and section-specific navigation layers.
 
 ![Top Bar + Nav Bar (Optional) + Sidebar Menu This is the standard version of the Sidebar Menu.](navigation/top-bar-nav-bar-optional-sidebar-menu-this-is-the-standard-v-7158-36600.png)
-
-_Figure: Desktop page with Top Bar, optional Nav Bar and expanded Sidebar Menu. The Top Bar shows the "CONNECTED" logo and an "MM" avatar, and the Nav Bar below lists "Products", "Accessories", "Professionals", "Advice" and "Support". The sidebar on the left has the group "Fleet Management" with "Equipment", an expanded "Filtered lists" (badge "3") containing "List 1" (selected), "List 2", "List 3" and "Add filtered list", then "Connected Hub" and "Energy Evaluation". Below follow the group "Organization" with "Teams", "Employees", "Organization Settings" and "Maintenance Settings", then "Contact", "Legal Information" and a collapse toggle at the bottom._
 
 #### Top Bar + Nav Bar (Optional) + Sidebar Menu + Utility Menu This is the standard version, enhanced with a Utility Menu.
 
@@ -1866,8 +1607,6 @@ In contrast, Sidebar Menus are used for product-specific navigation and remain c
 This separation of content navigation and user functions helps create a more organized and efficient user experience. [Go to Utility Menu →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7158-32869)
 
 ![Top Bar + Nav Bar (Optional) + Sidebar Menu + Utility Menu This is the standard version, enhanced with a Utility Menu.](navigation/top-bar-nav-bar-optional-sidebar-menu-utility-menu-this-is-t-7401-57910.png)
-
-_Figure: The standard Sidebar Menu page enhanced with a Utility Menu. The Top Bar shows the "CONNECTED" logo, an open "STIHL World" action item and the "MM" avatar. A popover titled "STIHL World" lists "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App" and "Product Advisor", and below a divider "All Services & Apps" with an external-link icon. The Nav Bar ("Products", "Accessories", "Professionals", "Advice", "Support") and the sidebar ("Fleet Management", "Organization", "Contact", "Legal Information") are as in the standard version, with "List 1" selected._
 
 ## Sidebar Menu: Component
 
@@ -1885,11 +1624,7 @@ _Figure: The standard Sidebar Menu page enhanced with a Utility Menu. The Top Ba
 
 ![Sidebar Menu: Component](navigation/sidebar-menu-component-6263-51863.png)
 
-_Figure: Three Sidebar Menu variants side by side, each shown in a default and a scrolling version: "Sidebar: simple" with Group Title headings and plain Label action items, "Sidebar: expandable" with icon labels, an Accordion item with a count badge "123" and indented child labels, and "Sidebar: collapsed" showing only icons with small labels. In every variant the first Label is active (grey background, orange left bar, bold) and a collapse button sits at the bottom._
-
 ![Sidebar Menu: Component](navigation/sidebar-menu-component-6263-56826.png)
-
-_Figure: Helper Component named "second-layer-group": a plain list of four indented Label action items (enabled, horizontal, no icon) used as the nested second layer of an expandable sidebar group._
 
 ### Related elements
 
@@ -1920,8 +1655,6 @@ There are two possible states for sidebars:
 
 ![States](navigation/states-6924-89469.png)
 
-_Figure: Two sidebar states side by side: callout 1 marks the expanded sidebar showing Group Titles and icon Labels with the first item active, callout 2 marks the collapsed sidebar showing only icons with small labels. Both have a collapse button at the bottom._
-
 #### Elements
 
 1. **Group Title** A title used to categorize and group related Action Items.
@@ -1932,8 +1665,6 @@ _Figure: Two sidebar states side by side: callout 1 marks the expanded sidebar s
 
 ![Elements](navigation/elements-6931-91782.png)
 
-_Figure: Anatomy of the sidebar in simple, expandable and collapsed variants. Callout 1 points at the Group Title, 2 at an Action Item, 3 at the Divider between groups, 4 at the Collapse Button at the bottom, and 5 at the Expandable Item (an Accordion row with a "123" badge and indented child labels) in the expandable sidebar._
-
 ### Background colour
 
 The sidebar background color can adapt based on layout needs:
@@ -1942,8 +1673,6 @@ The sidebar background color can adapt based on layout needs:
 1. **Alternative:** background-color-secondary – provides greater visual separation from the main content area when needed.
 
 ![Background colour](navigation/background-colour-7700-46442.png)
-
-_Figure: Two identical "Connected" Equipment (12) page layouts with a Top Bar and expandable Sidebar Menu that differ only in background colour. Callout 1 marks the default layout with a white page and sidebar (background-color-primary), callout 2 marks the alternative where the main content area is grey so the white sidebar is visually separated (background-color-secondary)._
 
 ### Grid
 
@@ -1969,8 +1698,6 @@ The different levels are reflected in the breadcrumb trail to support user orien
 
 ![Without Nav Bar: Starting from level two](navigation/without-nav-bar-starting-from-level-two-7379-40585.png)
 
-_Figure: Layout without a Nav Bar: a Top Bar above an expandable Sidebar (Fleet Management, Equipment, Filtered lists, Connected Hub, Energy Evaluation, Organization and footer groups), with markers A at the Top Bar and B at the sidebar items and an optional dashed C at the filtered list items. The "Example IA" tree shows A as Level 1: Service Homepage, B as Level 2: Page, and C as Level 3: Filtered Views or In-Page Sections (Optional). A second layout shows how the breadcrumb "Home / Fleet Management: Equipment" corresponds to the Top Bar, the optional section header and the active sidebar item._
-
 ### With Nav Bar: Starting from level three
 
 When a Nav Bar is present, the Sidebar automatically represents the **third level** of navigation, following the homepage and secondary-level pages.
@@ -1988,8 +1715,6 @@ When a Nav Bar is present, the Sidebar automatically represents the **third leve
 The different levels are reflected in the breadcrumb trail to support user orientation and wayfinding.
 
 ![With Nav Bar: Starting from level three](navigation/with-nav-bar-starting-from-level-three-7379-35273.png)
-
-_Figure: Layout with a Nav Bar (Products, Accessories, Professionals, Advice, Support) between the Top Bar and the expandable Sidebar. Markers A (Top Bar), B (Nav Bar), C (sidebar items) and an optional dashed D (filtered list items) map to the "Example IA" tree: Level 1: Service Homepage, Level 2: Page, Level 3: Sub-Page, Level 4: Filtered Views or In-Page Sections (Optional). A second layout shows the breadcrumb "Home / Products / Fleet Management: Equipment" with arrows to the Top Bar, the Nav Bar item, the optional section header and the active sidebar item._
 
 ## Sidebar Menu: Navigation Patterns
 
@@ -2010,8 +1735,6 @@ Example Structure:
 **A) Level 1: Service Homepage B) Level 2: Page** (Check previous page for hierarchy information)
 
 ![Simple Navigation Pattern](navigation/simple-navigation-pattern-7379-37092.png)
-
-_Figure: Simple Navigation Pattern: a Top Bar above a sidebar with a flat list of icon Action Items (Equipment active, Connected Hub, Energy Evaluation, Teams, Employees, Organization Settings, Maintenance Settings, Contact, Legal Information) separated into loose groups by dividers without headers. Marker A is the Top Bar and B the sidebar links; the "Example IA: Simple Navigation Pattern" tree shows A as Level 1: Service Homepage with all items as Level 2: Page, with dotted breaks where dividers fall._
 
 ### Organized with Sections
 
@@ -2034,8 +1757,6 @@ This is recommended when the added context helps users better understand and mai
 > Breadcrumbs are used only when the interface displays more than two hierarchical levels. The following example is for illustrative purposes only.
 
 ![Organized with Sections](navigation/organized-with-sections-7379-37162.png)
-
-_Figure: Organized with Sections: a sidebar whose links sit under non-clickable group headers Fleet Management (Equipment active, Connected Hub, Energy Evaluation), Organization (Teams, Employees, Organization Settings, Maintenance Settings) and Official (Contact, Legal Information). Marker A is the Top Bar and B the links; the "Example IA: Organized with Sections" tree shows A as Level 1: Service Homepage with Section 1, Section 2 and Section 3 each holding Level 2: Page items. The lower "Correspondence with breadcrumbs (Optional)" example shows the breadcrumb "Home / Organization: Teams" built from the optional section header "Organization" and the active item Teams._
 
 ### Organized with Group Sections (Expandable)
 
@@ -2063,8 +1784,6 @@ Since the links within the accordion do not represent distinct page levels, they
 
 ![Organized with Group Sections (Expandable)](navigation/organized-with-group-sections-expandable-7379-37266.png)
 
-_Figure: Connected app with top bar and expandable sidebar grouped under the sections "Fleet Management" (Equipment with expanded "Filtered lists" showing List 1 active, List 2, List 3, "Add filtered list", plus Connected Hub, Energy Evaluation) and "Organization" (Teams, Employees, Organization Settings, Maintenance Settings), followed by Contact and Legal Information. Markers A, B and C label the service homepage, a page and a dashed in-page filtered view, and the tree "Example IA: Organized with Group Sections (Expandable)" shows Level 1: Service Homepage (A) with Level 2 pages (B) across Section 1, Section 2 and Section 3, where Level 2 filtered views or in-page sections (C) sit inside Section 1. Below, "Correspondence with breadcrumbs (Optional)" maps the top bar to "Home" and the active List 1 to the breadcrumb "Home / Fleet Management: Equipment", with the section header "Fleet Management" marked optional._
-
 ### Organized with Group Sections (Not expandable)
 
 Groups of related pages are organized under a single umbrella page, indicated by a visual indent in the navigation.
@@ -2085,8 +1804,6 @@ This is recommended when the added context helps users better understand and mai
 
 ![Organized with Group Sections (Not expandable)](navigation/organized-with-group-sections-not-expandable-7827-43030.png)
 
-_Figure: Connected app with a non-expandable sidebar: under the group title "Fleet Management" the item Equipment (A: service homepage level, B: page) has three indented sub-pages (C) Saw Chains (active), Lawn Mowers and Pole Pruners, followed by Connected Hub and Energy Evaluation, then an "Organization" group with Teams, Employees, Organization Settings and Maintenance Settings, and Contact and Legal Information at the bottom. A tree diagram shows Level 1: Service Homepage (A), Level 2: Page (B) and Level 3: Sub-Page (C) across Section 1, Section 2 and Section 3. The lower part, "Correspondence with breadcrumbs (Optional)", maps the active Saw Chains to the breadcrumb "Home / Fleet Management: Equipment / Saw Chains", with the group title "Fleet Management" marked optional._
-
 ## Sidebar Menu: Content and Assets
 
 ### Icons
@@ -2099,8 +1816,6 @@ Avoid abstract or ambiguous symbols unless they are commonly understood.
 
 ![Icons](navigation/icons-6938-99526.png)
 
-_Figure: Sidebar section with action items that each have a leading icon in front of the regular-weight label: Equipment, Connected Hub, Energy Evaluation and Maintenance Settings._
-
 ### Label weight
 
 The visual hierarchy of text labels plays a key role in guiding users through the navigation structure.
@@ -2112,15 +1827,11 @@ The visual hierarchy of text labels plays a key role in guiding users through th
 
 ![Label weight](navigation/label-weight-6938-101349.png)
 
-_Figure: Three sidebar examples with the action-item property panel beside each. 1a: enabled action item Equipment with label-weight regular. 1b: active item Equipment, highlighted with an orange bar, also label-weight regular. 3: in an expandable group under "Fleet Management", the top-level items Equipment, Connected Hub and Energy Evaluation use label-weight bold, distinguishing them from the nested items Filtered lists, List 1, List 2, List 3 and Add filtered list._
-
 ### Expandable Item
 
 When using an accordion within the sidebar, it is recommended to use the “extra-small” variant with the icon positioned on the left (expandable).
 
 ![Expandable Item](navigation/expandable-item-6938-101827.png)
-
-_Figure: Two sidebar states of the expandable item "Filtered lists" (with a count badge of 3) under Equipment in the group "Fleet Management". "Accordion open" shows a down-pointing triangle with List 1 (active), List 2, List 3 and "Add filtered list" revealed, while "Accordion closed" shows a right-pointing triangle with the nested items hidden, followed by Connected Hub, Energy Evaluation and the "Organization" group; the accordion is outlined with a dashed frame in both._
 
 ## Sidebar Menu: Behaviour
 
@@ -2142,8 +1853,6 @@ The following elements are not displayed in the collapsed state:
 
 ![Collapsable Sidebar with icons](navigation/collapsable-sidebar-with-icons-6938-102248.png)
 
-_Figure: Sidebar expanded and collapsed side by side, with an arrow from expanded to collapsed. The expanded sidebar shows the group title "Fleet Management" (3), Equipment (1), the expandable "Filtered lists" with List 1, List 2, List 3 and "Add filtered list" (4), Connected Hub, Energy Evaluation, a divider (2) and the "Organization" group with Teams, Employees, Organization Settings and Maintenance Settings. The collapsed sidebar keeps only the top-level action items (1) as vertically stacked icon plus label, and the divider lines (2), while group titles and the expandable item are removed._
-
 #### Collapsable Sidebar without icons
 
 1. When sidebars either:
@@ -2155,15 +1864,11 @@ _Figure: Sidebar expanded and collapsed side by side, with an arrow from expande
 
 ![Collapsable Sidebar without icons](navigation/collapsable-sidebar-without-icons-7389-36869.png)
 
-_Figure: Sidebar expanded and collapsed side by side, with an arrow from expanded to collapsed. The expanded sidebar has icon-less items: group titles "Fleet Management" and "Organization", Equipment (1a), Connected Hub with an icon (1b), Energy Evaluation, Teams, Employees, Organization Settings and Maintenance Settings; because top-level items lack icons or use them inconsistently, the collapsed sidebar (2) is empty and shows only the expand/collapse button at the bottom._
-
 ### Scroll behaviour
 
 Sidebars and their corresponding header elements remain fixed and always visible — they do not disappear when scrolling.
 
 ![Scroll behaviour](navigation/scroll-behaviour-6938-104404.png)
-
-_Figure: Page layout schematic with a "Top Bar" and a "Nav Bar" stacked across the top and a "Sidebar" block on the left below them, with a mouse-scroll icon and a downward chevron on the right indicating page scrolling; the bars and sidebar stay fixed and visible while the content scrolls._
 
 ## Sidebar Menu: Accessibility
 
@@ -2174,8 +1879,6 @@ _Figure: Page layout schematic with a "Top Bar" and a "Nav Bar" stacked across t
 
 ![Focus Order](navigation/focus-order-7446-43588.png)
 
-_Figure: Focus order of an expanded sidebar (left) and a collapsed sidebar (right), with every action item outlined as focused and numbered in order: 1a Equipment, 1b Connected Hub, 1c Energy Evaluation, 1d Teams, 1e Employees, 1f Organization Settings, 1g Maintenance Settings, and in the expanded sidebar 1h Contact and 1i Legal Information, so focus moves top to bottom. Callout 2 marks the collapse/expand button at the bottom, which comes last in the focus order and is reachable with Tab._
-
 ### Keyboard Navigation
 
 Users can navigate through focusable elements in the header using the keyboard:
@@ -2185,8 +1888,6 @@ Users can navigate through focusable elements in the header using the keyboard:
 - to navigate to a page by pressing **“Enter”**
 
 ![Keyboard Navigation](navigation/keyboard-navigation-7446-43601.png)
-
-_Figure: Three sidebar keyboard states. "Move to next focusable element: Tab" shows the focus ring on Equipment with an arrow to a dashed Connected Hub below. "Move to previous focusable element: Tab + Shift" shows focus on Connected Hub with an arrow back up to a dashed Equipment. "Open page with: Enter" shows Equipment as active, focus on Connected Hub, and an arrow from it to the dashed content area where the page opens._
 
 ## Sidebar Menu: Examples
 
@@ -2200,15 +1901,11 @@ The sidebar provides fast access to categories and search functions, supporting 
 
 ![STIHL Service Communication (SSC)](navigation/stihl-service-communication-ssc-7700-45147.png)
 
-_Figure: STIHL Service Communication (SSC) desktop screen with a full-width top bar (STIHL logo with the brand add-on "SERVICE COMMUNICATION", a pill-shaped search field "Search for products, descriptions, documents", and the actions "Picklist", "Bookmarks", "Help" and the "MM" avatar), a nav bar with the dropdown items "Catalogue", "Bar & Chain Finders", "Utilities" and "Support News", and an expanded sidebar for the product "MS 180" listing action items such as "Assemblies" (active, 30), "Parts Lists" (234), "Documents" (5), "Technical Data", "Repair Times", "Service kits" (2), "Service Packages", "Support News" (5), "Cutting Attachments" (23) and "Special Tools" (46). The main area shows a breadcrumb, the heading "Assemblies", a search field, a "System choice" / "A - Z" toggle and a grid of assembly cards ("Muffler", "Rewind Starter", "Ignition system, AV system", "Hand guard, Chain brake", "O - Carburetor C1Q-S57, C1Q-S57")._
-
 ### Connected Portal
 
 A logged-in user portal designed to navigate between tools and manage STIHL products. The sidebar supports quick orientation and task switching.
 
 ![Connected Portal](navigation/connected-portal-7700-45292.png)
-
-_Figure: STIHL Connected Portal desktop screen with a full-width top bar (logo with "CONNECTED", a "STIHL World" dropdown button and the "MM" avatar) and an expandable sidebar menu grouped under "Fleet Management" ("Equipment" active, "Filtered lists" with badge 3, "Connected Hub", "Energy Evaluation"), "Organization" ("Teams", "Employees", "Organization Settings", "Maintenance Settings") and a footer with "Contact" and "Legal Information". The content area shows the page "EQUIPMENT (12)" with "Filter", search, "Add equipment", "Export list" and overflow buttons above a sortable table with the columns Nickname, Model, Category, Drive and Serial number._
 
 ## Sidebar Navigation Mobile & Tablet: Overview
 
@@ -2231,8 +1928,6 @@ Full **Mobile Menu** documentation is available [here](https://www.figma.com/des
 
 ![Sidebar Navigation Mobile & Tablet: Overview](navigation/sidebar-navigation-mobile-tablet-overview-7401-59621.png)
 
-_Figure: Schematic of where navigation items go on mobile and tablet in three phone-shaped frames. The "Header" holds "Top Bar Items (Primary)" at the top with "Utility Menu Items (Optional)" below; the "Mobile Menu" holds "Nav Bar Items (Optional)" containing "Utility Menu Items (Optional)", followed by "Top Bar Items (Secondary)"; the "Mobile Menu - Drilldown" is filled entirely by "Sidebar Menu Items"._
-
 ### Sidebar Navigation Variants
 
 #### Top Bar + Nav Bar (Optional) + Sidebar (Drilldown / expandable)
@@ -2243,15 +1938,11 @@ On mobile screens, the Sidebar Menu is replaced with a drilldown navigation patt
 
 ![Top Bar Items + Nav Bar Items (Optional) + Sidebar Menu Items This is the standard version of the Sidebar Menu.](navigation/top-bar-items-nav-bar-items-optional-sidebar-menu-items-this-7401-59653.png)
 
-_Figure: Three mobile screens of the Sidebar Menu replaced by drilldown navigation. The "Header" shows the "CONNECTED" logo, the "MM" avatar and a "Menu" button. The "Mobile Menu" lists "Products", "Accessories", "Professionals", "Advice" and "Support" with chevrons. The "Mobile Menu – Drilldown" opens "Products" under a "Main Menu" back arrow, showing the sidebar content: "Fleet Management" with "Equipment", "Filtered lists" (badge "3") with "List 1" selected, "List 2", "List 3", "Add filtered list", "Connected Hub" and "Energy Evaluation", then "Organization" with "Teams" and "Employees", in a scrollable area._
-
 1. **Top Bar Items + Nav Bar Items (Optional) + Sidebar Menu Items + Utility Menu Items** This is the fully featured version, enhanced with a Utility Menu.
 
 On mobile and tablet devices, **Utility Menu Items** do not open as popovers. Instead, they either open as dialogs (e.g., for language selection) or redirect to a full page (e.g., for login or profile), depending on the use case. [Go to Utility Menu →](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7158-32869)
 
 ![Top Bar Items + Nav Bar Items (Optional) + Sidebar Menu Items This is the standard version of the Sidebar Menu.](navigation/top-bar-items-nav-bar-items-optional-sidebar-menu-items-this-7401-59702.png)
-
-_Figure: Four mobile screens of the Sidebar Menu drilldown with a Utility Menu. The "Header" shows the "CONNECTED" logo with a "STIHL World" action item, the "MM" avatar and a "Menu" button. The "Mobile Menu" lists "Products", "Accessories", "Professionals", "Advice" and "Support". The "Mobile Menu – Drilldown" shows "Products" with the sidebar content ("Fleet Management", "Equipment", "Filtered lists", "List 1" to "List 3", "Connected Hub", "Energy Evaluation", "Organization", "Teams", "Employees"). The "Dialog" titled "STIHL World" opens over the dimmed header and lists "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and "All Services & Apps"._
 
 #### Related elements
 
@@ -2292,8 +1983,6 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Top Bar Items + Sidebar Menu Items + Utility Menu Items (Optional) – List Variation](navigation/top-bar-items-sidebar-menu-items-utility-menu-items-optional-7391-38046.png)
 
-_Figure: Responsive behavior of the Sidebar Menu list variation with blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items (the open "STIHL World" action item and the "MM" avatar), callout 2 the purple sidebar ("Fleet Management" with "Equipment", "Filtered lists" with badge "3" and "List 1" selected, "Connected Hub", "Energy Evaluation", the "Organization" entries, "Contact" and "Legal Information"), and callout 3 the green Utility Menu popover "STIHL World" with "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and "All Services & Apps". Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows the header with "STIHL World" and "MM" (1) and the "Menu" button (4a), with no sidebar; an arrow leads from "Menu" to "2nd level (Mobile Menu open)", where the sidebar content fills the open Mobile Menu (2, with the badge reading "123" and callout 4 at the panel's top right); and an arrow leads from "STIHL World" to a "Dialog" showing the same "STIHL World" links (3a)._
-
 #### Top Bar Items + Sidebar Menu Items + Utility Menu Items (Optional) – Drilldown Variation
 
 **Applicable for:**
@@ -2311,8 +2000,6 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Top Bar Items + Sidebar Menu Items + Utility Menu Items (Optional) – Drilldown Variation](navigation/top-bar-items-sidebar-menu-items-utility-menu-items-optional-7391-41543.png)
 
-_Figure: Responsive behavior of the Sidebar Menu drilldown variation with blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items ("Notifications" with an orange dot, "Wishlist", "English", the open "STIHL World" action item and the "MM" avatar), callout 2 the purple sidebar ("Fleet Management" with "Equipment", "Filtered lists" with "List 1" selected, "Connected Hub", "Energy Evaluation", and the "Organization" entries), and callout 3 the green "STIHL World" Utility Menu popover with "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and "All Services & Apps". Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows only "STIHL World" and "MM" (1a) and the "Menu" button (4a); "2nd level (Mobile Menu open)" lists "Fleet Management" (5) and "Organization" (2a) with chevrons, then "Contact" and "Legal Information", and in a salmon block the relocated "English", "Wishlist" and "Notifications" (1b); "3rd level (Mobile Menu open - Drilldown)" shows a "Main Menu" back arrow, the heading "Fleet Management" and the sidebar entries with the badge "123" (2b); callout 4 sits at the top right of both open menu panels; and a "Dialog" with the "STIHL World" links opens from the "STIHL World" action item via an arrow (3)._
-
 #### Top Bar Items + Nav Bar Items + Sidebar Menu Items + Utility Menu Items (Optional)
 
 **Applicable for:**
@@ -2329,8 +2016,6 @@ The Sidebar Menu Navigation is fully responsive. At smaller breakpoints (m and s
 The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**. Detailed documentation is available [here](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=6583-64557).
 
 ![Top Bar Items + Nav Bar Items + Sidebar Menu Items + Utility Menu Items (Optional)](navigation/top-bar-items-nav-bar-items-sidebar-menu-items-utility-menu--7391-43896.png)
-
-_Figure: Responsive behavior of the Sidebar Menu with a Nav Bar, with blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items ("Notifications", "Wishlist", "English", the open "STIHL World" item and "MM" avatar), callout 2 the blue Nav Bar ("Products", "Accessories", "Professionals", "Advice", "Support"), callout 3 the purple sidebar below it ("Fleet Management" with "Equipment", "Filtered lists", "List 1" selected, "Connected Hub", "Energy Evaluation", "Organization" entries), and callout 4 the green "STIHL World" Utility Menu popover with its app links and "All Services & Apps". Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows "STIHL World" and "MM" (1a) and the "Menu" button (4a); "2nd level (Mobile Menu open)" lists the Nav Bar items "Products", "Accessories", "Professionals", "Advice" and "Support" with chevrons (2 and 5) and the relocated "English", "Wishlist" and "Notifications" in a salmon block (1b); "3rd level (Mobile Menu open - Drilldown)" opens "Products" under a "Main Menu" back arrow and shows the sidebar content (5, 3a), with callout 4 at the top right of the open menu panels; and a "Dialog" with the "STIHL World" links opens from "STIHL World" via an arrow (3)._
 
 ## Action Item
 
@@ -2351,8 +2036,6 @@ _Figure: Responsive behavior of the Sidebar Menu with a Nav Bar, with blue numbe
 > **Development Status:** In code, this component appears under Buttons as “Action Button” and under Links as “Action Link.” In Figma, it is maintained as a single element called Action Item to keep things simple, as the visual differences between the button and link variants are minimal. Splitting them into two separate design components isn’t necessary.
 
 ![Action Item](navigation/action-item-6307-72264.png)
-
-_Figure: Overview matrix of all Action Item variants under the heading "Component", with state columns "enabled", "hover / pressed", "active", "focus", "active-focus" and "disabled". Hover shows a grey background, active shows an orange bar on the left edge with bold text, focus shows a dark outline, active-focus combines the bar, grey background and outline, and disabled shows greyed-out text. Row groups, each with and without a trailing chevron, cover: text-only labels in regular and bold weight and an indented text-only version; the same three with an icon; the same three with an image placeholder ("helper\_action-item\_image-placeholder", a purple dashed square); and, at the bottom, vertical items with the icon above the "Label", with a down chevron that turns into an up chevron in the active and active-focus states._
 
 ### Further guidelines
 
@@ -2391,8 +2074,6 @@ While both share a similar structure, they serve different use cases and include
 
 ![Anatomy](navigation/anatomy-7366-48734.png)
 
-_Figure: Anatomy of the Action Item in hover state with a leading icon and the text "Label": callout 1 points at the horizontal variant with the icon left of the label, callout 2 points at the vertical variant with the icon above the label._
-
 #### Horizontal Variant
 
 The horizontal variant is commonly used in **menus and sidebars (expanded)**. It includes the following elements:
@@ -2404,8 +2085,6 @@ The horizontal variant is commonly used in **menus and sidebars (expanded)**. It
 
 ![Horizontal Variant](navigation/horizontal-variant-7313-34144.png)
 
-_Figure: Four horizontal Action Items in hover state (grey background) with numbered callouts for the parts. Top left: an icon and the regular label "Label", with callout 1 at the label and callout 2 at the leading icon. Top right: icon, "Label" and a chevron, with callout 3 at the chevron and callout 4 at a small orange minimal indicator dot on the icon. Bottom left: an image placeholder and the bold label "Label", with callout 2 at the image. Bottom right: image placeholder, bold "Label", chevron and the number indicator "3" in a grey circle, with callout 4 at the number._
-
 #### Vertical Variant
 
 The vertical variant is typically used in the **top bar or the collapsed view of a sidebar**. It includes the following elements:
@@ -2416,8 +2095,6 @@ The vertical variant is typically used in the **top bar or the collapsed view of
 1. **Number indicator (optional)** Can be be used minimized or to display a number.
 
 ![Vertical Variant](navigation/vertical-variant-7362-35025.png)
-
-_Figure: Four vertical Action Items in hover state, each with an icon above the text "Label", with numbered callouts. Callout 1 points at the label under the icon of the first item, callout 2 at its icon, callout 3 at the small down chevron next to the label of the second item, and callout 4 at the indicators: a number indicator "3" in an orange badge on the third item (which also has a chevron), and a small orange minimal indicator dot on the fourth item._
 
 ### Alignment
 
@@ -2432,15 +2109,11 @@ Use indentation only when representing a clear **content hierarchy**:
 
 ![Indent](navigation/indent-7317-34865.png)
 
-_Figure: Comparison of the horizontal Action Item without and with indent, with dotted vertical guides marking the left edges. Callout 1, "Indent: false": three purple-highlighted "Label" items (text only, text only, and icon with text) all start at the same left line, and below a white panel lists "Equipment", "Connected Hub" and "Energy Evaluation" with icons aligned in one column. Callout 2, "Indent: true": the first "Label" stays at the left line while the second and third are shifted right to a second guide, and in the panel "Equipment" is followed by the indented text-only children "Saw Chains" (active, with an orange bar and grey background), "Lawn Mowers" and "Pole Pruners", after which "Connected Hub" and "Energy Evaluation" return to the base level._
-
 #### Figma Component Handling
 
 In the current Figma setup, the text box displaying the file name is set to **“Hug Content”** by default. If the layout exceeds the component boundary, the layout must be **manually adjusted** by switching the text box to **“Fill Container”** to allow for proper overflow handling.
 
 ![Figma Component Handling](navigation/figma-component-handling-7376-40138.png)
-
-_Figure: Figma layout handling for Action Items with icon, "Label", chevron and number indicator "3". On the left, the Layout panel shows width W set to "Hug" and height H "Hug", and three stacked items labeled "hug content" are only as wide as their content inside the "Container", with the number directly after the chevron. On the right, the Layout panel shows W "Fill", H "Hug" and spacing "Auto", and the three items labeled "fill container" stretch across the full "Container" width, with the number indicator "3" pushed to the right edge; in both versions the third item is shown with a grey hover background._
 
 ## Action Item: Content and Assets
 
@@ -2453,23 +2126,17 @@ To maintain clarity and consistency across layouts, label text should follow the
 
 ![Maximum character for labels](navigation/maximum-character-for-labels-7362-33347.png)
 
-_Figure: Examples of label lengths that fit. On the left, a sidebar with horizontal Action Items and icons: "Equipment" (active, bold, grey background with orange bar), "Connected Hub" and "Energy Evaluation", then after a divider "Teams", "Employees", "Organization Settings" and "Maintenance Settings", all on a single line each (up to 20 to 25 characters). On the right, a mobile header with the STIHL logo and the vertical items "Cart" (badge "3"), "Login" and "Menu", each with a short single-line label under its icon, above a rounded "Search Site" field._
-
 ### Overflow is not permitted
 
 **Overflow must not occur** in Action Items. Label text must fit within the component’s layout without causing clipping, wrapping, or horizontal scrolling.
 
 ![Overflow is not permitted](navigation/overflow-is-not-permitted-7376-38507.png)
 
-_Figure: Don't example, marked with a red "Don't" label, showing label overflow. In the sidebar the active Action Item "Hedge trimmers and long-reach hedge trimmers settings" wraps onto three lines, which pushes the following items down so that "Connected Hub" is shifted and "Energy Evaluation" is cut off at the bottom. In the mobile header next to the STIHL logo, the label "User and Account Settings" wraps onto two lines under its icon beside the "Menu" item, above the "Search Site" field._
-
 ### Chevron Icon Usage
 
 When the Action Item functions as a button that triggers a Utility Menu, a chevron icon should be included to clearly indicate this behavior.
 
 ![Chevron Icon Usage](navigation/chevron-icon-usage-7362-33373.png)
-
-_Figure: Desktop Top Bar with the STIHL logo, a "Search Site" field and action items "Contact", "Dealer", "Wishlist", "Cart" (badge "3"), "STIHL World" and "Login". The "STIHL World" item is pressed and carries an up chevron next to its label, and the "Login" item shows a down chevron, indicating that they open a Utility Menu. Below "STIHL World" the opened popover lists "STIHL World", "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and, after a divider, "All Services & Apps" with an external-link icon._
 
 ### Chevron Direction
 
@@ -2482,8 +2149,6 @@ The direction of the chevron icon indicates the type of interaction:
 
 ![Chevron Direction](navigation/chevron-direction-7376-46450.png)
 
-_Figure: Desktop webshop header with the STIHL logo, a "Search Site" field and the utility actions "Contact", "Dealer", "Wishlist", "Cart" (badge 3), "STIHL World" and "Login", each with a small down chevron on the last two, above a navigation bar with "Products" (open, up chevron), "Accessories", "Professionals", "Advice" and "Support", each with a down chevron. Callout 1 points at the down chevron of the vertical action item "Login" in the top bar, which opens a dropdown menu. Callout 2 points at the active horizontal action item "Sawing and cutting" in the open mega menu, which shows a right chevron (as do "Mowing and planting", "Cleaning and clearing", "Garden size", "Offers and promotions" and "Merchandise") to indicate drilling down into a second-level list: "Chainsaws and Power Saws", "Pole Saws", "Hedge Trimmers and Cutters", "Combination and Multi-Tool Systems", "Pruners, Garden Shears, Loppers, and Branch Saws" and "Axes, Hatchets, Hammers, and Forestry Tools"; "All products" has no chevron._
-
 ## Action Item: Examples
 
 ### Dropdown Usage (Top Bar & Utility Menu)
@@ -2495,15 +2160,11 @@ In the STIHL Webshop, both Action Item variants are used to support different na
 
 ![Dropdown Usage (Top Bar & Utility Menu)](navigation/dropdown-usage-top-bar-utility-menu-7374-36307.png)
 
-_Figure: Webshop top bar with the STIHL logo, "Search Site" field and the vertical action items "Contact", "Dealer", "Wishlist", "Cart" (badge 3), "STIHL World" and the active "Login" with an up chevron. Callout 1 points at "Login" in the top bar, a vertical action item with an icon above its label. Callout 2 points at the open utility menu below it, which holds a filled "Log in" button, a ghost "Create Account" button, a horizontal divider and the horizontal action items "My Orders", "My saved items" and "My reservations", each with a leading icon._
-
 ### Sidebar
 
 In the Connected mockup, Action Items are integrated into the Sidebar to create a clear, structured navigation system. This demonstrates how the Horizontal variant can be used effectively to reflect hierarchy and interaction within a sidebar layout.
 
 ![Sidebar](navigation/sidebar-7374-36347.png)
-
-_Figure: Connected app mockup with a top bar showing the Connected logo and title, a "Label" icon action and the "MM" avatar, and an expandable sidebar on the left next to an empty grey content area. The sidebar has the group "Fleet Management" with "Equipment", an expanded "Filtered lists" (badge 3) with "List 1" (active, orange marker), "List 2", "List 3" and "Add filtered list", then "Connected Hub" and "Energy Evaluation"; after a divider the group "Organization" with "Teams", "Employees", "Organization Settings" and "Maintenance Settings"; after another divider "Contact", "Legal Information" and a collapse button at the bottom._
 
 ## Text Component
 
@@ -2518,8 +2179,6 @@ _Figure: Connected app mockup with a top bar showing the Connected logo and titl
 > **Development Status:** This component currently exists only in Figma and has not yet been implemented as a specific component for navigation elements in code.
 
 ![Text Component](navigation/text-component-6307-72399.png)
-
-_Figure: Grid of the Text component in its three variants (rows "variant: main title", "variant: group title", "variant: text") for two breakpoint columns ("breakpoint: s + m" and "breakpoint: l + xl"), inside a dashed purple frame. "Main Title" is bold and dark, slightly larger at l + xl than at s + m; "Group Title" and "Text" are regular weight, light grey and small, with the same appearance in both columns._
 
 ### Related elements
 
@@ -2551,15 +2210,11 @@ The Text Component comes in three variants, each serving a different hierarchica
 
 ![Elements](navigation/elements-7376-42279.png)
 
-_Figure: The three variants of the Text component stacked vertically at breakpoint l + xl. Callout 1 points at "Main Title" (bold, dark), callout 2 at "Group Title" (regular weight, grey) and callout 3 at "Text" (regular weight, grey, smaller style for general information)._
-
 #### Padding
 
 The Text Component includes consistent padding on all sides, aligned with the spacing of Action Items to ensure visual harmony across navigational components.
 
 ![Padding](navigation/padding-7376-44164.png)
-
-_Figure: The "Main Title" text of the Text component surrounded by a light purple band that marks its padding. The band is visible on all four sides between the outer edge and the inner white box around the text, showing that padding is applied on every side._
 
 ## Text Component: Content and Assets
 
@@ -2568,8 +2223,6 @@ _Figure: The "Main Title" text of the Text component surrounded by a light purpl
 **Line break should be avoided** to maintain a clean and readable layout. If the text exceeds the available space, it will wrap to the next line rather than being truncated. **Recommendation:** Keep text concise to preserve structure and visual clarity within navigation components.
 
 ![Avoid Line Break](navigation/avoid-line-break-7376-44351.png)
-
-_Figure: Don't example: a sidebar section where the group title "Fleet Management and Equipment overview" is so long that it wraps onto two lines inside a dashed purple frame, pushing the list below it ("Equipment", "Connected Hub", "Energy Evaluation", each with an icon) down. A red "Don't" badge marks this as wrong because the text should stay concise and not break into a second line._
 
 ## Text Component: Examples
 
@@ -2580,15 +2233,11 @@ _Figure: Don't example: a sidebar section where the group title "Fleet Managemen
 
 ![Dropdown / Utility menu](navigation/dropdown-utility-menu-7376-45148.png)
 
-_Figure: Desktop webshop top bar with the STIHL logo, "Search Site" field, "Contact", "Dealer", "Wishlist", "Cart" (badge 3), "STIHL World" and an "MM" avatar button in hover state. The open utility menu shows "Max Musterman" with an "MM" avatar and the link "Konto verwalten", then a divider and the Group Title "iMOW Account" with "Rechtliche Unterlagen" and "Cookies verwalten", a divider, the Group Title "STIHL Account" with "Sicherheit & Passwort", "Nutzungsbedingungen" and "STIHL Fachhandel", a divider, the plain text "App-Version: 1.80.2", a divider and "Sign out". Callout 1 points at each of the two group titles, "iMOW Account" and "STIHL Account", which together with the dividers organize the content into sections. Callout 2 points at the text variant "App-Version: 1.80.2", which shows contextual details such as the app version._
-
 ### Sidebar
 
 In the STIHL Connected mockup, the **Group Title (1)** is used to organize different sections of the navigation.
 
 ![Sidebar](navigation/sidebar-7376-45154.png)
-
-_Figure: Connected app mockup with the top bar (Connected logo and title, "Label" action, "MM" avatar) and the expandable sidebar next to an empty grey content area. The sidebar shows the group "Fleet Management" with "Equipment", "Filtered lists" (badge 3), "List 1" (active), "List 2", "List 3", "Add filtered list", "Connected Hub" and "Energy Evaluation", then "Organization" with "Teams", "Employees", "Organization Settings" and "Maintenance Settings", then "Contact" and "Legal Information". Both callouts 1 point at a Group Title, "Fleet Management" and "Organization", which organize the navigation sections._
 
 ### Mega Menu
 
@@ -2597,8 +2246,6 @@ In the Mega Menu, the **Main Title (1)** is used to indicate the current categor
 This helps users orient themselves within the broader information architecture.
 
 ![Mega Menu](navigation/mega-menu-7376-45509.png)
-
-_Figure: Desktop webshop header with the STIHL logo, "Search Site" field and utility actions, above a navigation bar with "Products" open, and a mega menu below. The left column lists "Sawing and cutting" (active, orange marker), "Mowing and planting", "Cleaning and clearing", "Garden size", "Offers and promotions" and "Merchandise" with right chevrons, plus "All products". The right column starts with the bold Main Title "Sawing and cutting" followed by "Chainsaws and Power Saws", "Pole Saws", "Hedge Trimmers and Cutters", "Combination and Multi-Tool Systems", "Pruners, Garden Shears, Loppers, and Branch Saws" and "Axes, Hatchets, Hammers, and Forestry Tools". Callout 1 points at the Main Title, which indicates the category the user is currently viewing._
 
 ## Mobile Menu
 
@@ -2615,8 +2262,6 @@ _Figure: Desktop webshop header with the STIHL logo, "Search Site" field and uti
 > **Development Status:** This pattern currently exists only in Figma and is not implemented as a standalone component in code. In development, it can be built by using the existing Drawer component, featuring a customizable container for navigation elements such as Action Items.
 
 ![Mobile Menu](navigation/mobile-menu-6263-59296.png)
-
-_Figure: Overview of the mobile menu as a drawer with a close button, in four columns ("Variant: Drilldown - Level 1", "Variant: Drilldown - Level 2", "Variant: List - Level 1", "Variant: List - Level 2") and two rows ("Overflow: false" and "Overflow: true"). Drilldown Level 1 lists bold "Button nav" items with icons, a divider and three icon "Label" action items; Drilldown Level 2 has a back "Button" and close button in the header, the "Main Titel" and "Label" items with icons and right chevrons. List Level 1 shows "Group Title" sections with an active "Label", an expanded "Accordion" (badge "123") with nested "Label" items and further bold "Label" items separated by a divider; List Level 2 adds the back "Button" and "Main Titel" on top of the same list structure. With "Overflow: true" the content is cut off at the bottom and a scrollbar appears, with a line under the header._
 
 ### Related elements
 
@@ -2655,8 +2300,6 @@ The Mobile Menu supports two distinct variants, each suited to different navigat
 
 ![Variants](navigation/variants-7408-38652.png)
 
-_Figure: Two mobile menu drawers side by side, each with a close button at the top right. Callout 1 points at the Drilldown variant on the left, which lists bold "Button nav" items with right chevrons, a divider and three icon "Label" action items. Callout 2 points at the List variant on the right, which shows "Group Title" sections, an active "Label", an expanded "Accordion" (badge "123") with nested "Label" items and bold "Label" items separated by a divider._
-
 #### Drilldown Variant – Elements
 
 The Drilldown version of the Mobile Burger Menu includes the following elements:
@@ -2669,8 +2312,6 @@ The Drilldown version of the Mobile Burger Menu includes the following elements:
 1. **Action Item** They can link to pages or open a 3rd level drilldown.
 
 ![Drilldown Variant – Elements](navigation/drilldown-variant-elements-7408-38663.png)
-
-_Figure: Drilldown variant of the mobile menu in two levels. Level 1 has a close button (callout 1 at the top right), bold items "Category 1" to "Category 5" with right chevrons (callout 2 points at "Category 1"), a divider and three "Top Bar Item" action items with icons (callout 3 points at the first one). Level 2 has a back button labelled "Main Menu" at the top left (callout 4), the close button (callout 1), the main title "Category 1" (callout 5) and seven "Sub Category" action items with icons and right chevrons (callout 6 points at the second one)._
 
 #### List Variant – Elements
 
@@ -2687,15 +2328,11 @@ Included Elements:
 
 ![List Variant – Elements](navigation/list-variant-elements-7408-38680.png)
 
-_Figure: List variant of the mobile menu in two levels. Level 1 has a close button (callout 1), the text variant "Group Title" (callout 2), an active "Label" with an orange marker, an expanded "Accordion" with badge "123" (callout 3) containing four "Label" items (callout 4 points at the second), bold "Label" items, a divider (callout 5) and a second "Group Title" with two "Label" items. Level 2 adds the back button "Main Menu" (callout 6) and the main title "Category 1" (callout 5), repeats the close button (callout 1), and shows the same group, accordion and label structure with callout 4 pointing at an accordion "Label" item._
-
 #### Combined Drilldown and List Variant
 
 This approach blends both variants — for example, using Drilldown at the first level and List at the second.
 
 ![Combined Drilldown and List Variant](navigation/combined-drilldown-and-list-variant-7827-42668.png)
-
-_Figure: Mobile menu combining both variants. "Level 1 (Drilldown)" shows a close button, bold "Category 1" to "Category 5" with right chevrons, a divider and three "Top Bar Item" entries with icons. "Level 2 (List)" shows the back button "Main Menu", the close button, the main title "Category 1", a "Group Title" with an active "Label", an expanded "Accordion" (badge "123") with two "Label" items, a bold "Label", a divider and a second "Group Title" with two bold "Label" items._
 
 ### Sizing
 
@@ -2707,8 +2344,6 @@ Although the Mobile Menu is built on the core Drawer component, its minimum and 
 1. **On breakpoint m** The menu has a **fixed width of 328px** for both its minimum and maximum values, ensuring a consistent and well-structured layout on tablets.
 
 ![Min. & Max. Size](navigation/min-max-size-8004-42312.png)
-
-_Figure: Two sizing diagrams of the mobile menu drawer. Callout 1 shows the drawer on a small breakpoint (s): its width is 328px at most, and a dashed measurement at the left edge marks a minimum 32px safe zone ("min.32px") between the screen edge and the drawer. Callout 2 shows the drawer on breakpoint m, a white panel on the right of a dimmed page with a close button, with a "fixed: 328px" width._
 
 ## Mobile Menu: Content and Assets – Drilldown
 
@@ -2724,15 +2359,11 @@ When both Nav Bar and Top Bar elements are included in the Drilldown Variant of 
 
 ![Alignment and overflow](navigation/alignment-and-overflow-7408-39983.png)
 
-_Figure: Two mobile menu drawers of the drilldown variant showing alignment and overflow. In the left drawer, callout 1 marks the group of "Button nav" items with chevrons at the top and callout 2 marks the group of three icon "Label" action items at the bottom; between them an arrow labelled "variable" (callout 3a) shows the vertical spacing, which varies. The right drawer shows overflow: seven "Button nav" items fill the space, a divider and one "Label" are partly visible, a scrollbar appears and callout 3b points at the scrolling content, so the spacing shrinks and the menu scrolls._
-
 ### Chevrons / Drilldowns
 
 To indicate that a menu item leads to a deeper navigation level via drilldown, use a **right-pointing chevron**. This visually signals that selecting the item will transition the user to a sub-level within the menu.
 
 ![Chevrons / Drilldowns](navigation/chevrons-drilldowns-7408-40850.png)
-
-_Figure: Mobile menu drawer with a close button at the top right and four bold "Button nav" items, each followed by a right-pointing chevron that marks an item leading to a deeper navigation level._
 
 ### Back Button
 
@@ -2744,8 +2375,6 @@ It’s important to use a clear, descriptive label — rather than a generic “
 
 ![Back Button](navigation/back-button-7408-41024.png)
 
-_Figure: Second level of the drilldown mobile menu with a back button labelled "Main Menu" with a left arrow at the top left (callout 1), a close button at the top right, the main title "Category 1" and "Sub Category" action items with icons and right chevrons below it._
-
 ## Mobile Menu: Examples
 
 ### STIHL Webshop
@@ -2754,20 +2383,14 @@ An example of how a Mega Navigation is adapted for mobile. Detailed breakdown of
 
 ![STIHL Webshop](navigation/stihl-webshop-7408-40310.png)
 
-_Figure: Two phone screens of the STIHL webshop. "Closed" shows the top bar with the STIHL logo, "Cart" (badge 3), "Login" and "Menu" burger button, the "Search Site" field, an "Outdoor time. Chainsaws from STIHL." banner and a "Quality and Ease of Use" teaser with an "Offer" flag, "MS 180", "399,00 €", "from €399.00\*" and an orange "To the Offer" button. "Open" shows the mobile menu drawer over a dimmed page with a close button, bold "Products", "Accessories", "Professionals", "Advice" and "Support" with right chevrons, a divider and the action items "STIHL World" (chevron), "Dealer", "Wishlist" and "Contact" with icons._
-
 ### STIHL Corporate
 
 An example of how a Dropdown Navigation is adapted for mobile. Detailed breakdown of the behavior can be found in the [Dropdown Menu Documentation](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=6924-87854)
 
 ![STIHL Corporate](navigation/stihl-corporate-7430-42921.png)
 
-_Figure: Two mobile screens of the STIHL Corporate site labelled "Closed" and "Open". In the closed state the top bar shows the STIHL logo with "Corporate", a "Search Site" field and a "Menu" button above a "Welcome to STIHL" title over a hero photo and body text; in the open state a full-height drawer with a close X lists "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press", each with a right chevron, and below a divider the entries "English" and "Contact" with icons._
-
 ### STIHL Connected
 
 An example of how a Sidebar Navigation is adapted for mobile. Detailed breakdown of the behavior can be found in the [Sidedar Menu Documentation](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=6938-104456)
 
 ![STIHL Connected](navigation/stihl-connected-7430-43207.png)
-
-_Figure: Two mobile screens of the STIHL Connected app labelled "Closed" and "Open". The closed state shows the Connected logo, a "STIHL World" button, an "MM" avatar and a "Menu" button above an "Equipment (12)" title, a Filter button, a search field and a table with a sortable "Nickname" column listing 001 to 005 Placeholder. The open state shows a sidebar menu with a close X and the group "Fleet Management" containing the active "Equipment" item (with "Filtered lists" and a badge "3"), "Connected Hub" and "Energy Evaluation"; below a divider the group "Organization" has "Teams", "Employees", "Organization Settings" and "Maintenance Settings"; a further divider leads to "Contact" and "Legal Information"._
