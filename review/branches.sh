@@ -10,14 +10,16 @@ config="${2:-components.config.json}"
 : "${REVIEW_PUBLISH_TOKEN:?REVIEW_PUBLISH_TOKEN is required}"
 
 branches='[]'
-while IFS=$'\t' read -r source key name; do
+while IFS=$'\t' read -r source key name documents; do
   file=$(curl -sS --fail-with-body --retry 3 --retry-all-errors \
     -H "X-Figma-Token: $FIGMA_TOKEN" \
     "https://api.figma.com/v1/files/$key?branch_data=true&depth=1")
-  branches=$(jq -c --arg source "$source" --arg file "$name" --argjson all "$branches" \
-    '$all + [(.branches // [])[] | {key, source: $source, fileName: $file, name, lastModified: .last_modified}]' \
+  # The number of documented pages lets the page estimate how long a comparison takes
+  branches=$(jq -c --arg source "$source" --arg file "$name" --argjson documents "$documents" --argjson all "$branches" \
+    '$all + [(.branches // [])[] | {key, source: $source, fileName: $file, name, lastModified: .last_modified, documents: $documents}]' \
     <<<"$file")
-done < <(jq -r '.sources[] | [.id, .fileKey, .name] | @tsv' "$config")
+done < <(jq -r '.documents as $documents | .sources[]
+  | [.id, .fileKey, .name, (.id as $id | $documents | map(select(.source == $id)) | length)] | @tsv' "$config")
 
 echo "Figma branches: $(jq 'length' <<<"$branches")"
 jq -c '{branches: .}' <<<"$branches" |

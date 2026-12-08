@@ -94,6 +94,8 @@ export interface FigmaBranch {
   fileName: string;
   name: string;
   lastModified: string;
+  /** Documented pages of the main file; lists sent before this was counted have none */
+  documents?: number;
 }
 
 /** The Figma branch a review compares with the published documentation */
@@ -170,6 +172,8 @@ export interface BranchRequest {
   runUrl: string | null;
   /** Why there is no review, for unchanged and failed requests */
   message: string | null;
+  /** When the result is expected; only on waiting and running requests the page shows */
+  expectedAt?: string;
 }
 
 /** What the first page shows about branches */
@@ -179,6 +183,8 @@ export interface BranchOverview {
   refreshedAt: string | null;
   /** Open requests and the ones that ended recently, newest first */
   requests: BranchRequest[];
+  /** Seconds from a request to its result, by the id of the Figma file (`source` of a branch) */
+  usualSeconds: Record<string, number>;
 }
 
 export type CaptionEditStatus = 'pending' | 'applied' | 'outdated';

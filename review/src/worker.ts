@@ -5,6 +5,11 @@ import type {
   FigmaBranch,
   ReviewManifest,
 } from '../shared/manifest.ts';
+import {
+  expectedTimes,
+  usualSeconds,
+  type BranchTiming,
+} from '../shared/estimate.ts';
 import { hasLogin, hasToken } from './auth.ts';
 import type { D1Database } from './d1.ts';
 import {
@@ -17,6 +22,7 @@ import {
   addCaptionEdit,
   finishReview,
   getBranches,
+  getBranchTiming,
   getCaptionEdits,
   getDecisions,
   getReview,
@@ -27,6 +33,7 @@ import {
   markCaptionEdits,
   pendingCaptionEdits,
   queuedBranchRequests,
+  recordWorkflowRun,
   reopenReview,
   saveBranches,
   saveReview,
@@ -152,7 +159,9 @@ function isBranch(value: unknown): value is FigmaBranch {
     /^[A-Za-z0-9]{1,64}$/.test(String(value.key)) &&
     shortText(value.source) &&
     shortText(value.fileName) &&
-    shortText(value.name)
+    shortText(value.name) &&
+    (value.documents === undefined ||
+      (Number.isInteger(value.documents) && Number(value.documents) >= 0))
   );
 }
 
@@ -355,13 +364,16 @@ async function storeBranches(request: Request, env: Env): Promise<Response> {
   }
   await saveBranches(
     env.DB,
-    branches.map(({ key, source, fileName, name, lastModified }) => ({
-      key,
-      source,
-      fileName,
-      name,
-      lastModified: typeof lastModified === 'string' ? lastModified : '',
-    })),
+    branches.map(
+      ({ key, source, fileName, name, lastModified, documents }) => ({
+        key,
+        source,
+        fileName,
+        name,
+        lastModified: typeof lastModified === 'string' ? lastModified : '',
+        ...(documents === undefined ? {} : { documents }),
+      })
+    ),
     new Date().toISOString()
   );
   return json({ branches: branches.length });
@@ -408,12 +420,36 @@ async function reportBranchRequest(
   return json({ changed });
 }
 
+/** The branches, the requests and when the open ones are expected to be ready */
 async function branchOverview(env: Env): Promise<BranchOverview> {
-  const [list, requests] = await Promise.all([
+  const now = new Date();
+  const [list, requests, seen] = await Promise.all([
     getBranches(env.DB),
-    listBranchRequests(env.DB, new Date().toISOString()),
+    listBranchRequests(env.DB, now.toISOString()),
+    getBranchTiming(env.DB),
   ]);
-  return { ...list, requests };
+  const timing: BranchTiming = {
+    ...seen,
+    documents: Object.fromEntries(
+      list.branches.flatMap(({ source, documents }) =>
+        documents === undefined ? [] : [[source, documents]]
+      )
+    ),
+  };
+  const expected = expectedTimes(requests, timing, now.getTime());
+  return {
+    ...list,
+    requests: requests.map((request) => {
+      const expectedAt = expected.get(request.id);
+      return expectedAt ? { ...request, expectedAt } : request;
+    }),
+    usualSeconds: Object.fromEntries(
+      [...new Set(list.branches.map(({ source }) => source))].map((source) => [
+        source,
+        usualSeconds(source, timing),
+      ])
+    ),
+  };
 }
 
 /** Someone on the page asks to compare a branch; the workflow renders it on its next run */
@@ -530,6 +566,10 @@ async function route(
       return fail(401, 'A valid publish token is required');
     }
     if (pathname === '/api/branch-jobs' && method === 'GET') {
+      if (url.searchParams.has('start')) {
+        // A run of the workflow begins with this question; the page learns how often it really comes
+        await recordWorkflowRun(env.DB, new Date().toISOString());
+      }
       return json({ requests: await queuedBranchRequests(env.DB) });
     }
     if (pathname === '/api/branch-jobs/status' && method === 'POST') {

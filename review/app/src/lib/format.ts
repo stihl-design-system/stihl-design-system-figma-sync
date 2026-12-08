@@ -34,6 +34,20 @@ export function formatDate(iso: string | null | undefined): string {
   return date && !Number.isNaN(date.getTime()) ? DATE_FORMAT.format(date) : '';
 }
 
+const TIME_FORMAT = new Intl.DateTimeFormat('en-GB', { timeStyle: 'short' });
+
+/** Time of day, for moments that are today anyway */
+export function formatTime(iso: string | null | undefined): string {
+  const date = iso ? new Date(iso) : undefined;
+  return date && !Number.isNaN(date.getTime()) ? TIME_FORMAT.format(date) : '';
+}
+
+/** "1 minute", "12 minutes"; rounded up, an estimate should not promise too little */
+export function formatMinutes(seconds: number): string {
+  const minutes = Math.max(1, Math.ceil(seconds / 60));
+  return `${minutes} ${minutes === 1 ? 'minute' : 'minutes'}`;
+}
+
 export function formatShare(ratio: number): string {
   const percent = ratio * 100;
   return percent > 0 && percent < 0.01 ? '< 0.01 %' : `${percent.toFixed(2)} %`;

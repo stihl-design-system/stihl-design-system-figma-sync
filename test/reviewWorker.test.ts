@@ -608,6 +608,7 @@ describe('review worker', () => {
         branches: [],
         refreshedAt: null,
         requests: [],
+        usualSeconds: {},
       });
       // The shared login cannot change the list
       expect(
@@ -724,6 +725,72 @@ describe('review worker', () => {
           { status: 'failed' },
         ]);
         expect((await request()).status).toBe(201);
+      } finally {
+        vi.useRealTimers();
+      }
+    });
+
+    it('tells when a comparison is expected, from what it has seen of the workflow', async () => {
+      const OTHER = {
+        ...BRANCH,
+        key: 'BranchKey2',
+        source: 'typography',
+        fileName: 'Typography',
+      };
+      const start = Date.parse('2026-12-08T10:00:00Z');
+      const at = (minutes: number) =>
+        vi.setSystemTime(start + minutes * 60_000);
+      const run = () => call('/api/branch-jobs?start', { headers: PIPELINE });
+      /** Seconds after `start`, newest request first */
+      const expected = async () =>
+        (await overview()).requests.map(({ expectedAt }) =>
+          expectedAt ? (Date.parse(expectedAt) - start) / 1000 : null
+        );
+
+      vi.useFakeTimers({ toFake: ['Date'] });
+      try {
+        at(0);
+        await sendBranches([{ ...BRANCH, documents: 4 }, OTHER]);
+        // Nothing measured yet: 10 minutes to the next run, 90 s setup, 25 s per page or 5 minutes
+        expect((await overview()).usualSeconds).toEqual({
+          'core-components': 600 + 90 + 100,
+          typography: 600 + 90 + 300,
+        });
+
+        // The workflow comes every 5 minutes, once in a while later
+        for (const minutes of [0, 5, 10, 15, 25]) {
+          at(minutes);
+          await run();
+        }
+        at(26);
+        await request();
+        expect(await expected()).toEqual([30 * 60 + 90 + 100]);
+        // The run is overdue and can start any moment
+        at(31);
+        expect(await expected()).toEqual([31 * 60 + 90 + 100]);
+        // It started and is setting up
+        at(32);
+        await run();
+        at(33);
+        expect(await expected()).toEqual([32 * 60 + 90 + 100]);
+
+        const [job] = await queued();
+        await report({ id: job?.id, status: 'running' });
+        // A request that arrives now is rendered right after
+        at(34);
+        await request(OTHER.key);
+        expect(await expected()).toEqual([33 * 60 + 100 + 300, 33 * 60 + 100]);
+        // Longer than usual: the estimate does not lie in the past
+        at(35);
+        expect(await expected()).toEqual([35 * 60 + 300, 35 * 60]);
+
+        at(35.5);
+        await report({ id: job?.id, status: 'done', reviewId: ID });
+        expect((await overview()).requests[1]?.expectedAt).toBeUndefined();
+        // What was measured replaces the assumptions: runs up to 7 minutes apart, 150 s of rendering
+        expect((await overview()).usualSeconds['core-components']).toBe(
+          420 + 90 + 150
+        );
       } finally {
         vi.useRealTimers();
       }

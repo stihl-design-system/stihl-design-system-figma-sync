@@ -18,6 +18,7 @@ import {
   type ReviewStatus,
   type ReviewSummary,
 } from '../shared/manifest.ts';
+import type { BranchTiming } from '../shared/estimate.ts';
 import type { D1Database } from './d1.ts';
 
 /** Images per row of review_images; a row stays far below the 2 MB D1 limit */
@@ -420,6 +421,57 @@ async function failStaleRequests(db: D1Database, now: string): Promise<void> {
     )
     .bind(now, new Date(Date.parse(now) - STALE_RUN_MS).toISOString())
     .run();
+}
+
+/** Starts of the workflow the page remembers: enough to see how often it really runs */
+const KEPT_WORKFLOW_RUNS = 30;
+/** Renderings the estimate looks at, over all Figma files */
+const RECENT_RENDERINGS = 50;
+
+/** Notes that a run of the workflow started */
+export async function recordWorkflowRun(
+  db: D1Database,
+  now: string
+): Promise<void> {
+  await db.batch([
+    db
+      .prepare('INSERT INTO branch_workflow_runs (started_at) VALUES (?1)')
+      .bind(now),
+    db
+      .prepare(
+        `DELETE FROM branch_workflow_runs WHERE started_at NOT IN (
+           SELECT started_at FROM branch_workflow_runs ORDER BY started_at DESC LIMIT ?1)`
+      )
+      .bind(KEPT_WORKFLOW_RUNS),
+  ]);
+}
+
+/** When the workflow ran and how long its renderings took, newest first */
+export async function getBranchTiming(
+  db: D1Database
+): Promise<Pick<BranchTiming, 'runs' | 'renderings'>> {
+  const [runs, renderings] = await Promise.all([
+    db
+      .prepare(
+        'SELECT started_at AS startedAt FROM branch_workflow_runs ORDER BY started_at DESC'
+      )
+      .all<{ startedAt: string }>(),
+    db
+      .prepare(
+        `SELECT source, started_at AS startedAt, finished_at AS finishedAt FROM branch_requests
+         WHERE status IN ('done', 'unchanged') AND started_at IS NOT NULL AND finished_at IS NOT NULL
+         ORDER BY id DESC LIMIT ?1`
+      )
+      .bind(RECENT_RENDERINGS)
+      .all<{ source: string; startedAt: string; finishedAt: string }>(),
+  ]);
+  return {
+    runs: runs.results.map(({ startedAt }) => startedAt),
+    renderings: renderings.results.map(({ source, startedAt, finishedAt }) => ({
+      source,
+      seconds: (Date.parse(finishedAt) - Date.parse(startedAt)) / 1000,
+    })),
+  };
 }
 
 /** Open requests and the ones that ended recently, newest first */

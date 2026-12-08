@@ -16,7 +16,7 @@ import type {
   BranchRequestStatus,
 } from '../../../shared/manifest.ts';
 import { api } from '../api.ts';
-import { formatDate } from '../lib/format.ts';
+import { formatDate, formatMinutes, formatTime } from '../lib/format.ts';
 import { useReviewer } from '../lib/reviewer.tsx';
 import { navigate } from '../router.ts';
 import styles from './BranchCompare.module.scss';
@@ -42,12 +42,31 @@ function isOpen(request: BranchRequest): boolean {
   return request.status === 'queued' || request.status === 'running';
 }
 
-function progress(request: BranchRequest): string {
+/** When to come back for the result; the page estimates it from earlier runs of the workflow */
+function expected(request: BranchRequest, now: number): string {
+  const seconds = (Date.parse(request.expectedAt ?? '') - now) / 1000;
+  if (Number.isNaN(seconds)) {
+    return '';
+  }
+  return seconds < 30
+    ? 'It should be ready any moment.'
+    : `Expected to be ready at about ${formatTime(request.expectedAt)}, in about ${formatMinutes(seconds)}.`;
+}
+
+function progress(
+  request: BranchRequest,
+  now: number,
+  rendering: boolean
+): string {
   if (request.status === 'queued') {
-    return 'Starts with the next run of the workflow, within about 10 minutes.';
+    // The workflow takes requests along that arrive while it renders
+    const start = rendering
+      ? 'Starts after the comparison that is rendering.'
+      : 'Starts with the next run of the workflow.';
+    return `${start} ${expected(request, now)}`;
   }
   if (request.status === 'running') {
-    return `Rendering since ${formatDate(request.startedAt)}. A large file takes up to 10 minutes.`;
+    return `Rendering since ${formatTime(request.startedAt)}. ${expected(request, now)}`;
   }
   return request.message ?? '';
 }
@@ -66,11 +85,14 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
   const [branchKey, setBranchKey] = useState('');
   const [missing, setMissing] = useState(false);
   const [busy, setBusy] = useState(false);
+  // The moment the overview is from; "in about 5 minutes" counts from there
+  const [now, setNow] = useState(() => Date.now());
   const ready = useRef<Set<string> | null>(null);
 
   const show = useCallback(
     (next: BranchOverview) => {
       setOverview(next);
+      setNow(Date.now());
       setError(undefined);
       const reviews = new Set(
         next.requests.flatMap(({ reviewId }) => (reviewId ? [reviewId] : []))
@@ -115,6 +137,11 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
       .filter((branch) => branch.fileName === fileName)
       .map((branch) => ({ label: branch.name, value: branch.key })),
   }));
+  const rendering = overview.requests.some(
+    ({ status }) => status === 'running'
+  );
+  const selected = overview.branches.find(({ key }) => key === branchKey);
+  const usual = selected && overview.usualSeconds[selected.source];
 
   return (
     <section className={styles.section} aria-labelledby='branch-heading'>
@@ -177,7 +204,11 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
             <DSSelect
               id='branch'
               label='Figma branch'
-              hint={`List from ${formatDate(overview.refreshedAt)}, updated every few minutes`}
+              hint={
+                usual
+                  ? `A comparison of ${selected.fileName} is usually ready within about ${formatMinutes(usual)}`
+                  : `List from ${formatDate(overview.refreshedAt)}, updated every few minutes`
+              }
               options={options}
               placeholder='Select a branch'
               value={branchKey}
@@ -211,8 +242,10 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
                   {request.fileName}, requested by {request.requestedBy},{' '}
                   {formatDate(request.requestedAt)}
                 </DSTextUtility>
-                {progress(request) && (
-                  <DSText size='small'>{progress(request)}</DSText>
+                {progress(request, now, rendering) && (
+                  <DSText size='small'>
+                    {progress(request, now, rendering)}
+                  </DSText>
                 )}
               </div>
               {request.reviewId ? (

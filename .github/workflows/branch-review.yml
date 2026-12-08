@@ -41,8 +41,9 @@ jobs:
 
       - name: Look for requested comparisons
         id: pending
+        # "start" tells the page that a run began; it estimates from that when the next one comes
         run: |
-          count=$(curl -sSf -H "Authorization: Bearer $REVIEW_PUBLISH_TOKEN" "$REVIEW_URL/api/branch-jobs" | jq '.requests | length')
+          count=$(curl -sSf -H "Authorization: Bearer $REVIEW_PUBLISH_TOKEN" "$REVIEW_URL/api/branch-jobs?start" | jq '.requests | length')
           echo "Requested comparisons: $count"
           echo "count=$count" >> "$GITHUB_OUTPUT"
         env:

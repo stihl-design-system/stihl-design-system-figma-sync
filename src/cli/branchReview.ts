@@ -99,10 +99,18 @@ async function main(): Promise<void> {
     });
   };
 
-  const { requests } = await page<{ requests: BranchRequest[] }>(
-    '/api/branch-jobs'
-  );
-  if (requests.length === 0) {
+  const seen = new Set<number>();
+  /** What was requested since the last look; a request is taken once, even if its report got lost */
+  const waiting = async (): Promise<BranchRequest[]> => {
+    const { requests } = await page<{ requests: BranchRequest[] }>(
+      '/api/branch-jobs'
+    );
+    const fresh = requests.filter(({ id }) => !seen.has(id));
+    fresh.forEach(({ id }) => seen.add(id));
+    return fresh;
+  };
+  const first = await waiting();
+  if (first.length === 0) {
     console.log('No branch comparison was requested');
     return;
   }
@@ -119,98 +127,106 @@ async function main(): Promise<void> {
   let failures = 0;
 
   try {
-    for (const request of requests) {
-      try {
-        await report(request, 'running');
-        const documents = config.documents
-          .filter((document) => document.source === request.source)
-          .map((document) => resolveDocument(config, document));
-        if (documents.length === 0) {
-          throw new Error(
-            `No documented page comes from the Figma file "${request.source}"`
-          );
-        }
-        git('checkout', '--quiet', '--detach', base);
-        await syncDocuments({
-          config,
-          documents,
-          client,
-          // A branch has no named versions; its current state is what gets merged
-          resolveVersion: createVersionResolver(client, true),
-          branch: { key: request.branchKey, name: request.branchName },
-        });
-
-        git('add', '--all', '--', config.docsDir);
-        const staged = git('diff', '--cached', '--name-only');
-        const manifest = staged
-          ? (() => {
-              git(
-                ...BOT,
-                'commit',
-                '--quiet',
-                '--message',
-                `review: Figma branch ${request.branchName}`
-              );
-              return buildReview({
-                git: createGitReader(),
-                base,
-                head: 'HEAD',
-                docsDir: config.docsDir,
-                repository,
-                log: console.log,
-              });
-            })()
-          : undefined;
-        const texts = manifest?.texts?.length ?? 0;
-        const changes =
-          (manifest?.images.filter(needsDecision).length ?? 0) + texts;
-        if (!manifest || changes === 0) {
-          await report(request, 'unchanged', {
-            message:
-              'The documented pages of this branch look and read like the published documentation. Pages that only exist in the branch are not compared.',
+    // Requests that arrive while a branch is rendered are taken along instead of waiting for the next run
+    for (
+      let requests = first;
+      requests.length > 0;
+      requests = await waiting()
+    ) {
+      for (const request of requests) {
+        try {
+          await report(request, 'running');
+          const documents = config.documents
+            .filter((document) => document.source === request.source)
+            .map((document) => resolveDocument(config, document));
+          if (documents.length === 0) {
+            throw new Error(
+              `No documented page comes from the Figma file "${request.source}"`
+            );
+          }
+          git('checkout', '--quiet', '--detach', base);
+          await syncDocuments({
+            config,
+            documents,
+            client,
+            // A branch has no named versions; its current state is what gets merged
+            resolveVersion: createVersionResolver(client, true),
+            branch: { key: request.branchKey, name: request.branchName },
           });
-          continue;
-        }
 
-        manifest.title = request.branchName;
-        manifest.branch = {
-          key: request.branchKey,
-          source: request.source,
-          fileName: request.fileName,
-          name: request.branchName,
-        };
-        const id = reviewId(manifest.base.sha, manifest.head.sha);
-        if (push) {
-          // Before publishing, so the images are there when the review appears
-          git('push', '--quiet', 'origin', `HEAD:${REVIEW_REF}/${id}`);
+          git('add', '--all', '--', config.docsDir);
+          const staged = git('diff', '--cached', '--name-only');
+          const manifest = staged
+            ? (() => {
+                git(
+                  ...BOT,
+                  'commit',
+                  '--quiet',
+                  '--message',
+                  `review: Figma branch ${request.branchName}`
+                );
+                return buildReview({
+                  git: createGitReader(),
+                  base,
+                  head: 'HEAD',
+                  docsDir: config.docsDir,
+                  repository,
+                  log: console.log,
+                });
+              })()
+            : undefined;
+          const texts = manifest?.texts?.length ?? 0;
+          const changes =
+            (manifest?.images.filter(needsDecision).length ?? 0) + texts;
+          if (!manifest || changes === 0) {
+            await report(request, 'unchanged', {
+              message:
+                'The documented pages of this branch look and read like the published documentation. Pages that only exist in the branch are not compared.',
+            });
+            continue;
+          }
+
+          manifest.title = request.branchName;
+          manifest.branch = {
+            key: request.branchKey,
+            source: request.source,
+            fileName: request.fileName,
+            name: request.branchName,
+          };
+          const id = reviewId(manifest.base.sha, manifest.head.sha);
+          if (push) {
+            // Before publishing, so the images are there when the review appears
+            git('push', '--quiet', 'origin', `HEAD:${REVIEW_REF}/${id}`);
+          }
+          const published = await publishReview(manifest, url);
+          console.log(
+            `${request.branchName}: ${describeChanges(manifest.counts, texts)}, ${published.url}`
+          );
+          await report(request, 'done', { reviewId: published.id });
+        } catch (error) {
+          failures++;
+          const message =
+            error instanceof Error ? error.message : String(error);
+          console.error(message);
+          await report(request, 'failed', {
+            message: /Figma API 404/.test(message)
+              ? 'Figma does not know this branch any more. It may have been merged or archived.'
+              : message,
+          }).catch((reportError: unknown) => console.error(reportError));
+        } finally {
+          // Back to the documentation as published, for the next request; nothing outside docs is touched
+          git(
+            'restore',
+            '--quiet',
+            `--source=${base}`,
+            '--staged',
+            '--worktree',
+            '--',
+            config.docsDir
+          );
+          git('clean', '--quiet', '-fd', '--', config.docsDir);
+          git('checkout', '--quiet', '--detach', base);
         }
-        const published = await publishReview(manifest, url);
-        console.log(
-          `${request.branchName}: ${describeChanges(manifest.counts, texts)}, ${published.url}`
-        );
-        await report(request, 'done', { reviewId: published.id });
-      } catch (error) {
-        failures++;
-        const message = error instanceof Error ? error.message : String(error);
-        console.error(message);
-        await report(request, 'failed', {
-          message: /Figma API 404/.test(message)
-            ? 'Figma does not know this branch any more. It may have been merged or archived.'
-            : message,
-        }).catch((reportError: unknown) => console.error(reportError));
-      } finally {
-        // Back to the documentation as published, for the next request; nothing outside docs is touched
-        git(
-          'restore',
-          '--quiet',
-          `--source=${base}`,
-          '--staged',
-          '--worktree',
-          '--',
-          config.docsDir
-        );
-        git('clean', '--quiet', '-fd', '--', config.docsDir);
-        git('checkout', '--quiet', '--detach', base);
       }
     }
   } finally {
