@@ -471,6 +471,45 @@ describe('buildReview', () => {
     });
   });
 
+  it('links the figures of a branch to the branch in Figma', () => {
+    const manifest = buildReview({
+      git: fakeGit({
+        [BASE]: {
+          'docs/components/button.md': markdown('100', 'Old release', [
+            'usage-1-2.png',
+          ]),
+          'docs/components/button/usage-1-2.png': png(60, 40),
+        },
+        [HEAD]: {
+          // What a branch rendering adds to the frontmatter
+          'docs/components/button.md': markdown('300', '"Branch: DS-1"', [
+            'usage-1-2.png',
+          ]).replace(
+            'figmaFileKey: FILEKEY',
+            'figmaFileKey: FILEKEY\nfigmaBranchKey: BRANCHKEY'
+          ),
+          'docs/components/button/usage-1-2.png': png(60, 40, [[4, 4, 8, 8]]),
+        },
+      }),
+      base: BASE,
+      head: HEAD,
+      docsDir: 'docs',
+      repository: 'owner/repo',
+    });
+
+    expect(manifest.title).toBe('Branch: DS-1');
+    expect(manifest.images[0]).toMatchObject({
+      before: {
+        figmaUrl:
+          'https://www.figma.com/design/FILEKEY?node-id=1-2&version-id=100',
+      },
+      after: {
+        figmaUrl:
+          'https://www.figma.com/design/FILEKEY/branch/BRANCHKEY/Branch?node-id=1-2&version-id=300',
+      },
+    });
+  });
+
   it('reviews text changes, also when no image changed', () => {
     const withText = (version: string, label: string, text: string) =>
       markdown(version, label, []) +

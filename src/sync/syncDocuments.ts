@@ -93,9 +93,10 @@ export async function syncDocuments(options: SyncOptions): Promise<void> {
     // Same version renders identically; skip the slow re-export (delete the folder to force it)
     const reuseExisting = previous?.figmaVersion === target.id;
     // Read before the export overwrites or removes them, so boards without a visible change keep their captions
-    const previousImages = reuseExisting
-      ? []
-      : await readImages(document.imageDir, config.imageExport.format);
+    const previousImages =
+      reuseExisting || branch
+        ? []
+        : await readImages(document.imageDir, config.imageExport.format);
 
     const imagePaths = await exportImages(blocks, {
       client,
@@ -108,14 +109,17 @@ export async function syncDocuments(options: SyncOptions): Promise<void> {
       reuseExisting,
     });
 
-    const captions = await captionImages(blocks, imagePaths, {
-      imageDir: document.imageDir,
-      format: config.imageExport.format,
-      document: { title: document.title, category: document.category },
-      provider: captionProvider,
-      previousImages,
-      log,
-    });
+    // A branch is compared for its design: its figures get no description, generated or cached
+    const captions = branch
+      ? undefined
+      : await captionImages(blocks, imagePaths, {
+          imageDir: document.imageDir,
+          format: config.imageExport.format,
+          document: { title: document.title, category: document.category },
+          provider: captionProvider,
+          previousImages,
+          log,
+        });
 
     const markdown = renderMarkdown(blocks, {
       imagePaths,

@@ -368,7 +368,8 @@ export function ImageViewer({
 
       {/* Shrinks and scrolls when the window is low, the images keep their minimum height */}
       <div className={styles.texts}>
-        {(caption || image.after) && (
+        {/* A branch is compared for its design; descriptions are generated and edited once it is released */}
+        {!manifest.branch && (caption || image.after) && (
           <div
             className={classNames(styles.caption, {
               [styles.wide as string]: captionChanged && !editing,
@@ -434,8 +435,7 @@ export function ImageViewer({
                   {caption ?? 'This image has no description yet.'}
                 </DSText>
               )}
-              {/* A branch is not in the documentation yet, so its descriptions have nowhere to go */}
-              {!editing && image.after && !manifest.branch && (
+              {!editing && image.after && (
                 <div className={styles.captionMeta}>
                   {captionEdit && (
                     <DSTextUtility size='small'>

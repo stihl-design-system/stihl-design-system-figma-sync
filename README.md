@@ -27,6 +27,7 @@ FIGMA_TOKEN=figd_...
 | `npm run check`                        | Compare the latest named version of every Figma file with the frontmatter; exit 1 when outdated (used by CI) |
 | `npm run fetch:fixture`                | Refresh the pruned nodes fixture in `test/fixtures/` used by the unit tests                                  |
 | `npm run review -- --base <commit>`    | Compare the documentation images of two commits and write `.tmp/review.json`; `--publish` creates the review |
+| `npm run branch-review`                | Render the Figma branches requested on the review page and publish their reviews (used by CI)                |
 | `npm run review:dev`, `review:build`   | Run or build the review page (see [Design review](#design-review))                                           |
 | `npm run test:unit`                    | Unit and snapshot tests (no token needed)                                                                    |
 | `npm run typecheck`, `lint`, `format`  | Tooling mirrors the main design system repository                                                            |
@@ -56,6 +57,17 @@ After a Figma documentation release, Design checks on https://design-review.stih
 3. On the page every image can be compared side by side, with a swipe handle, as onion skin or as diff only. "Highlight diff" colours the changed pixels. Every image links to its node in Figma at the new and at the previous version. A changed image description (AI generated) shows the previous text left and the new one right, with removed and added words marked like a word diff in git; every image also shows the text of its section. Changed text sections are entries of their own in reading order between the images, with the same comparison and their own decision. Below 1024px the overview moves into a drawer behind the "Menu" button of the header. Each change is accepted or rejected with a comment; finishing the review closes it as approved or with changes requested. The login is shared, so the page asks for a name once and saves it with each decision; name and logout are in the top bar.
 4. The image description of the new version can be edited on the page ("Edit description"); every edit is stored with the name the page asked for and the time. `.github/workflows/caption-edits.yml` asks the page every 30 minutes for edits that are not in the repository yet (`npm run captions:apply`), writes the newest one per image into `captions.json` and the caption line of the page, merges its pull request and marks the edits as applied. An edit of an image that changed since its review is marked outdated instead. Later syncs keep an edited description as long as the image stays the same.
 5. The page announces a new review and its result through a webhook. `/latest` always leads to the newest review.
+
+### Comparing a Figma branch
+
+Before a branch is merged in Figma, its documented pages can be compared with the published documentation: on the first page of the review tool, pick the branch under "Compare a Figma branch".
+
+1. The review page cannot ask Figma or start a workflow, so `.github/workflows/branch-review.yml` runs every 5 minutes: `review/branches.sh` sends the page the branches of all files in `components.config.json`, and the run ends there unless a comparison was requested. A request therefore starts within about 10 minutes (GitHub runs schedules late at times).
+2. `npm run branch-review` renders the pages of the branch's file from the branch (its current state, a branch has no named versions), commits the result on top of `main` and pushes that commit to `refs/reviews/<review id>`. That is neither a branch nor a tag: `main`, the documentation and the MCP server never see it, but the commit is in this public repository, where the review page reads its images like those of a release.
+3. The review is built like a release review, base `main`, head the rendering. It is marked "Figma branch" on the first page, is not announced, does not count as `/latest`, and shows no image descriptions: none are generated or kept for a branch, and there is nothing to edit until the branch is released. Its Figma links open the branch.
+4. A request ends as a review, as "No differences", or as failed with the reason and the workflow run.
+
+Limits: only pages listed in `components.config.json` are compared, pages that are new in the branch are not. The branch is compared with what is published, not with the state it was created from; a branch that was not updated from the main file shows releases published since as differences. Old renderings stay in the repository until their ref is deleted (`git push origin :refs/reviews/<review id>`).
 
 A review for any two commits: run the "Design review" workflow manually with `base` and `head`, or locally `npm run review -- --base <commit> --head <commit> --publish --url <page>` with `REVIEW_PUBLISH_TOKEN` set.
 

@@ -167,7 +167,7 @@ async function main(): Promise<void> {
         if (!manifest || changes === 0) {
           await report(request, 'unchanged', {
             message:
-              'The pages of this branch look and read like the published documentation.',
+              'The documented pages of this branch look and read like the published documentation. Pages that only exist in the branch are not compared.',
           });
           continue;
         }

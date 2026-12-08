@@ -19,6 +19,17 @@ The sync exports about 1,250 images from Figma. When Design publishes a new vers
 7. **Editing descriptions**: the generated figure descriptions can be corrected on the page. The Worker only stores the edit with name and time; it has no write access to GitHub, so no token has to live in it. A workflow every 30 minutes collects the edits with the publish token and writes them into `captions.json` of the image and the caption line of the page, merged like the sync. An edit therefore reaches the documentation within about 30 minutes. It belongs to the image content it was made for: when the image changes before the workflow runs, the edit is marked outdated, and after it ran, a changed image gets a new description that the next review shows.
 8. **Interface**: built with `@stihl-design-system/components`, pinned to the exact release candidate. Props were checked against the Storybook MCP server, usage rules against the design documentation of this repository.
 
+## Addendum (2026-12-08): comparing a Figma branch
+
+Design wants to see what a branch changes before it is merged, on the same page and with the same comparison.
+
+- **A branch is a file of its own in Figma** with the node ids of its main file, and `GET /v1/files/:key?branch_data=true` lists the branches. The sync reads the documented pages from the branch key instead of the file key; everything after that (matching, pixel comparison, text comparison, the review) is unchanged. Links between pages keep pointing to the main file, so only what was edited differs.
+- **Polling again, no token in the Worker.** The Worker can neither read Figma nor start a workflow without credentials of its own. As with the edited descriptions, it only stores the request; a workflow on a 5 minute schedule sends it the list of branches and renders what was requested. A GitHub token in the Worker would start the comparison at once, but it expires and has to be rotated, the same reason the webhook relay was rejected in 001.
+- **The rendering lives in the repository under `refs/reviews/<review id>`.** The review page reads images from commits on GitHub, and a commit needs a ref to stay. A ref outside `refs/heads` and `refs/tags` triggers no workflow and appears in no list of branches or tags. The rendering of an unreleased branch is public that way, like every other image of this repository; private storage (R2 behind the login) was the alternative and was not wanted.
+- **Compared with the published documentation**, the commit on `main` the workflow runs on. The state the branch was created from is not available through the API, so a branch that is behind its main file shows the releases in between as differences; the page says to update the branch first.
+- **No descriptions.** A branch is reviewed for its design. Its figures get no description, neither generated nor taken from the cache, the review does not show the block, and there is nothing to edit until the branch is released.
+- Only documented pages are compared. A page that exists only in the branch has no entry in `components.config.json` and is skipped.
+
 ## Highlighting changes
 
 "Highlight diff" colours the changed pixels in a bright violet that is not part of the design system palette, so it cannot be mistaken for content of a board. The page computes the overlay in the browser with the same comparison the review was built with. Anti-aliased pixels are not counted as changes; for display, those connected to a changed pixel are coloured too, otherwise a moved text shows as a broken outline.
