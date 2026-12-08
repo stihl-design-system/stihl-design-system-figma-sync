@@ -434,7 +434,8 @@ export function ImageViewer({
                   {caption ?? 'This image has no description yet.'}
                 </DSText>
               )}
-              {!editing && image.after && (
+              {/* A branch is not in the documentation yet, so its descriptions have nowhere to go */}
+              {!editing && image.after && !manifest.branch && (
                 <div className={styles.captionMeta}>
                   {captionEdit && (
                     <DSTextUtility size='small'>

@@ -24,7 +24,8 @@
     "review": "tsx src/cli/review.ts",
     "review:build": "npm run review:icons && npm run build -w review",
     "review:dev": "npm run review:icons && npm run dev -w review",
-    "review:icons": "node node_modules/@stihl-design-system/components/partials/copyAssets.js --dir=review/app"
+    "review:icons": "node node_modules/@stihl-design-system/components/partials/copyAssets.js --dir=review/app",
+    "branch-review": "tsx src/cli/branchReview.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

@@ -1,0 +1,68 @@
+name: Branch review
+
+on:
+  schedule:
+    # Picks up comparisons of Figma branches requested on the review page and sends it the list of
+    # branches. The page cannot start a workflow itself, so this runs often and usually ends at once.
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: branch-review
+  cancel-in-progress: false
+
+permissions:
+  # Pushes the rendering of a branch to refs/reviews/<review id>, where the review page reads the images
+  contents: write
+
+env:
+  REVIEW_URL: https://design-review.stihl-design-system.workers.dev
+
+jobs:
+  branch-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # Enough for the list of branches; the documentation is only fetched for a comparison
+          sparse-checkout: |
+            components.config.json
+            review/branches.sh
+          sparse-checkout-cone-mode: false
+
+      - name: Send the Figma branches to the review page
+        # A comparison that was requested still runs when Figma does not answer here
+        continue-on-error: true
+        run: review/branches.sh "$REVIEW_URL"
+        env:
+          FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
+          REVIEW_PUBLISH_TOKEN: ${{ secrets.REVIEW_PUBLISH_TOKEN }}
+
+      - name: Look for requested comparisons
+        id: pending
+        run: |
+          count=$(curl -sSf -H "Authorization: Bearer $REVIEW_PUBLISH_TOKEN" "$REVIEW_URL/api/branch-jobs" | jq '.requests | length')
+          echo "Requested comparisons: $count"
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+        env:
+          REVIEW_PUBLISH_TOKEN: ${{ secrets.REVIEW_PUBLISH_TOKEN }}
+
+      - uses: actions/checkout@v5
+        if: steps.pending.outputs.count != '0'
+
+      - uses: actions/setup-node@v6
+        if: steps.pending.outputs.count != '0'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - if: steps.pending.outputs.count != '0'
+        run: npm ci
+
+      - name: Render the branches and publish their reviews
+        if: steps.pending.outputs.count != '0'
+        run: npm run branch-review
+        env:
+          FIGMA_TOKEN: ${{ secrets.FIGMA_TOKEN }}
+          REVIEW_PUBLISH_TOKEN: ${{ secrets.REVIEW_PUBLISH_TOKEN }}

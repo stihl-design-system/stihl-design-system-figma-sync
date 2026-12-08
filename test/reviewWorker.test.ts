@@ -8,9 +8,12 @@ import {
   type ExecutionContext,
 } from '../review/src/worker.ts';
 import type {
+  BranchOverview,
+  BranchRequest,
   ReviewDetail,
   ReviewImage,
   ReviewManifest,
+  ReviewSummary,
 } from '../review/shared/manifest.ts';
 
 const ORIGIN = 'https://design-review.example.workers.dev';
@@ -568,5 +571,210 @@ describe('review worker', () => {
     await Promise.all(background);
 
     expect(upstream).not.toHaveBeenCalled();
+  });
+
+  describe('Figma branches', () => {
+    const PIPELINE = { authorization: `Bearer ${TOKEN}` };
+    const BRANCH = {
+      key: 'BranchKey1',
+      source: 'core-components',
+      fileName: 'Core Components',
+      name: 'DS-1 | Docu | Button',
+      lastModified: '2026-12-07T12:00:00Z',
+    };
+
+    const overview = async (): Promise<BranchOverview> =>
+      (await (await call('/api/branches')).json()) as BranchOverview;
+    const sendBranches = (branches: unknown[] = [BRANCH]) =>
+      call('/api/branch-jobs/branches', {
+        json: { branches },
+        headers: PIPELINE,
+      });
+    const request = (branchKey = BRANCH.key) =>
+      call('/api/branches/requests', {
+        json: { branchKey, requestedBy: 'Ada' },
+      });
+    const report = (body: Record<string, unknown>) =>
+      call('/api/branch-jobs/status', { json: body, headers: PIPELINE });
+    const queued = async (): Promise<BranchRequest[]> =>
+      (
+        (await (
+          await call('/api/branch-jobs', { headers: PIPELINE })
+        ).json()) as { requests: BranchRequest[] }
+      ).requests;
+
+    it('shows the branches the workflow sent, which only the workflow can do', async () => {
+      expect(await overview()).toEqual({
+        branches: [],
+        refreshedAt: null,
+        requests: [],
+      });
+      // The shared login cannot change the list
+      expect(
+        (await call('/api/branch-jobs/branches', { json: { branches: [] } }))
+          .status
+      ).toBe(401);
+      expect((await sendBranches([{ ...BRANCH, key: '../etc' }])).status).toBe(
+        400
+      );
+
+      expect((await sendBranches()).status).toBe(200);
+      const listed = await overview();
+      expect(listed.branches).toEqual([BRANCH]);
+      expect(listed.refreshedAt).toEqual(expect.any(String));
+
+      // A merged branch disappears with the next list
+      await sendBranches([]);
+      expect((await overview()).branches).toEqual([]);
+    });
+
+    it('queues a comparison once per branch and hands it to the workflow', async () => {
+      await sendBranches();
+      expect((await request('Unknown')).status).toBe(404);
+      expect(
+        (
+          await call('/api/branches/requests', {
+            json: { branchKey: BRANCH.key },
+          })
+        ).status
+      ).toBe(400);
+
+      const created = await request();
+      expect(created.status).toBe(201);
+      expect(((await created.json()) as BranchOverview).requests).toMatchObject(
+        [
+          {
+            branchKey: BRANCH.key,
+            source: 'core-components',
+            fileName: 'Core Components',
+            branchName: BRANCH.name,
+            requestedBy: 'Ada',
+            status: 'queued',
+            reviewId: null,
+          },
+        ]
+      );
+      // A second click while the first comparison is on its way
+      expect((await request()).status).toBe(409);
+
+      // Only the workflow reads the queue and reports
+      expect((await call('/api/branch-jobs')).status).toBe(401);
+      const [job] = await queued();
+      expect(job).toMatchObject({ branchKey: BRANCH.key, status: 'queued' });
+      expect(
+        (await call('/api/branch-jobs/status', { json: { id: job?.id } }))
+          .status
+      ).toBe(401);
+      expect((await report({ id: job?.id, status: 'done' })).status).toBe(400);
+
+      const runUrl = 'https://github.com/owner/repo/actions/runs/1';
+      await report({ id: job?.id, status: 'running', runUrl });
+      expect(await queued()).toEqual([]);
+      expect((await request()).status).toBe(409);
+      expect((await overview()).requests).toMatchObject([
+        { status: 'running', runUrl, finishedAt: null },
+      ]);
+
+      await report({ id: job?.id, status: 'done', reviewId: ID });
+      expect((await overview()).requests).toMatchObject([
+        { status: 'done', reviewId: ID, runUrl },
+      ]);
+      // A late report of a run that was restarted does not reopen it
+      expect(
+        await (await report({ id: job?.id, status: 'failed' })).json()
+      ).toEqual({ changed: false });
+
+      // The branch moved on: it can be compared again
+      expect((await request()).status).toBe(201);
+      expect((await overview()).requests.map(({ status }) => status)).toEqual([
+        'queued',
+        'done',
+      ]);
+    });
+
+    it('tells why a request produced no review', async () => {
+      await sendBranches();
+      await request();
+      const [job] = await queued();
+      await report({
+        id: job?.id,
+        status: 'unchanged',
+        message: 'The branch renders like the published documentation.',
+      });
+
+      expect((await overview()).requests).toMatchObject([
+        {
+          status: 'unchanged',
+          reviewId: null,
+          message: 'The branch renders like the published documentation.',
+        },
+      ]);
+    });
+
+    it('gives up on a request whose workflow run never reported back', async () => {
+      await sendBranches();
+      await request();
+      const [job] = await queued();
+      await report({ id: job?.id, status: 'running' });
+
+      vi.useFakeTimers({ toFake: ['Date'] });
+      try {
+        vi.setSystemTime(Date.now() + 2 * 60 * 60 * 1000);
+        expect((await overview()).requests).toMatchObject([
+          { status: 'failed' },
+        ]);
+        expect((await request()).status).toBe(201);
+      } finally {
+        vi.useRealTimers();
+      }
+    });
+
+    it('keeps the review of a branch apart from the releases', async () => {
+      env.NOTIFY_WEBHOOK_URL = WEBHOOK;
+      await publish();
+      await Promise.all(background);
+      upstream.mockClear();
+
+      const head = 'c'.repeat(40);
+      const branchReview = await call('/api/reviews', {
+        json: {
+          ...manifest(IMAGES),
+          title: BRANCH.name,
+          head: { sha: head, subject: 'branch', date: '' },
+          branch: BRANCH,
+        },
+        headers: PIPELINE,
+      });
+      expect(branchReview.status).toBe(201);
+      await Promise.all(background);
+
+      // Nobody is told about a comparison someone asked for on the page
+      expect(upstream).not.toHaveBeenCalled();
+      const { reviews } = (await (await call('/api/reviews')).json()) as {
+        reviews: ReviewSummary[];
+      };
+      expect(reviews.map(({ id, branch }) => [id, branch])).toEqual(
+        expect.arrayContaining([
+          ['aaaaaaa-ccccccc', BRANCH.name],
+          [ID, null],
+        ])
+      );
+      // The fixed link stays on the newest release
+      expect((await call('/latest')).headers.get('location')).toBe(
+        `${ORIGIN}/r/${ID}`
+      );
+      // Its images are not part of the documentation, so a description has nowhere to go
+      expect(
+        (
+          await call('/api/reviews/aaaaaaa-ccccccc/captions', {
+            json: {
+              imageId: 'components/button/1-1',
+              caption: 'New text',
+              editor: 'Ada',
+            },
+          })
+        ).status
+      ).toBe(400);
+    });
   });
 });

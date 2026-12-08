@@ -144,7 +144,9 @@ export function Sidebar({
     <aside className={styles.sidebar} aria-label='Review overview'>
       <div className={styles.summary}>
         <DSTextUtility size='small'>
-          Review from {formatDate(review.createdAt)}
+          {review.manifest.branch
+            ? `Figma branch of ${review.manifest.branch.fileName}, compared ${formatDate(review.createdAt)}`
+            : `Review from ${formatDate(review.createdAt)}`}
         </DSTextUtility>
         <DSHeading tag='h2' size='small'>
           {review.title}

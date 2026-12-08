@@ -12,6 +12,8 @@ export interface Frontmatter {
   figmaFile: string;
   figmaProject: string;
   figmaFileKey: string;
+  /** File key of the branch the page was read from; only in renderings for a branch review */
+  figmaBranchKey?: string;
   figmaNodeId: string;
   figmaVersion: string;
   figmaVersionLabel: string;
@@ -28,8 +30,15 @@ export interface RenderOptions {
   captions?: Map<string, string>;
 }
 
-export function figmaNodeUrl(fileKey: string, nodeId: string): string {
-  return `https://www.figma.com/design/${fileKey}?node-id=${nodeId.replace(':', '-')}`;
+/** Link to a node, in a branch of the file when its key is given */
+export function figmaNodeUrl(
+  fileKey: string,
+  nodeId: string,
+  branchKey?: string
+): string {
+  // Figma addresses a branch below its main file; the last segment is a name it ignores
+  const file = branchKey ? `${fileKey}/branch/${branchKey}/Branch` : fileKey;
+  return `https://www.figma.com/design/${file}?node-id=${nodeId.replace(':', '-')}`;
 }
 
 export function escapeText(text: string): string {

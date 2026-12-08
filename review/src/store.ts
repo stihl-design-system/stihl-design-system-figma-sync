@@ -6,6 +6,10 @@ import {
   type CaptionEditStatus,
   type Decision,
   type DecisionStatus,
+  type BranchOverview,
+  type BranchRequest,
+  type BranchRequestStatus,
+  type FigmaBranch,
   type ReviewCounts,
   type ReviewDetail,
   type ReviewImage,
@@ -31,9 +35,11 @@ interface ReviewRow {
   finished_by: string | null;
   accepted: number;
   rejected: number;
+  branch: string | null;
 }
 
 const SUMMARY_COLUMNS = `r.id, r.created_at, r.title, r.counts, r.total, r.status, r.finished_at, r.finished_by,
+  json_extract(r.header, '$.branch.name') AS branch,
   (SELECT COUNT(*) FROM json_each(r.header, '$.texts')) AS texts,
   (SELECT COUNT(*) FROM decisions d WHERE d.review_id = r.id AND d.status = 'accepted') AS accepted,
   (SELECT COUNT(*) FROM decisions d WHERE d.review_id = r.id AND d.status = 'rejected') AS rejected`;
@@ -60,6 +66,7 @@ function toSummary(row: ReviewRow): ReviewSummary {
     total: row.total,
     accepted: row.accepted,
     rejected: row.rejected,
+    branch: row.branch,
   };
 }
 
@@ -209,11 +216,15 @@ export async function getReview(
   };
 }
 
+/** The newest review of a release; a branch someone compared in between is not "the latest review" */
 export async function latestReviewId(
   db: D1Database
 ): Promise<string | undefined> {
   const row = await db
-    .prepare('SELECT id FROM reviews ORDER BY created_at DESC, id DESC LIMIT 1')
+    .prepare(
+      `SELECT id FROM reviews WHERE json_extract(header, '$.branch') IS NULL
+       ORDER BY created_at DESC, id DESC LIMIT 1`
+    )
     .first<{ id: string }>();
   return row?.id;
 }
@@ -357,4 +368,144 @@ export async function markCaptionEdits(
     .bind(JSON.stringify(ids), status, now, commit)
     .run();
   return result.meta.changes ?? 0;
+}
+
+/** A request that reports nothing for this long belongs to a workflow run that was cancelled */
+const STALE_RUN_MS = 60 * 60 * 1000;
+/** How long ended requests stay on the first page */
+const RECENT_REQUESTS_MS = 3 * 24 * 60 * 60 * 1000;
+
+const BRANCH_REQUESTS = `SELECT id, branch_key AS branchKey, source, file_name AS fileName,
+  branch_name AS branchName, requested_by AS requestedBy, requested_at AS requestedAt, status,
+  started_at AS startedAt, finished_at AS finishedAt, review_id AS reviewId, run_url AS runUrl, message
+  FROM branch_requests`;
+
+/** Replaces the list of branches with what the workflow read from Figma */
+export async function saveBranches(
+  db: D1Database,
+  branches: FigmaBranch[],
+  now: string
+): Promise<void> {
+  await db
+    .prepare(
+      `INSERT INTO figma_branch_list (id, branches, refreshed_at) VALUES (1, ?1, ?2)
+       ON CONFLICT (id) DO UPDATE SET branches = excluded.branches, refreshed_at = excluded.refreshed_at`
+    )
+    .bind(JSON.stringify(branches), now)
+    .run();
+}
+
+export async function getBranches(
+  db: D1Database
+): Promise<Pick<BranchOverview, 'branches' | 'refreshedAt'>> {
+  const row = await db
+    .prepare(
+      'SELECT branches, refreshed_at AS refreshedAt FROM figma_branch_list WHERE id = 1'
+    )
+    .first<{ branches: string; refreshedAt: string }>();
+  return row
+    ? {
+        branches: JSON.parse(row.branches) as FigmaBranch[],
+        refreshedAt: row.refreshedAt,
+      }
+    : { branches: [], refreshedAt: null };
+}
+
+async function failStaleRequests(db: D1Database, now: string): Promise<void> {
+  await db
+    .prepare(
+      `UPDATE branch_requests SET status = 'failed', finished_at = ?1,
+         message = 'The workflow stopped without a result. Request the comparison again.'
+       WHERE status = 'running' AND started_at < ?2`
+    )
+    .bind(now, new Date(Date.parse(now) - STALE_RUN_MS).toISOString())
+    .run();
+}
+
+/** Open requests and the ones that ended recently, newest first */
+export async function listBranchRequests(
+  db: D1Database,
+  now: string
+): Promise<BranchRequest[]> {
+  await failStaleRequests(db, now);
+  const { results } = await db
+    .prepare(
+      `${BRANCH_REQUESTS} WHERE status IN ('queued', 'running') OR finished_at > ?1
+       ORDER BY id DESC LIMIT 20`
+    )
+    .bind(new Date(Date.parse(now) - RECENT_REQUESTS_MS).toISOString())
+    .all<BranchRequest>();
+  return results;
+}
+
+/** What the workflow has to render, oldest first */
+export async function queuedBranchRequests(
+  db: D1Database
+): Promise<BranchRequest[]> {
+  const { results } = await db
+    .prepare(`${BRANCH_REQUESTS} WHERE status = 'queued' ORDER BY id`)
+    .all<BranchRequest>();
+  return results;
+}
+
+/** Queues a comparison; false while one for the same branch is waiting or running */
+export async function addBranchRequest(
+  db: D1Database,
+  branch: FigmaBranch,
+  requestedBy: string,
+  now: string
+): Promise<boolean> {
+  await failStaleRequests(db, now);
+  const result = await db
+    .prepare(
+      `INSERT INTO branch_requests (branch_key, source, file_name, branch_name, requested_by, requested_at)
+       SELECT ?1, ?2, ?3, ?4, ?5, ?6 WHERE NOT EXISTS (
+         SELECT 1 FROM branch_requests WHERE branch_key = ?1 AND status IN ('queued', 'running'))`
+    )
+    .bind(
+      branch.key,
+      branch.source,
+      branch.fileName,
+      branch.name,
+      requestedBy,
+      now
+    )
+    .run();
+  return (result.meta.changes ?? 0) > 0;
+}
+
+export interface BranchRequestUpdate {
+  status: Exclude<BranchRequestStatus, 'queued'>;
+  reviewId: string | null;
+  runUrl: string | null;
+  message: string | null;
+}
+
+/** Records what the workflow reports; a request that already ended stays as it is */
+export async function updateBranchRequest(
+  db: D1Database,
+  id: number,
+  update: BranchRequestUpdate,
+  now: string
+): Promise<boolean> {
+  const running = update.status === 'running';
+  const result = await db
+    .prepare(
+      `UPDATE branch_requests SET status = ?2,
+         started_at = CASE WHEN ?3 THEN ?4 ELSE started_at END,
+         finished_at = CASE WHEN ?3 THEN NULL ELSE ?4 END,
+         review_id = ?5, run_url = COALESCE(?6, run_url), message = ?7
+       WHERE id = ?1 AND status IN ('queued', 'running')`
+    )
+    .bind(
+      id,
+      update.status,
+      running ? 1 : 0,
+      now,
+      update.reviewId,
+      update.runUrl,
+      update.message
+    )
+    .run();
+  return (result.meta.changes ?? 0) > 0;
 }

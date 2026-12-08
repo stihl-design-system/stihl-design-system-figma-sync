@@ -5,12 +5,13 @@ import {
   DSText,
   DSTitle,
 } from '@stihl-design-system/components';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import {
   describeChanges,
   type ReviewSummary,
 } from '../../../shared/manifest.ts';
 import { api } from '../api.ts';
+import { BranchCompare } from '../components/BranchCompare.tsx';
 import { formatDate, REVIEW_STATUS, undecided } from '../lib/format.ts';
 import { usePageTitle } from '../lib/usePageTitle.ts';
 import { navigate } from '../router.ts';
@@ -31,13 +32,16 @@ export function ReviewList() {
   const [error, setError] = useState<string>();
   usePageTitle();
 
-  useEffect(() => {
+  const load = useCallback(() => {
     api
       .listReviews()
       .then(setReviews, (failure: unknown) =>
         setError(failure instanceof Error ? failure.message : String(failure))
       );
   }, []);
+  useEffect(load, [load]);
+  // "Latest" is the newest release, the one the fixed link /latest leads to
+  const latest = reviews?.find((review) => review.branch === null)?.id;
 
   return (
     <main id='main' className={styles.page}>
@@ -51,6 +55,8 @@ export function ReviewList() {
           </DSText>
         </header>
 
+        <BranchCompare onReviewReady={load} />
+
         {error && <DSNotification variant='error'>{error}</DSNotification>}
         {!reviews && !error && (
           <DSSkeleton variant='multi-line' textLineCount={4} />
@@ -63,7 +69,7 @@ export function ReviewList() {
         )}
         {reviews && reviews.length > 0 && (
           <ul className={styles.reviews}>
-            {reviews.map((review, index) => {
+            {reviews.map((review) => {
               const status = REVIEW_STATUS[review.status];
               return (
                 <li key={review.id}>
@@ -78,7 +84,10 @@ export function ReviewList() {
                     }}
                     flags={[
                       { children: status.label, color: status.color },
-                      ...(index === 0
+                      ...(review.branch !== null
+                        ? [{ children: 'Figma branch', color: 'status-info' }]
+                        : []),
+                      ...(review.id === latest
                         ? [{ children: 'Latest', color: 'promo-neutral' }]
                         : []),
                     ]}

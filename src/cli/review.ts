@@ -7,8 +7,8 @@ import { createGitReader } from '../review/git.ts';
 import {
   describeChanges,
   needsDecision,
-  type ReviewManifest,
 } from '../../review/shared/manifest.ts';
+import { publishReview, type PublishedReview } from '../review/publish.ts';
 import { loadEnv } from './shared.ts';
 
 interface ReviewArgs {
@@ -63,37 +63,6 @@ function repositoryName(): string {
   return match[1];
 }
 
-interface PublishedReview {
-  id: string;
-  url: string;
-  /** false when the review of these two commits already existed */
-  created: boolean;
-}
-
-async function publish(
-  manifest: ReviewManifest,
-  url: string
-): Promise<PublishedReview> {
-  const token = process.env.REVIEW_PUBLISH_TOKEN;
-  if (!token) {
-    throw new Error('REVIEW_PUBLISH_TOKEN is required for --publish');
-  }
-  const response = await fetch(new URL('/api/reviews', url), {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${token}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(manifest),
-  });
-  if (!response.ok) {
-    throw new Error(
-      `Publishing the review failed: ${response.status} ${(await response.text()).slice(0, 300)}`
-    );
-  }
-  return (await response.json()) as PublishedReview;
-}
-
 /**
  * Compares the documentation images and texts of two commits and, with
  * --publish, creates the review on the review page. Exit code 0 also when
@@ -134,7 +103,7 @@ async function main(): Promise<void> {
     if (!url) {
       throw new Error('--publish needs --url or REVIEW_URL');
     }
-    published = await publish(manifest, url);
+    published = await publishReview(manifest, url);
     console.log(`Review: ${published.url}`);
   }
 

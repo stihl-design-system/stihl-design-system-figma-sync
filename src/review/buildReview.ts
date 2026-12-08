@@ -112,7 +112,8 @@ function imageSide(
   // Per side: a figure whose board was rebuilt in Figma has a different node before and after
   const node = parseImagePath(size.path, docsDir)?.node ?? '';
   const figure = side?.figures.get(size.path);
-  const { figmaFileKey, figmaVersion } = side?.frontmatter ?? {};
+  const { figmaFileKey, figmaBranchKey, figmaVersion } =
+    side?.frontmatter ?? {};
   return {
     ...size,
     section: figure?.section,
@@ -121,7 +122,7 @@ function imageSide(
     // Pinned to the version the image was exported from, so "previous" shows the old board
     figmaUrl:
       figmaFileKey && /^\d+-\d+$/.test(node)
-        ? `${figmaNodeUrl(figmaFileKey, node)}${figmaVersion ? `&version-id=${figmaVersion}` : ''}`
+        ? `${figmaNodeUrl(figmaFileKey, node, figmaBranchKey)}${figmaVersion ? `&version-id=${figmaVersion}` : ''}`
         : undefined,
   };
 }

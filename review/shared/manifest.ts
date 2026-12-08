@@ -85,6 +85,23 @@ export interface CommitInfo {
 
 export type ReviewCounts = Record<ImageStatus, number>;
 
+/** A branch of one of the documented Figma files */
+export interface FigmaBranch {
+  /** File key of the branch in Figma */
+  key: string;
+  /** Id of the main file in components.config.json */
+  source: string;
+  fileName: string;
+  name: string;
+  lastModified: string;
+}
+
+/** The Figma branch a review compares with the published documentation */
+export type ReviewBranch = Pick<
+  FigmaBranch,
+  'key' | 'source' | 'fileName' | 'name'
+>;
+
 export interface ReviewManifest {
   version: 1;
   /** owner/name on GitHub; the image route reads both commits from there */
@@ -97,6 +114,8 @@ export interface ReviewManifest {
   images: ReviewImage[];
   /** Changed text sections; reviews created before text changes were compared have none */
   texts?: ReviewText[];
+  /** Set when `head` is a rendering of a Figma branch instead of a release on main */
+  branch?: ReviewBranch;
 }
 
 export type DecisionStatus = 'accepted' | 'rejected';
@@ -126,6 +145,40 @@ export interface ReviewSummary {
   total: number;
   accepted: number;
   rejected: number;
+  /** Name of the Figma branch the review was requested for; null for a release */
+  branch: string | null;
+}
+
+/** queued until the workflow picks it up; unchanged when the branch renders like the published pages */
+export type BranchRequestStatus =
+  'queued' | 'running' | 'done' | 'unchanged' | 'failed';
+
+/** A comparison of a Figma branch that someone asked for on the review page */
+export interface BranchRequest {
+  id: number;
+  branchKey: string;
+  source: string;
+  fileName: string;
+  branchName: string;
+  requestedBy: string;
+  requestedAt: string;
+  status: BranchRequestStatus;
+  startedAt: string | null;
+  finishedAt: string | null;
+  /** The review, once the request is done */
+  reviewId: string | null;
+  runUrl: string | null;
+  /** Why there is no review, for unchanged and failed requests */
+  message: string | null;
+}
+
+/** What the first page shows about branches */
+export interface BranchOverview {
+  branches: FigmaBranch[];
+  /** null until the workflow sent the list for the first time */
+  refreshedAt: string | null;
+  /** Open requests and the ones that ended recently, newest first */
+  requests: BranchRequest[];
 }
 
 export type CaptionEditStatus = 'pending' | 'applied' | 'outdated';

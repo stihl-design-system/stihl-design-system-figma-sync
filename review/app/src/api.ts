@@ -1,4 +1,5 @@
 import type {
+  BranchOverview,
   CaptionEdit,
   Decision,
   DecisionStatus,
@@ -41,6 +42,12 @@ export const api = {
     request<ReviewSummary>(`/api/reviews/${id}/finish`, { reviewer }),
   reopen: (id: string) =>
     request<ReviewSummary>(`/api/reviews/${id}/reopen`, {}),
+  getBranches: () => request<BranchOverview>('/api/branches'),
+  requestBranch: (branchKey: string, requestedBy: string) =>
+    request<BranchOverview>('/api/branches/requests', {
+      branchKey,
+      requestedBy,
+    }),
   editCaption: (
     id: string,
     input: { imageId: string; caption: string; editor: string }

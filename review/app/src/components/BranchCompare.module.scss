@@ -1,0 +1,55 @@
+@use '@stihl-design-system/components/styles/scss/ds';
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: ds.$spacing-24;
+  padding: ds.$spacing-24;
+  border: ds.$border-width-1 solid ds.$theme-light-border-color-tertiary;
+  background: ds.$theme-light-background-color-primary;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: ds.$spacing-8;
+  max-width: 34em;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: ds.$spacing-16;
+  align-items: flex-end;
+}
+
+.select {
+  flex: 1 1 320px;
+  max-width: 640px;
+}
+
+.requests {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.request {
+  display: flex;
+  flex-wrap: wrap;
+  gap: ds.$spacing-8 ds.$spacing-16;
+  align-items: flex-start;
+  padding-block: ds.$spacing-12;
+  border-top: ds.$border-width-1 solid ds.$theme-light-border-color-tertiary;
+}
+
+.requestText {
+  display: flex;
+  flex: 1 1 280px;
+  flex-direction: column;
+  gap: ds.$spacing-2;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

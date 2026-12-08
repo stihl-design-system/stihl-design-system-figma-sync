@@ -1,4 +1,10 @@
-import type { DecisionStatus, ReviewManifest } from '../shared/manifest.ts';
+import type {
+  BranchOverview,
+  BranchRequestStatus,
+  DecisionStatus,
+  FigmaBranch,
+  ReviewManifest,
+} from '../shared/manifest.ts';
 import { hasLogin, hasToken } from './auth.ts';
 import type { D1Database } from './d1.ts';
 import {
@@ -7,19 +13,25 @@ import {
   type NotificationInput,
 } from './notify.ts';
 import {
+  addBranchRequest,
   addCaptionEdit,
   finishReview,
+  getBranches,
   getCaptionEdits,
   getDecisions,
   getReview,
   getSummary,
   latestReviewId,
+  listBranchRequests,
   listReviews,
   markCaptionEdits,
   pendingCaptionEdits,
+  queuedBranchRequests,
   reopenReview,
+  saveBranches,
   saveReview,
   setDecisions,
+  updateBranchRequest,
 } from './store.ts';
 
 export interface Env {
@@ -46,6 +58,10 @@ const MAX_NAME_LENGTH = 80;
 const MAX_IMAGES = 20_000;
 const IMAGE_STATUSES = ['changed', 'added', 'removed', 'renamed'];
 const TEXT_STATUSES = ['changed', 'added', 'removed'];
+const MAX_BRANCHES = 500;
+const MAX_BRANCH_TEXT_LENGTH = 300;
+const MAX_MESSAGE_LENGTH = 500;
+const REPORTED_STATUSES = ['running', 'done', 'unchanged', 'failed'];
 
 /**
  * Favicon, touch icons and web manifest of the design system. Browsers request
@@ -117,7 +133,26 @@ function isManifest(value: unknown): value is ReviewManifest {
             typeof text.id === 'string' &&
             typeof text.documentKey === 'string' &&
             TEXT_STATUSES.includes(String(text.status))
-        )))
+        ))) &&
+    (value.branch === undefined || isBranch(value.branch))
+  );
+}
+
+function shortText(value: unknown): value is string {
+  return (
+    typeof value === 'string' &&
+    value.length > 0 &&
+    value.length <= MAX_BRANCH_TEXT_LENGTH
+  );
+}
+
+function isBranch(value: unknown): value is FigmaBranch {
+  return (
+    isRecord(value) &&
+    /^[A-Za-z0-9]{1,64}$/.test(String(value.key)) &&
+    shortText(value.source) &&
+    shortText(value.fileName) &&
+    shortText(value.name)
   );
 }
 
@@ -164,7 +199,8 @@ async function publishReview(
     manifest,
     new Date().toISOString()
   );
-  if (created) {
+  // A branch comparison is announced to nobody: whoever asked for it is waiting on the page
+  if (created && !manifest.branch) {
     notify(env, ctx, 'review_created', id, origin);
   }
   return json({ id, url: `${origin}/r/${id}`, created }, created ? 201 : 200);
@@ -247,6 +283,13 @@ async function editCaption(
   if (!detail) {
     return fail(404, 'Review not found');
   }
+  if (detail.manifest.branch) {
+    // The images of a branch are not in the documentation, so there is nothing to write the text into
+    return fail(
+      400,
+      'Descriptions can be edited in the review of the release, once the branch is merged'
+    );
+  }
   const image = detail.manifest.images.find(
     (candidate) => candidate.id === body.imageId
   );
@@ -297,6 +340,109 @@ async function markEdits(request: Request, env: Env): Promise<Response> {
     new Date().toISOString()
   );
   return json({ changed });
+}
+
+/** The workflow sends the branches of the documented Figma files; the page itself cannot ask Figma */
+async function storeBranches(request: Request, env: Env): Promise<Response> {
+  const body = await readJson(request);
+  const branches = isRecord(body) ? body.branches : undefined;
+  if (
+    !Array.isArray(branches) ||
+    branches.length > MAX_BRANCHES ||
+    !branches.every(isBranch)
+  ) {
+    return fail(400, 'Expected branches with key, source, fileName and name');
+  }
+  await saveBranches(
+    env.DB,
+    branches.map(({ key, source, fileName, name, lastModified }) => ({
+      key,
+      source,
+      fileName,
+      name,
+      lastModified: typeof lastModified === 'string' ? lastModified : '',
+    })),
+    new Date().toISOString()
+  );
+  return json({ branches: branches.length });
+}
+
+/** The workflow reports that it renders a requested branch and how that ended */
+async function reportBranchRequest(
+  request: Request,
+  env: Env
+): Promise<Response> {
+  const body = await readJson(request);
+  if (!isRecord(body)) {
+    return fail(400, 'Expected a JSON body');
+  }
+  const { id, status, reviewId = null, runUrl = null, message = null } = body;
+  if (
+    !Number.isInteger(id) ||
+    !REPORTED_STATUSES.includes(String(status)) ||
+    (reviewId !== null &&
+      !/^[0-9a-f]{7}-[0-9a-f]{7}$/.test(String(reviewId))) ||
+    (status === 'done' && reviewId === null) ||
+    (runUrl !== null && !/^https:\/\/\S{1,300}$/.test(String(runUrl))) ||
+    (message !== null && typeof message !== 'string')
+  ) {
+    return fail(
+      400,
+      'Expected id, status running, done, unchanged or failed, and reviewId for done'
+    );
+  }
+  const changed = await updateBranchRequest(
+    env.DB,
+    id as number,
+    {
+      status: status as Exclude<BranchRequestStatus, 'queued'>,
+      reviewId: reviewId as string | null,
+      runUrl: runUrl as string | null,
+      message:
+        typeof message === 'string'
+          ? message.slice(0, MAX_MESSAGE_LENGTH)
+          : null,
+    },
+    new Date().toISOString()
+  );
+  return json({ changed });
+}
+
+async function branchOverview(env: Env): Promise<BranchOverview> {
+  const [list, requests] = await Promise.all([
+    getBranches(env.DB),
+    listBranchRequests(env.DB, new Date().toISOString()),
+  ]);
+  return { ...list, requests };
+}
+
+/** Someone on the page asks to compare a branch; the workflow renders it on its next run */
+async function requestBranch(request: Request, env: Env): Promise<Response> {
+  const body = await readJson(request);
+  const requestedBy = reviewerName(
+    isRecord(body) ? body.requestedBy : undefined
+  );
+  if (!isRecord(body) || !requestedBy) {
+    return fail(400, 'requestedBy is required');
+  }
+  const { branches } = await getBranches(env.DB);
+  const branch = branches.find((candidate) => candidate.key === body.branchKey);
+  if (!branch) {
+    return fail(
+      404,
+      'This branch is not in the list any more. It may have been merged or archived.'
+    );
+  }
+  const added = await addBranchRequest(
+    env.DB,
+    branch,
+    requestedBy,
+    new Date().toISOString()
+  );
+  if (!added) {
+    return fail(409, 'A comparison of this branch is already on its way');
+  }
+  return json(await branchOverview(env), 201);
 }
 
 async function finish(
@@ -379,6 +525,21 @@ async function route(
     }
     return fail(404, 'Not found');
   }
+  if (pathname.startsWith('/api/branch-jobs')) {
+    if (!(await hasToken(request, env.REVIEW_PUBLISH_TOKEN))) {
+      return fail(401, 'A valid publish token is required');
+    }
+    if (pathname === '/api/branch-jobs' && method === 'GET') {
+      return json({ requests: await queuedBranchRequests(env.DB) });
+    }
+    if (pathname === '/api/branch-jobs/status' && method === 'POST') {
+      return reportBranchRequest(request, env);
+    }
+    if (pathname === '/api/branch-jobs/branches' && method === 'POST') {
+      return storeBranches(request, env);
+    }
+    return fail(404, 'Not found');
+  }
   if (pathname === '/api/health' && method === 'GET') {
     if (!(await hasToken(request, env.REVIEW_PUBLISH_TOKEN))) {
       return fail(401, 'A valid publish token is required');
@@ -424,6 +585,12 @@ async function route(
 
   if (pathname === '/api/reviews' && method === 'GET') {
     return json({ reviews: await listReviews(env.DB) });
+  }
+  if (pathname === '/api/branches' && method === 'GET') {
+    return json(await branchOverview(env));
+  }
+  if (pathname === '/api/branches/requests' && method === 'POST') {
+    return requestBranch(request, env);
   }
   const review = pathname.match(
     /^\/api\/reviews\/([0-9a-f-]+)(?:\/(decisions|finish|reopen|captions))?$/
