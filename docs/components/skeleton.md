@@ -12,12 +12,13 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: IBnCJCtr9fnRiNrlNqKy6S
 figmaNodeId: 49465:7294
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:58:06.198Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=49465-7294
+figmaVersion: "2430575693882673524"
+figmaVersionLabel: "Branch: DS-519 I Design I Web I Flush alignment standalone links"
+figmaVersionCreatedAt: 2026-12-08T10:38:38Z
+syncedAt: 2026-12-08T12:22:11.039Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/IBnCJCtr9fnRiNrlNqKy6S/Branch?node-id=49465-7294
 ---
 
 # Skeleton
@@ -70,11 +71,7 @@ A progress bar is used when progress is measurable. (Upload, Installing, Update)
 
 ![Related components and patterns](skeleton/related-components-and-patterns-49465-11325.png)
 
-_Figure: Four light grey skeleton primitives stacked vertically inside a dashed purple frame, labelled on the left: "single line" (one bar), "multi line" (four bars, the last one shorter), "rectangle" (a large block) and "circle" (a small round shape)._
-
 ![Related components and patterns](skeleton/related-components-and-patterns-49465-12146.png)
-
-_Figure: Internal helper under the heading "building elements": the ".helper-last-line" spacer, shown as a single light grey bar at line width 80%, used as the shorter last line of multi-line skeletons._
 
 ### Further guidelines
 
@@ -98,8 +95,6 @@ Skeletons must match the final layout exactly.
 
 ![Global Rules](skeleton/global-rules-51293-4572.png)
 
-_Figure: Vertical action card split by a dotted line: the left half shows real content ("Brand Flag", the headline "Charging and energy management in the STIHL AP system", body text "Benefit now from the expertise of our experts - because you deserve advice an...", "Metadata", three "Flag" chips, a "Button" and "Summary of the accordion content"), the right half shows the skeleton of the same card with grey blocks at identical positions, sizes and spacing. This illustrates that a skeleton must match the final layout exactly so that nothing shifts when content loads (callout 3)._
-
 ### Anatomy
 
 #### Building elements
@@ -113,8 +108,6 @@ Skeletons are built from three main primitives:
 1. **Circle** Simulates circular elements.
 
 ![Building elements](skeleton/building-elements-49577-12878.png)
-
-_Figure: The three skeleton building elements with numbered callouts: 1a points at the single line (one grey bar), 1b at the multi line (four bars, the last one shorter), 2 at the rectangle (a large grey block) and 3 at the circle (a small round shape)._
 
 ### Variants
 
@@ -141,8 +134,6 @@ Represents a single line of text.
 - List title (single line)
 
 ![Single Line](skeleton/single-line-51285-13391.png)
-
-_Figure: Single line skeleton sizing, comparing Layout with Skeleton. "Headline (single line)": the headline text and its skeleton are both 160px wide and 38px high. "Text (single line)": the sentence "The quick brown fox jumps over the lazy dog" and its skeleton are both 304px wide and 24px high, so the skeleton matches the width of the source element and the line height of the typography._
 
 #### Multi Line (Text Skeleton Pattern)
 
@@ -178,8 +169,6 @@ Represents multiple lines of text.
 
 ![Multi Line (Text Skeleton Pattern)](skeleton/multi-line-text-skeleton-pattern-51285-13537.png)
 
-_Figure: Multi-line skeleton compared with its source layout in two cases, each 370px wide. For a Text Paragraph the four-line text block is 96px high and its skeleton is four grey bars of the same height, the last bar shorter. For a Multiline Headline + Text Paragraph the two-line headline (64px) and the paragraph (96px) are separated by a 20px gap, and the skeleton repeats this with two bars for the headline, a 20px gap and four bars for the paragraph, the last bar of each block shorter._
-
 #### Rectangle
 
 Represents rectangular containers and surfaces. **Sizing:**
@@ -209,8 +198,6 @@ Represents rectangular containers and surfaces. **Sizing:**
 
 ![Rectangle](skeleton/rectangle-51285-14531.png)
 
-_Figure: Rectangle skeletons next to the layouts they replace, each with the same size as its source and plain grey fill. Image: 240px wide, 180px high. Button: 95px wide, 48px high. Accordion: 338px wide, 40px high, replacing the closed accordion with the summary "Summary of the accordion content"._
-
 #### Circle
 
 Represents circular shapes.
@@ -227,8 +214,6 @@ Represents circular shapes.
 
 ![Circle](skeleton/circle-51285-14726.png)
 
-_Figure: Circle skeletons next to the layouts they replace, with width equal to height. Avatar (initials "MM") is 40px and becomes a 40px grey circle; Button round with an image icon is 32px and becomes a 32px grey circle._
-
 ### Level of detail
 
 Skeletons can represent different levels of fidelity.
@@ -243,8 +228,6 @@ Skeletons can represent different levels of fidelity.
 
 ![Level of detail](skeleton/level-of-detail-51285-14809.png)
 
-_Figure: A vertical card (media area with "Brand Flag", title "Charging and energy management in the STIHL AP system", description, "Metadata", three "Flag" tags, two "Button"s, and an accordion "Summary of the accordion content") shown with two skeleton versions. 1 Skeleton / low detail: a single grey rectangle covers the whole card. 2 Skeleton / high detail: a grey image rectangle, two title bars, three description bars, a metadata bar, three small flag rectangles, two button rectangles and a grey accordion rectangle inside the card container._
-
 ### Responsiveness, Layout & Alignment
 
 Skeletons follow the same layout behavior as the final content shouldn’t create layout shift when content replaces the skeleton.
@@ -255,8 +238,6 @@ Skeletons follow the same layout behavior as the final content shouldn’t creat
 - Skeleton count reflects expected content amount (e.g. lists)
 
 ![Responsiveness, Layout & Alignment](skeleton/responsiveness-layout-alignment-49577-16681.png)
-
-_Figure: Two horizontal link cards titled "Praktikum Group Compliance Management" with flags "befristet", "Waiblingen" and "Forschung & Entwicklung", each followed by its skeleton. In the wide layout the title and flags sit side by side, with the flags right-aligned; in the narrow layout the flags wrap below the title. Each skeleton keeps the same width, arrangement and wrapping as its layout (a title bar plus three flag rectangles), so no layout shift occurs when content replaces it._
 
 ## Behavior
 
@@ -269,8 +250,6 @@ Content should be displayed progressively as it becomes available. This improves
 If progressive loading is not possible, content can be revealed all at once once loading is complete.
 
 ![Loading Behavior](skeleton/loading-behavior-50331-10659.png)
-
-_Figure: Three stages of a "Fleet Overview" page with a STIHL top bar and a table (columns Product, User, Location, Status, Fuel Level; rows such as MS 881, H. Zimmermann, Affalterbach, OK, 75%). 1. Skeleton: the heading, navigation labels and all table cells are grey placeholder bars. 2. Partial Skeleton, partial layout: the navigation, heading and column headers are already real text while the table body is still skeleton bars. 3. Full Layout: all content is loaded. Measurements in the figure: 100%, 25%, 50%, 43%._
 
 ## Animation
 
@@ -289,8 +268,6 @@ A subtle shimmer effect helps indicate loading activity and reduces perceived wa
 
 ![Background Shimmer](skeleton/background-shimmer-50929-11427.png)
 
-_Figure: Skeleton layouts in light mode and dark mode: a headline bar, three text line bars (the last shorter), a large rectangle and a small circle at the bottom right. In light mode the shapes are light grey on white; in dark mode they are dark grey on black._
-
 ### Motion Specs
 
 **Animation type:** move: from left or right **Duration:** 1600ms
@@ -304,8 +281,6 @@ _Figure: Skeleton layouts in light mode and dark mode: a headline bar, three tex
 [Motion basics](https://www.figma.com/design/UYHZEckQObDvLuuRoMP8ps/Styles-%F0%9F%AA%AD?node-id=1-148&t=yE71yt0nET5AxjOI-1)
 
 ![Motion Specs](skeleton/motion-specs-50929-11688.png)
-
-_Figure: Three skeleton bars on a white background, each with a soft light shimmer band and a purple arrow pointing right, at the left, middle and right of the bar. They show the gradient moving horizontally across the skeleton over time._
 
 ### Gradient Specs
 
@@ -327,11 +302,7 @@ The shimmer is created using a moving gradient overlay. **Light mode**
 
 ![Gradient Specs](skeleton/gradient-specs-51324-4863.png)
 
-_Figure: Two gradient swatches: the light mode one is light grey fading to near white and back to light grey toward the right edge, and the dark mode one is dark grey brightening slightly near the right and fading back toward the edge._
-
 ![Gradient Specs](skeleton/gradient-specs-50929-13443.png)
-
-_Figure: Motion building elements for the shimmer. helper-container-background-light and helper-container-background-dark each hold two plain grey bars, "frame: start" and "frame: end", in light grey and dark grey respectively. helper-gradient-light is a white panel with a faint grey gradient, and helper-gradient-dark is a black panel with a gradient that brightens slightly toward the right and fades to black at the edge._
 
 ## Accessibility
 
@@ -343,8 +314,6 @@ The skeleton is purely decorative and renders with aria-hidden="true".
 
 ![Screen Reader & Interaction](skeleton/screen-reader-interaction-50894-5616.png)
 
-_Figure: Don't example: a multi-line text Skeleton (gray placeholder bars) with a pointer cursor hovering over it and the lower skeleton block outlined with a dark focus-style frame, showing that skeletons must not be interactive or focusable._
-
 ### Loading Status
 
 The Skeleton does not communicate loading status themselves.
@@ -354,8 +323,6 @@ It is purely decorative and renders with aria-hidden="true".
 If you need to convey loading state to screen reader users, pair it with an aria-live region or use the [Spinner](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/Core-Components-%F0%9F%92%A0?node-id=26-3) component.
 
 ![Loading Status](skeleton/loading-status-50300-2470.png)
-
-_Figure: A STIHL website page in loading state, with a header, search field and navigation but gray Skeleton placeholders instead of card images and text, enclosed in a purple frame with the callout "“loading content”" showing the text that can be announced to screen readers instead._
 
 ### Motion
 
@@ -367,8 +334,6 @@ Animation must respect user accessibility preferences:
 
 ![Motion](skeleton/motion-50894-5724.png)
 
-_Figure: Two skeleton rectangles on a light background side by side: "default motion (with gradient)" on the left shows a subtle shimmering gradient, and "static version (without gradient)" on the right shows a flat gray fill used as the reduced-motion fallback._
-
 ## Examples
 
 > The use case examples shown feature the new Skeleton and do not reflect the current state of the product.
@@ -377,18 +342,10 @@ _Figure: Two skeleton rectangles on a light background side by side: "default mo
 
 ![Examples](skeleton/examples-51345-5241.png)
 
-_Figure: Corporate and Careers Journal page in loading state at breakpoint xl, with the STIHL top bar ("Search Site", "Contact", "English") and main nav bar ("About STIHL", "Sustainability", "Careers", "STIHL Journal", "Press") above a grid of vertical link cards whose images, headings, descriptions and flags are replaced by rectangle, single line and multi line Skeletons._
-
 ![Examples](skeleton/examples-51345-5562.png)
-
-_Figure: Corporate and Careers Journal page once loaded, with the STIHL top bar and main nav bar at breakpoint xl above a grid of vertical link cards with photos, headings such as "Interview with Dr Michael Prochaska", "One lab for all" and "Charging and energy management in the STIHL AP system", truncated descriptions and flags like "Backstage" and "Background Story"; this is the real content that replaces the Skeleton version._
 
 **Corporate and Careers** Job listing
 
 ![Examples](skeleton/examples-50819-37018.png)
 
-_Figure: Corporate and Careers job listing page once loaded, with the STIHL top bar and main nav bar at breakpoint xl, the heading "STELLENANGEBOTE" and four horizontal link cards, each with a job title (for example "Praktikum Group Compliance Management") and flags for contract type ("befristet", "Auf Anfrage"), location ("Waiblingen", "Dieburg") and department ("Forschung & Entwicklung", "Marketing & Vertrieb PR")._
-
 ![Examples](skeleton/examples-50819-37644.png)
-
-_Figure: Corporate and Careers job listing page in loading state, with the STIHL top bar, main nav bar and the heading "STELLENANGEBOTE" shown normally, and four horizontal cards whose titles and three flags each are replaced by single line Skeletons (two lines for the second card's title)._
