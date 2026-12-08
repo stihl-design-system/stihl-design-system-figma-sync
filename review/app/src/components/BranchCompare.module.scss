@@ -53,3 +53,14 @@
   min-width: 0;
   overflow-wrap: anywhere;
 }
+
+.actions {
+  display: flex;
+  gap: ds.$spacing-8;
+  align-items: center;
+}
+
+// DSAccordion keeps to the narrow content grid; the entries need the width of the list above
+.earlier details {
+  max-width: none;
+}

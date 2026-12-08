@@ -491,7 +491,8 @@ export async function listBranchRequests(
   await failStaleRequests(db, now);
   const { results } = await db
     .prepare(
-      `${BRANCH_REQUESTS} WHERE status IN ('queued', 'running') OR finished_at > ?1
+      `${BRANCH_REQUESTS} WHERE removed_at IS NULL
+         AND (status IN ('queued', 'running') OR finished_at > ?1)
        ORDER BY id DESC LIMIT 20`
     )
     .bind(new Date(Date.parse(now) - RECENT_REQUESTS_MS).toISOString())
@@ -531,6 +532,22 @@ export async function addBranchRequest(
       requestedBy,
       now
     )
+    .run();
+  return (result.meta.changes ?? 0) > 0;
+}
+
+/** Takes a request that ended off the list; false while it is waiting or rendering */
+export async function removeBranchRequest(
+  db: D1Database,
+  id: number,
+  now: string
+): Promise<boolean> {
+  const result = await db
+    .prepare(
+      `UPDATE branch_requests SET removed_at = ?2
+       WHERE id = ?1 AND removed_at IS NULL AND status NOT IN ('queued', 'running')`
+    )
+    .bind(id, now)
     .run();
   return (result.meta.changes ?? 0) > 0;
 }

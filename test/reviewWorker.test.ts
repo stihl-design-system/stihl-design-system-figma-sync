@@ -810,6 +810,34 @@ describe('review worker', () => {
       }
     });
 
+    it('takes an ended comparison off the list and keeps what it measured', async () => {
+      const remove = (id: number | undefined) =>
+        call(`/api/branches/requests/${id}`, { method: 'DELETE' });
+      await sendBranches();
+      await request();
+      const [job] = await queued();
+      // Still waiting: it would come back as a review nobody sees a request for
+      expect((await remove(job?.id)).status).toBe(409);
+
+      vi.useFakeTimers({ toFake: ['Date'] });
+      try {
+        await report({ id: job?.id, status: 'running' });
+        vi.setSystemTime(Date.now() + 400_000);
+        await report({ id: job?.id, status: 'done', reviewId: ID });
+        const before = (await overview()).usualSeconds;
+
+        const removed = await remove(job?.id);
+        expect(removed.status).toBe(200);
+        expect((await removed.json()) as BranchOverview).toMatchObject({
+          requests: [],
+          usualSeconds: before,
+        });
+        expect((await remove(job?.id)).status).toBe(409);
+      } finally {
+        vi.useRealTimers();
+      }
+    });
+
     it('keeps the review of a branch apart from the releases', async () => {
       env.NOTIFY_WEBHOOK_URL = WEBHOOK;
       await publish();

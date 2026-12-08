@@ -34,6 +34,7 @@ import {
   pendingCaptionEdits,
   queuedBranchRequests,
   recordWorkflowRun,
+  removeBranchRequest,
   reopenReview,
   saveBranches,
   saveReview,
@@ -631,6 +632,21 @@ async function route(
   }
   if (pathname === '/api/branches/requests' && method === 'POST') {
     return requestBranch(request, env);
+  }
+  const branchRequest = pathname.match(/^\/api\/branches\/requests\/(\d+)$/);
+  if (branchRequest?.[1] && method === 'DELETE') {
+    // Only the entry on the first page goes; a review the comparison led to stays
+    const removed = await removeBranchRequest(
+      env.DB,
+      Number(branchRequest[1]),
+      new Date().toISOString()
+    );
+    return removed
+      ? json(await branchOverview(env))
+      : fail(
+          409,
+          'Only a comparison that has ended can be removed from the list'
+        );
   }
   const review = pathname.match(
     /^\/api\/reviews\/([0-9a-f-]+)(?:\/(decisions|finish|reopen|captions))?$/

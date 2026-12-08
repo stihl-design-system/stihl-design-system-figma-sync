@@ -1,4 +1,5 @@
 import {
+  DSAccordion,
   DSButton,
   DSFlag,
   DSHeading,
@@ -87,6 +88,10 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
   const [busy, setBusy] = useState(false);
   // The moment the overview is from; "in about 5 minutes" counts from there
   const [now, setNow] = useState(() => Date.now());
+  // Requests that were on their way during this visit stay in sight when they end
+  const [watched, setWatched] = useState<ReadonlySet<number>>(new Set());
+  const [earlierOpen, setEarlierOpen] = useState(false);
+  const [removing, setRemoving] = useState<number>();
   const ready = useRef<Set<string> | null>(null);
 
   const show = useCallback(
@@ -94,6 +99,12 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
       setOverview(next);
       setNow(Date.now());
       setError(undefined);
+      const open = next.requests.filter(isOpen).map(({ id }) => id);
+      setWatched((before) =>
+        open.every((id) => before.has(id))
+          ? before
+          : new Set([...before, ...open])
+      );
       const reviews = new Set(
         next.requests.flatMap(({ reviewId }) => (reviewId ? [reviewId] : []))
       );
@@ -142,6 +153,96 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
   );
   const selected = overview.branches.find(({ key }) => key === branchKey);
   const usual = selected && overview.usualSeconds[selected.source];
+
+  const current = overview.requests.filter(
+    (request) => isOpen(request) || watched.has(request.id)
+  );
+  const earlier = overview.requests.filter(
+    (request) => !current.includes(request)
+  );
+  const remove = (request: BranchRequest) => {
+    setRemoving(request.id);
+    api
+      .removeBranchRequest(request.id)
+      .then(show, (failure: unknown) => {
+        queueDSToastMessage(
+          failure instanceof Error ? failure.message : String(failure),
+          { variant: 'warning' }
+        );
+        load();
+      })
+      .finally(() => setRemoving(undefined));
+  };
+  const entry = (request: BranchRequest) => (
+    <li key={request.id} className={styles.request}>
+      <DSFlag color={STATUS[request.status].color}>
+        {STATUS[request.status].label}
+      </DSFlag>
+      <div className={styles.requestText}>
+        <DSText size='small' weight='bold'>
+          {request.branchName}
+        </DSText>
+        <DSTextUtility size='small'>
+          {request.fileName}, requested by {request.requestedBy},{' '}
+          {formatDate(request.requestedAt)}
+        </DSTextUtility>
+        {progress(request, now, rendering) && (
+          <DSText size='small'>{progress(request, now, rendering)}</DSText>
+        )}
+      </div>
+      <div className={styles.actions}>
+        {request.reviewId ? (
+          <DSLink
+            href={`/r/${request.reviewId}`}
+            variant='highlight'
+            iconName='arrow-right'
+            iconPosition='right'
+            onClick={(event) => {
+              if (!event.metaKey && !event.ctrlKey && !event.shiftKey) {
+                event.preventDefault();
+                navigate(`/r/${request.reviewId}`);
+              }
+            }}
+          >
+            Open review
+          </DSLink>
+        ) : (
+          request.status === 'failed' &&
+          request.runUrl && (
+            <DSLink
+              href={request.runUrl}
+              target='_blank'
+              variant='highlight'
+              iconName='arrow-out'
+              iconPosition='right'
+            >
+              Workflow run
+            </DSLink>
+          )
+        )}
+        {!isOpen(request) && (
+          <DSButton
+            type='button'
+            variant='ghost'
+            size='small'
+            iconName='cross'
+            aria={{
+              'aria-label': `Remove the comparison of ${request.branchName} from this list`,
+            }}
+            tooltip={
+              request.reviewId
+                ? 'Removes the entry from this list, the review stays'
+                : 'Removes the entry from this list'
+            }
+            loading={removing === request.id}
+            onClick={() => remove(request)}
+          >
+            Remove
+          </DSButton>
+        )}
+      </div>
+    </li>
+  );
 
   return (
     <section className={styles.section} aria-labelledby='branch-heading'>
@@ -227,59 +328,29 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
         </form>
       )}
 
-      {overview.requests.length > 0 && (
+      {current.length > 0 && (
         <ul className={styles.requests} aria-label='Requested comparisons'>
-          {overview.requests.map((request) => (
-            <li key={request.id} className={styles.request}>
-              <DSFlag color={STATUS[request.status].color}>
-                {STATUS[request.status].label}
-              </DSFlag>
-              <div className={styles.requestText}>
-                <DSText size='small' weight='bold'>
-                  {request.branchName}
-                </DSText>
-                <DSTextUtility size='small'>
-                  {request.fileName}, requested by {request.requestedBy},{' '}
-                  {formatDate(request.requestedAt)}
-                </DSTextUtility>
-                {progress(request, now, rendering) && (
-                  <DSText size='small'>
-                    {progress(request, now, rendering)}
-                  </DSText>
-                )}
-              </div>
-              {request.reviewId ? (
-                <DSLink
-                  href={`/r/${request.reviewId}`}
-                  variant='highlight'
-                  iconName='arrow-right'
-                  iconPosition='right'
-                  onClick={(event) => {
-                    if (!event.metaKey && !event.ctrlKey && !event.shiftKey) {
-                      event.preventDefault();
-                      navigate(`/r/${request.reviewId}`);
-                    }
-                  }}
-                >
-                  Open review
-                </DSLink>
-              ) : (
-                request.status === 'failed' &&
-                request.runUrl && (
-                  <DSLink
-                    href={request.runUrl}
-                    target='_blank'
-                    variant='highlight'
-                    iconName='arrow-out'
-                    iconPosition='right'
-                  >
-                    Workflow run
-                  </DSLink>
-                )
-              )}
-            </li>
-          ))}
+          {current.map(entry)}
         </ul>
+      )}
+
+      {earlier.length > 0 && (
+        <div className={styles.earlier}>
+          <DSAccordion
+            size='small'
+            isFlush
+            chevronPosition='left'
+            isOpen={earlierOpen}
+            onToggle={(event) => setEarlierOpen(event.currentTarget.open)}
+            summary={{
+              headingText: `Earlier comparisons (${earlier.length})`,
+              headingSize: 'small',
+              headingTag: 'h3',
+            }}
+          >
+            <ul className={styles.requests}>{earlier.map(entry)}</ul>
+          </DSAccordion>
+        </div>
       )}
     </section>
   );

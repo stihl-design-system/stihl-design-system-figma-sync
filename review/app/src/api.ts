@@ -7,9 +7,13 @@ import type {
   ReviewSummary,
 } from '../../shared/manifest.ts';
 
-async function request<T>(path: string, body?: unknown): Promise<T> {
+async function request<T>(
+  path: string,
+  body?: unknown,
+  method = body === undefined ? 'GET' : 'POST'
+): Promise<T> {
   const response = await fetch(path, {
-    method: body === undefined ? 'GET' : 'POST',
+    method,
     headers:
       body === undefined ? undefined : { 'Content-Type': 'application/json' },
     body: body === undefined ? undefined : JSON.stringify(body),
@@ -48,6 +52,13 @@ export const api = {
       branchKey,
       requestedBy,
     }),
+  /** Takes an ended comparison off the list; its review stays */
+  removeBranchRequest: (id: number) =>
+    request<BranchOverview>(
+      `/api/branches/requests/${id}`,
+      undefined,
+      'DELETE'
+    ),
   editCaption: (
     id: string,
     input: { imageId: string; caption: string; editor: string }
