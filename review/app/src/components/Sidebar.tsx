@@ -145,7 +145,7 @@ export function Sidebar({
       <div className={styles.summary}>
         <DSTextUtility size='small'>
           {review.manifest.branch
-            ? `Figma branch of ${review.manifest.branch.fileName}, compared ${formatDate(review.createdAt)}`
+            ? `Figma branch of ${review.manifest.branch.fileName}, compared ${formatDate(review.createdAt)}${review.requestedBy ? `, requested by ${review.requestedBy}` : ''}`
             : `Review from ${formatDate(review.createdAt)}`}
         </DSTextUtility>
         <DSHeading tag='h2' size='small'>

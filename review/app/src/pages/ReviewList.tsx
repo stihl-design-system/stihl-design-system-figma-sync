@@ -1,4 +1,5 @@
 import {
+  DSButton,
   DSLinkCard,
   DSNotification,
   DSSkeleton,
@@ -30,6 +31,11 @@ function progress(review: ReviewSummary): string {
 export function ReviewList() {
   const [reviews, setReviews] = useState<ReviewSummary[]>();
   const [error, setError] = useState<string>();
+  // The branch review that was just taken off the overview, while it can be brought back
+  const [removed, setRemoved] = useState<ReviewSummary>();
+  const [busy, setBusy] = useState<string>();
+  // Counts up when a branch review leaves or returns: the branch section knows which comparisons still hold
+  const [changes, setChanges] = useState(0);
   usePageTitle();
 
   const load = useCallback(() => {
@@ -40,6 +46,21 @@ export function ReviewList() {
       );
   }, []);
   useEffect(load, [load]);
+  const move = (review: ReviewSummary, hide: boolean) => {
+    setBusy(review.id);
+    (hide ? api.hideReview(review.id) : api.restoreReview(review.id))
+      .then(
+        (next) => {
+          setReviews(next);
+          setRemoved(hide ? review : undefined);
+          setError(undefined);
+          setChanges((count) => count + 1);
+        },
+        (failure: unknown) =>
+          setError(failure instanceof Error ? failure.message : String(failure))
+      )
+      .finally(() => setBusy(undefined));
+  };
   // "Latest" is the newest release, the one the fixed link /latest leads to
   const latest = reviews?.find((review) => review.branch === null)?.id;
 
@@ -55,9 +76,29 @@ export function ReviewList() {
           </DSText>
         </header>
 
-        <BranchCompare onReviewReady={load} />
+        <BranchCompare onReviewReady={load} refresh={changes} />
 
         {error && <DSNotification variant='error'>{error}</DSNotification>}
+        {removed && (
+          <DSNotification
+            variant='success'
+            onClose={() => setRemoved(undefined)}
+            customActionArea={
+              <DSButton
+                type='button'
+                variant='outline'
+                size='small'
+                loading={busy === removed.id}
+                onClick={() => move(removed, false)}
+              >
+                Undo
+              </DSButton>
+            }
+          >
+            The review of the branch "{removed.title}" was removed from this
+            overview.
+          </DSNotification>
+        )}
         {!reviews && !error && (
           <DSSkeleton variant='multi-line' textLineCount={4} />
         )}
@@ -72,11 +113,15 @@ export function ReviewList() {
             {reviews.map((review) => {
               const status = REVIEW_STATUS[review.status];
               return (
-                <li key={review.id}>
+                <li key={review.id} className={styles.item}>
                   <DSLinkCard
                     href={`/r/${review.id}`}
                     className={styles.card}
-                    cardClassNames={{ footerWrapper: styles.cardFooter }}
+                    cardClassNames={{
+                      footerWrapper: styles.cardFooter,
+                      heading:
+                        review.branch !== null ? styles.beside : undefined,
+                    }}
                     heading={{
                       headingText: review.title,
                       headingTag: 'h2',
@@ -93,7 +138,7 @@ export function ReviewList() {
                     ]}
                     flagListAriaLabel='Status'
                     description={`${describeChanges(review.counts, review.texts)}. ${progress(review)}.`}
-                    metaData={`Created ${formatDate(review.createdAt)}`}
+                    metaData={`Created ${formatDate(review.createdAt)}${review.requestedBy ? `, requested by ${review.requestedBy}` : ''}`}
                     onClick={(event) => {
                       if (!event.metaKey && !event.ctrlKey && !event.shiftKey) {
                         event.preventDefault();
@@ -101,6 +146,23 @@ export function ReviewList() {
                       }
                     }}
                   />
+                  {review.branch !== null && (
+                    // Beside the card, not in it: the whole card is a link
+                    <div className={styles.remove}>
+                      <DSButton
+                        type='button'
+                        variant='ghost'
+                        size='small'
+                        iconName='cross'
+                        hideLabel
+                        tooltip='Remove from this overview'
+                        loading={busy === review.id}
+                        onClick={() => move(review, true)}
+                      >
+                        Remove the review of {review.title} from this overview
+                      </DSButton>
+                    </div>
+                  )}
                 </li>
               );
             })}

@@ -149,6 +149,8 @@ export interface ReviewSummary {
   rejected: number;
   /** Name of the Figma branch the review was requested for; null for a release */
   branch: string | null;
+  /** Who asked for the comparison of the branch; null for a release */
+  requestedBy: string | null;
 }
 
 /** queued until the workflow picks it up; unchanged when the branch renders like the published pages */

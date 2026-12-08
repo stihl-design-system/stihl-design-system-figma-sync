@@ -43,3 +43,18 @@
 .cardFooter {
   margin-block-start: auto;
 }
+
+.item {
+  position: relative;
+}
+
+// Sits in the top right corner of a branch review; the heading leaves room for it
+.remove {
+  position: absolute;
+  top: ds.$spacing-8;
+  right: ds.$spacing-8;
+}
+
+.beside {
+  padding-inline-end: ds.$spacing-32;
+}

@@ -32,6 +32,18 @@ export const api = {
       ({ reviews }) => reviews
     ),
   getReview: (id: string) => request<ReviewDetail>(`/api/reviews/${id}`),
+  /** Takes the review of a Figma branch off the overview; it stays reachable through its link */
+  hideReview: (id: string) =>
+    request<{ reviews: ReviewSummary[] }>(
+      `/api/reviews/${id}`,
+      undefined,
+      'DELETE'
+    ).then(({ reviews }) => reviews),
+  restoreReview: (id: string) =>
+    request<{ reviews: ReviewSummary[] }>(
+      `/api/reviews/${id}/restore`,
+      {}
+    ).then(({ reviews }) => reviews),
   decide: (
     id: string,
     input: {

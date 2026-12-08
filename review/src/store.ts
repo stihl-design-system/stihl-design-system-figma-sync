@@ -38,10 +38,12 @@ interface ReviewRow {
   accepted: number;
   rejected: number;
   branch: string | null;
+  requested_by: string | null;
 }
 
 const SUMMARY_COLUMNS = `r.id, r.created_at, r.title, r.counts, r.total, r.status, r.finished_at, r.finished_by,
   json_extract(r.header, '$.branch.name') AS branch,
+  (SELECT b.requested_by FROM branch_requests b WHERE b.review_id = r.id ORDER BY b.id DESC LIMIT 1) AS requested_by,
   (SELECT COUNT(*) FROM json_each(r.header, '$.texts')) AS texts,
   (SELECT COUNT(*) FROM decisions d WHERE d.review_id = r.id AND d.status = 'accepted') AS accepted,
   (SELECT COUNT(*) FROM decisions d WHERE d.review_id = r.id AND d.status = 'rejected') AS rejected`;
@@ -69,6 +71,7 @@ function toSummary(row: ReviewRow): ReviewSummary {
     accepted: row.accepted,
     rejected: row.rejected,
     branch: row.branch,
+    requestedBy: row.requested_by,
   };
 }
 
@@ -138,11 +141,32 @@ export async function listReviews(
 ): Promise<ReviewSummary[]> {
   const { results } = await db
     .prepare(
-      `SELECT ${SUMMARY_COLUMNS} FROM reviews r ORDER BY r.created_at DESC, r.id DESC LIMIT ?1`
+      `SELECT ${SUMMARY_COLUMNS} FROM reviews r WHERE r.hidden_at IS NULL
+       ORDER BY r.created_at DESC, r.id DESC LIMIT ?1`
     )
     .bind(limit)
     .all<ReviewRow>();
   return results.map(toSummary);
+}
+
+/**
+ * Takes the review of a Figma branch off the overview (`hidden`) or puts it
+ * back. False for the review of a release, which always stays.
+ */
+export async function hideReview(
+  db: D1Database,
+  id: string,
+  hidden: boolean,
+  now: string
+): Promise<boolean> {
+  const result = await db
+    .prepare(
+      `UPDATE reviews SET hidden_at = ?2
+       WHERE id = ?1 AND json_extract(header, '$.branch') IS NOT NULL`
+    )
+    .bind(id, hidden ? now : null)
+    .run();
+  return (result.meta.changes ?? 0) > 0;
 }
 
 export async function getSummary(
@@ -515,7 +539,8 @@ export async function queuedBranchRequests(
  * The branches whose last comparison still holds: the branch was not changed in
  * Figma since it was rendered, and no release was published since, so the
  * documentation it was compared with is the same. A request taken off the
- * list counts as well, its review is still there.
+ * list counts as well, its review is still there; a review taken off the
+ * overview does not, whoever misses it compares the branch again.
  */
 export async function currentComparisons(
   db: D1Database,
@@ -536,6 +561,7 @@ export async function currentComparisons(
        FROM branch_requests WHERE id IN (
          SELECT MAX(id) FROM branch_requests
          WHERE status IN ('done', 'unchanged') AND started_at IS NOT NULL AND finished_at IS NOT NULL
+           AND (review_id IS NULL OR review_id NOT IN (SELECT id FROM reviews WHERE hidden_at IS NOT NULL))
          GROUP BY branch_key)`
     ),
     db.prepare(

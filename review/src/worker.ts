@@ -28,6 +28,7 @@ import {
   getDecisions,
   getReview,
   getSummary,
+  hideReview,
   latestReviewId,
   listBranchRequests,
   listReviews,
@@ -661,13 +662,26 @@ async function route(
         );
   }
   const review = pathname.match(
-    /^\/api\/reviews\/([0-9a-f-]+)(?:\/(decisions|finish|reopen|captions))?$/
+    /^\/api\/reviews\/([0-9a-f-]+)(?:\/(decisions|finish|reopen|captions|restore))?$/
   );
   if (review?.[1]) {
     const [, id, action] = review;
     if (!action && method === 'GET') {
       const detail = await getReview(env.DB, id);
       return detail ? json(detail) : fail(404, 'Review not found');
+    }
+    // Off the overview and back; the review itself and its link stay
+    const hide = !action && method === 'DELETE';
+    if (hide || (action === 'restore' && method === 'POST')) {
+      if (!(await getSummary(env.DB, id))) {
+        return fail(404, 'Review not found');
+      }
+      return (await hideReview(env.DB, id, hide, new Date().toISOString()))
+        ? json({ reviews: await listReviews(env.DB) })
+        : fail(
+            409,
+            'Only the review of a Figma branch can be removed from the overview'
+          );
     }
     if (action === 'decisions' && method === 'POST') {
       return decide(request, env, id);

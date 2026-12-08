@@ -75,10 +75,12 @@ function progress(
 interface BranchCompareProps {
   /** A comparison ended with a review, so the list of reviews has a new entry */
   onReviewReady: () => void;
+  /** Changes when a branch review left or returned to the overview; the branches are read again */
+  refresh: number;
 }
 
 /** Lets the reviewer compare a branch of a Figma file with the published documentation */
-export function BranchCompare({ onReviewReady }: BranchCompareProps) {
+export function BranchCompare({ onReviewReady, refresh }: BranchCompareProps) {
   const { withName } = useReviewer();
   const { queueDSToastMessage } = useDSToast();
   const [overview, setOverview] = useState<BranchOverview>();
@@ -123,7 +125,7 @@ export function BranchCompare({ onReviewReady }: BranchCompareProps) {
         setError(failure instanceof Error ? failure.message : String(failure))
       );
   }, [show]);
-  useEffect(load, [load]);
+  useEffect(load, [load, refresh]);
 
   const waiting = overview?.requests.some(isOpen) ?? false;
   useEffect(() => {

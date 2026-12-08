@@ -893,6 +893,59 @@ describe('review worker', () => {
       }
     });
 
+    it('names who asked for a branch review and takes it off the overview on request', async () => {
+      const BRANCH_REVIEW = 'aaaaaaa-ccccccc';
+      const listed = async () =>
+        (
+          (await (await call('/api/reviews')).json()) as {
+            reviews: ReviewSummary[];
+          }
+        ).reviews.map(({ id, requestedBy }) => [id, requestedBy]);
+      await publish();
+      await sendBranches();
+      await request();
+      const [job] = await queued();
+      await report({ id: job?.id, status: 'running' });
+      await call('/api/reviews', {
+        json: {
+          ...manifest(IMAGES),
+          title: BRANCH.name,
+          head: { sha: 'c'.repeat(40), subject: 'branch', date: '' },
+          branch: BRANCH,
+        },
+        headers: PIPELINE,
+      });
+      await report({ id: job?.id, status: 'done', reviewId: BRANCH_REVIEW });
+      expect(await listed()).toEqual(
+        expect.arrayContaining([
+          [BRANCH_REVIEW, 'Ada'],
+          [ID, null],
+        ])
+      );
+
+      // A release is what the page is for
+      expect(
+        (await call(`/api/reviews/${ID}`, { method: 'DELETE' })).status
+      ).toBe(409);
+      expect(
+        (await call(`/api/reviews/${BRANCH_REVIEW}`, { method: 'DELETE' }))
+          .status
+      ).toBe(200);
+      expect(await listed()).toEqual([[ID, null]]);
+      // Its link still works, and the branch can be compared anew without a second thought
+      expect((await call(`/api/reviews/${BRANCH_REVIEW}`)).status).toBe(200);
+      expect((await overview()).compared).toEqual({});
+
+      const restored = await call(`/api/reviews/${BRANCH_REVIEW}/restore`, {
+        json: {},
+      });
+      expect(restored.status).toBe(200);
+      expect(await listed()).toHaveLength(2);
+      expect((await overview()).compared[BRANCH.key]?.reviewId).toBe(
+        BRANCH_REVIEW
+      );
+    });
+
     it('keeps the review of a branch apart from the releases', async () => {
       env.NOTIFY_WEBHOOK_URL = WEBHOOK;
       await publish();
