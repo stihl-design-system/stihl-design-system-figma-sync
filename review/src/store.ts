@@ -458,19 +458,28 @@ export async function getBranchTiming(
       .all<{ startedAt: string }>(),
     db
       .prepare(
-        `SELECT source, started_at AS startedAt, finished_at AS finishedAt FROM branch_requests
-         WHERE status IN ('done', 'unchanged') AND started_at IS NOT NULL AND finished_at IS NOT NULL
+        `SELECT source, status, started_at AS startedAt, finished_at AS finishedAt FROM branch_requests
+         WHERE started_at IS NOT NULL AND finished_at IS NOT NULL
          ORDER BY id DESC LIMIT ?1`
       )
       .bind(RECENT_RENDERINGS)
-      .all<{ source: string; startedAt: string; finishedAt: string }>(),
+      .all<{
+        source: string;
+        status: BranchRequestStatus;
+        startedAt: string;
+        finishedAt: string;
+      }>(),
   ]);
   return {
     runs: runs.results.map(({ startedAt }) => startedAt),
-    renderings: renderings.results.map(({ source, startedAt, finishedAt }) => ({
-      source,
-      seconds: (Date.parse(finishedAt) - Date.parse(startedAt)) / 1000,
-    })),
+    renderings: renderings.results
+      .map(({ source, status, startedAt, finishedAt }) => ({
+        source,
+        seconds: (Date.parse(finishedAt) - Date.parse(startedAt)) / 1000,
+        completed: status !== 'failed',
+      }))
+      // A request the page gave up on was not measured
+      .filter(({ seconds }) => seconds < STALE_RUN_MS / 1000),
   };
 }
 

@@ -14,8 +14,11 @@ const MIN_RUN_GAPS = 3;
 export interface BranchTiming {
   /** Starts of the workflow runs, newest first */
   runs: string[];
-  /** Renderings that ended with a result, newest first */
-  renderings: { source: string; seconds: number }[];
+  /**
+   * Renderings that ended, newest first. One that failed on the way was not
+   * `completed`: it would have taken at least as long as it ran.
+   */
+  renderings: { source: string; seconds: number; completed: boolean }[];
   /** Documented pages per Figma file, by its id in components.config.json */
   documents: Record<string, number>;
 }
@@ -42,20 +45,26 @@ export function runIntervalSeconds({ runs }: BranchTiming): number {
     : (gaps[Math.ceil(gaps.length * 0.75) - 1] ?? DEFAULT_RUN_INTERVAL_SECONDS);
 }
 
-/** How long rendering a branch of this Figma file takes: as the last times, else by its number of pages */
+/**
+ * How long rendering a branch of this Figma file takes: the longest of the last
+ * times, else by its number of pages. The longest, because Figma renders the
+ * images of a branch that changed from scratch and hands them out much faster
+ * when the same state is asked for again; the changed branch is what people
+ * compare.
+ */
 export function renderSeconds(source: string, timing: BranchTiming): number {
-  const measured = sorted(
-    timing.renderings
-      .filter((rendering) => rendering.source === source)
-      .slice(0, RECENT_RENDERINGS)
-      .map(({ seconds }) => seconds)
-  );
-  const median = measured[Math.floor(measured.length / 2)];
-  if (median !== undefined) {
-    return median;
-  }
+  const recent = timing.renderings
+    .filter((rendering) => rendering.source === source)
+    .slice(0, RECENT_RENDERINGS);
+  const completed = recent.filter((rendering) => rendering.completed);
   const documents = timing.documents[source];
-  return documents ? documents * SECONDS_PER_DOCUMENT : DEFAULT_RENDER_SECONDS;
+  const usual =
+    completed.length > 0
+      ? Math.max(...completed.map(({ seconds }) => seconds))
+      : documents
+        ? documents * SECONDS_PER_DOCUMENT
+        : DEFAULT_RENDER_SECONDS;
+  return Math.max(usual, ...recent.map(({ seconds }) => seconds));
 }
 
 /** From a request to its result when nothing else is waiting, in seconds */

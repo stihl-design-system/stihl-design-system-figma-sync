@@ -788,9 +788,23 @@ describe('review worker', () => {
         await report({ id: job?.id, status: 'done', reviewId: ID });
         expect((await overview()).requests[1]?.expectedAt).toBeUndefined();
         // What was measured replaces the assumptions: runs up to 7 minutes apart, 210 s of rendering
-        expect((await overview()).usualSeconds['core-components']).toBe(
-          420 + 90 + 210
-        );
+        const usual = async () => (await overview()).usualSeconds;
+        expect((await usual())['core-components']).toBe(420 + 90 + 210);
+
+        // A rendering that failed after 10 minutes would have taken at least as long
+        const [other] = await queued();
+        at(37);
+        await report({ id: other?.id, status: 'running' });
+        at(47);
+        await report({ id: other?.id, status: 'failed', message: 'Push' });
+        expect((await usual()).typography).toBe(420 + 90 + 600);
+        // One that failed at once says nothing
+        await request();
+        const [again] = await queued();
+        await report({ id: again?.id, status: 'running' });
+        at(47.1);
+        await report({ id: again?.id, status: 'failed', message: '404' });
+        expect((await usual())['core-components']).toBe(420 + 90 + 210);
       } finally {
         vi.useRealTimers();
       }
