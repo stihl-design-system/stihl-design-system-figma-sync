@@ -12,12 +12,13 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: IBnCJCtr9fnRiNrlNqKy6S
 figmaNodeId: 26:3
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:58:15.727Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26-3
+figmaVersion: "2431019424142470362"
+figmaVersionLabel: "Branch: DS-519 I Design I Web I Flush alignment standalone links"
+figmaVersionCreatedAt: 2026-12-09T15:03:02Z
+syncedAt: 2026-12-09T17:53:37.907Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/IBnCJCtr9fnRiNrlNqKy6S/Branch?node-id=26-3
 ---
 
 # Spinner
@@ -30,8 +31,6 @@ Overview:
 - Use them when retrieving data or performing slow computations.
 
 ![Spinner](spinner/spinner-26-103.png)
-
-_Figure: The four Spinner sizes in a purple dashed frame, from top to bottom: "small 16px", "medium 32px", "large 40px" and "x-large 64px", each a ring of dashes growing in size and dash thickness, with the note "inherit": "use different spinner sizes depending on the usecase"._
 
 ### Further guidelines
 
