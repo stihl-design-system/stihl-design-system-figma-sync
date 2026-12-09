@@ -15,12 +15,13 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: IBnCJCtr9fnRiNrlNqKy6S
 figmaNodeId: 860:2728
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:57:47.136Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=860-2728
+figmaVersion: "2430959986079986963"
+figmaVersionLabel: "Branch: DS-519 I Design I Web I Flush alignment standalone links"
+figmaVersionCreatedAt: 2026-12-09T11:47:14Z
+syncedAt: 2026-12-09T12:26:00.580Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/IBnCJCtr9fnRiNrlNqKy6S/Branch?node-id=860-2728
 ---
 
 # Radio Group
@@ -36,11 +37,7 @@ Overview:
 
 ![Radio Group](radio-group/radio-group-1007-26.png)
 
-_Figure: Overview of the Radio Group in the orientations vertical and horizontal, each with show title false and true. Every group has the "Radio Group Legend" with a description text and radio items labelled "Radio Label", with the first item selected (orange filled), and with show title true the labels are bold and each has its own hint text. Variation examples below show the invalid state with the red warning icon and "System Feedback Message" above red-outlined radios, a disabled last item, and the variants "Show checked hint", "Show checked hint + images" and "Show title + images", where image placeholders sit to the right of the labels._
-
 ![Radio Group](radio-group/radio-group-860-2774.png)
-
-_Figure: "Building Element Radio Item" state matrix. Columns are default, hover/pressed, focus and disabled; rows are "checked: false", "checked: true", "invalid: true checked: false" and "invalid: true checked: true", each as a plain "Radio Label" and as a bold label with a hint text. Hover/pressed adds a grey fill, focus a dark outer ring, invalid a red ring, checked an orange dot, and disabled is greyed out with no invalid variants. Below, "Show label" true/false and "Show checked hint" true/false show the label hidden or the hint shown only when checked._
 
 ### Further guidelines
 
@@ -74,8 +71,6 @@ Contribute to improving this component by sharing your feedback, asking question
 
 ![Radio Group](radio-group/radio-group-1310-8800.png)
 
-_Figure: Anatomy of a vertical Radio Group with numbered callouts: 1 points at the "Radio Group Legend", 2 at the info button next to the legend, 3 at the hint text below it, 4 at the "System Feedback Message" with a red warning icon, and 5 at the first "Radio Label" item, which is selected, followed by four unselected "Radio Label" items._
-
 #### Radio Item
 
 1. **Radio (Selected)** The active, chosen state of the radio option.
@@ -85,8 +80,6 @@ _Figure: Anatomy of a vertical Radio Group with numbered callouts: 1 points at t
 1. **Hint (optional)** Provides additional guidance, context, or clarification.
 
 ![Radio Item](radio-group/radio-item-1426-4418.png)
-
-_Figure: Anatomy of the Radio Item with callouts: 1 points at the selected radio (orange dot), 2 at the unselected radio (empty circle), 3 at the "Radio Label" text, 4 at two image placeholders to the right of the label, and 5 at the hint text below the label of a selected item._
 
 ### Orientation
 
@@ -98,8 +91,6 @@ _Figure: Anatomy of the Radio Item with callouts: 1 points at the selected radio
 
 ![Vertical (default)](radio-group/vertical-default-1310-9064.png)
 
-_Figure: Vertical radio group with the legend "Radio Group Legend" and the description "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras nunc amet mauris turpis magna. Quisque ut mi rhoncus eget." Below it three radio items stacked vertically, each labelled "Radio Label lorem ipsum dolor sit amet, consectetur", the first selected and the other two unselected._
-
 #### Horizontal
 
 - Consider the horizontal orientation when there are three or fewer radio buttons and the labels are short.
@@ -107,8 +98,6 @@ _Figure: Vertical radio group with the legend "Radio Group Legend" and the descr
 > **Note:** Images and hints are not supported in the horizontal layout.
 
 ![Horizontal](radio-group/horizontal-1310-9044.png)
-
-_Figure: Horizontal radio group with the legend "Radio Group Legend" and a hint text, followed by two short "Radio Label" radio buttons placed side by side. The first is selected, the second is unselected._
 
 ### Sizing
 
@@ -120,13 +109,9 @@ To ensure good readability the maximum width should not exceed 544px (16px\*34em
 
 ![Maximum width of text container](radio-group/maximum-width-of-text-container-36086-14144.png)
 
-_Figure: Do example: a radio item with a long label text ("Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.") wrapping over four lines, with two image placeholders to its right. A dimension line below spans the full width of radio, text and images and is labelled "max. 544px", the maximum width of the text container._
-
 Do not exceed 544px, even when the module or grid is wider.
 
 ![Maximum width of text container](radio-group/maximum-width-of-text-container-36086-14164.png)
-
-_Figure: Don't example: a radio button with a long label stretched over two wide lines, with a measurement line marked "greater than 544px". The text container is wider than the 544px maximum, which hurts readability._
 
 ### Images
 
@@ -139,8 +124,6 @@ Images support two alignment options relative to the label:
 
 ![Alignment](radio-group/alignment-15589-1584.png)
 
-_Figure: Two radio groups with the legend "Radio Group Legend", hint text and payment logos (Mastercard, Visa, PayPal, Klarna) as images. Callout 1 (Hug): the logos sit directly next to each label. Callout 2 (Fill): the logos are aligned to the far right edge of the container, marked by a dashed vertical line._
-
 #### Maximum height
 
 **(Payment) logos:**
@@ -152,15 +135,11 @@ Do:
 
 ![Maximum height](radio-group/maximum-height-15589-1688.png)
 
-_Figure: Radio group with legend, hint text and payment logos (Mastercard, Visa, PayPal, Klarna) next to the labels "Radio Label" and "Lorem consectetur adipiscing elit nunc amet". A vertical measurement beside the Visa logo is marked "max.32px", the maximum image height._
-
 #### Function icons
 
 Don’t insert function icons in the image area, as functional icons width a height of 32px lack hierarchy and therefore do not mesh well.
 
 ![Function icons](radio-group/function-icons-15944-2022.png)
-
-_Figure: Don't example: a radio group where function icons (calendar and clock, lock, coffee cup) are placed in the image area next to the "Radio Label" labels. Function icons lack hierarchy at this size and do not mesh well with the radio group; only logos or images belong there._
 
 ## Content and Assets
 
@@ -173,8 +152,6 @@ _Figure: Don't example: a radio group where function icons (calendar and clock, 
 
 ![Amount of radio buttons](radio-group/amount-of-radio-buttons-1310-10275.png)
 
-_Figure: Two radio groups with the legend "Radio Group Legend" and hint text. The upper one is horizontal with two "Radio Label" options, the lower one is vertical with five "Radio Label" options, the first selected, showing the range of two to about five options._
-
 ### Overflow behaviour
 
 - Optimize labels to minimize text overflow.
@@ -182,15 +159,11 @@ _Figure: Two radio groups with the legend "Radio Group Legend" and hint text. Th
 
 ![Overflow behaviour](radio-group/overflow-behaviour-36292-38386.png)
 
-_Figure: Vertical radio group with legend and hint text. The first label is long and wraps onto a second line ("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras nunc amet mauris"); a dashed horizontal line marks the first text line, to which the radio element is aligned. Two further "Radio Label" options follow._
-
 ### Long texts
 
 **Attention:** Always test the length of the copy on a mobile device.
 
 ![Long texts](radio-group/long-texts-1310-10441.png)
-
-_Figure: Mobile page mockup with the STIHL header, "MENU" bar, breadcrumb "Startseite \> Produkt- und Zubehörberater" and the heading "LOREM IPSUM", followed by a vertical radio group with legend and hint. The first selected option has a long label wrapping onto two lines, followed by two "Radio Label" options, illustrating that label length must be tested on mobile._
 
 ### Required and optional indicators
 
@@ -203,8 +176,6 @@ _Figure: Mobile page mockup with the STIHL header, "MENU" bar, breadcrumb "Start
 
 ![Required and optional indicators](radio-group/required-and-optional-indicators-5680-9487.png)
 
-_Figure: Two horizontal Radio Groups, each with a legend, a hint ("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras nunc amet mauris turpis magna. Quisque ut mi rhoncus eget.") and two options labelled "Radio Label", the first selected. Callout 1 points at the legend "Radio Group Legend\*", where the asterisk marks the group as required; callout 2 points at the legend "Radio Group Legend (optional)", where the suffix marks the group as optional._
-
 ### Bold labels when hints are visible
 
 When all hints are shown, labels should be displayed in bold to help users scan the options more quickly.
@@ -214,8 +185,6 @@ To enable this behavior, set “**Show title**” to **true**.
 **Tip:** Ensure that hints are of similar length to maintain visual balance and readability.
 
 ![Bold labels when hints are visible](radio-group/bold-labels-when-hints-are-visible-15589-1946.png)
-
-_Figure: Vertical radio group with show title true. The legend "Which of the following characteristics do you believe contributes the most to the creation of your garden?" is followed by the description "Choose the one that resonates the most:", then five radio items with bold labels each followed by a hint: "Plant Diversity" (selected, Variety of plants ensuring seasonal interest and visual appeal.), "Design and Layout" (Structured, balanced layout for organized, aesthetic garden spaces.), "Functional Areas" (Designated sections for flowers, vegetables, and other plants.), "Water Features" (Ponds, fountains add visual, auditory interest; promote relaxation.) and "Wildlife Attraction" (Brd feeders, insect hotels enhance biodiversity, garden liveliness.)._
 
 ### Prompting the user with a call to action
 
@@ -228,8 +197,6 @@ _Figure: Vertical radio group with show title true. The legend "Which of the fol
 
 ![Prompting the user with a call to action](radio-group/prompting-the-user-with-a-call-to-action-23123-9795.png)
 
-_Figure: Vertical radio group with the question legend "Which of the following characteristics do you believe contributes the most to the creation of your garden?" and five radio items with bold labels and hints ("Plant Diversity", "Design and Layout", "Functional Areas", "Water Features", "Wildlife Attraction"). Callout 1 points from the left at the description line "Choose the one that resonates the most:", where an action verb is used; callout 2 points from the right at the colon at the end of that line._
-
 ### The hint appears on activation
 
 In some cases, the information is secondary and appears after the Radio Button is activated.
@@ -239,8 +206,6 @@ The hint disappears again, when another Radio Button is activated. Read the[ mot
 **Tip:** Perform a usability test to check if the information can really be left out of first sight.
 
 ![The hint appears on activation](radio-group/the-hint-appears-on-activation-15589-2284.png)
-
-_Figure: Two states of a vertical Radio Group with the legend "Radio Group Legend" and five options labelled "Radio Label", connected by an arrow. On the left no option is selected and no hint is shown. On the right the first option is selected and its hint ("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras nunc amet mauris turpis magna. Quisque ut mi rhoncus eget.") appears below its label, pushing the other options down._
 
 ## Behavior
 
@@ -256,8 +221,6 @@ If applicable, provide an opt-out option (e.g., “Other” or “None of the ab
 
 ![One choice](radio-group/one-choice-1310-10905.png)
 
-_Figure: Three steps of one vertical Radio Group with the legend "Radio Group Legend" and the hint "Lorem ipsum dolor sit amet.", connected by arrows. First step: "Option A", "Option B" and "Option C", none selected. Second step: "Option A" is selected and the third option is now "Other". Third step: "Other" is selected and "Option A" is deselected, showing that only one option can be active at a time and a selection is changed only by choosing another option._
-
 ### System feedback
 
 Feedback always refers to the full list, instead to one single Radio Button.
@@ -266,15 +229,11 @@ Feedback always refers to the full list, instead to one single Radio Button.
 
 ![System feedback](radio-group/system-feedback-1310-11644.png)
 
-_Figure: Vertical Radio Group in the invalid state with the legend "Radio Group Legend" and a hint ("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras nunc amet mauris turpis magna. Quisque ut mi rhoncus eget."). Below the hint a red error icon with the "System Feedback Message" applies to the whole list, and all three "Radio Label" options have red outlined radio buttons._
-
 ### Click behavior
 
 The entire option is clickable, including the label and image, not just the radio button itself.
 
 ![Click behavior](radio-group/click-behavior-1310-11560.png)
-
-_Figure: Horizontal Radio Group with the legend "Radio Group Legend", a hint and three options labelled "Radio Label", the middle one selected. Each radio button and its label are highlighted with a light orange background to show the whole option is clickable, and a hand cursor hovers over the label of the third option._
 
 ## Examples
 
@@ -283,8 +242,6 @@ _Figure: Horizontal Radio Group with the legend "Radio Group Legend", a hint and
 Radio Groups are used in combination with Radio Groups with Images within the Digital Advisors.
 
 ![Product Advisors](radio-group/product-advisors-44214-4455.png)
-
-_Figure: Full STIHL web page of the Bar & Chain Advisor, in which radio groups are used together with image radio groups. It shows the STIHL header with logo, "Search Site" field, Contact, Dealer, Wishlist, Cart (badge 3), STIHL World and Login, the navigation bar (Products, Accessories, Professionals, Advice, Support), the breadcrumb "Home / Product-Advisors / Bar-and-Chain-Advisor" and the title "STIHL BAR & CHAIN ADVISOR". The section "1. SEARCH" asks "What are you looking for?\*" with three image radios, "Saw Chain" (selected), "Guide Bar" and "Guide bar and Saw Chain", followed by the radio group "I need the Saw Chain for ..." with "STIHL" (selected) and "a different supplier", and a "Next" button with a right arrow. A vertical stepper on the right lists 1 Search (current), 2 Device Selection, 3 Technical Specification, 4 Usage (Optional) and 5 Recommendation._
 
 ## Radio Group with Image
 
@@ -297,15 +254,9 @@ Overview:
 
 ![Radio Group with Image](radio-group/radio-group-with-image-41031-17996.png)
 
-_Figure: Radio Group with Image shown twice, each with the legend "Radio Group Legend", a hint and four image options in one row, the first selected. With "show title: false" each option has a regular "Radio Label" beside its radio button and no hint. With "show title: true" the "Radio Label" is bold and a hint ("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras nunc amet mauris turpis magna. Quisque ut mi rhoncus eget.") appears under each label._
-
 ![Radio Group with Image](radio-group/radio-group-with-image-41996-6851.png)
 
-_Figure: Variation examples of Radio Group with Image, stacked vertically, each with image placeholders and "Radio Label" options, the first selected: "legend only" (legend, no hint), "legend + hint", "invalid true" (red "System Feedback Message" and red outlined radio buttons on the first two options), "info button true" (info icon after the legend), "title true" (bold labels with a hint under each), "4 items", "3 items" (wider images) and "2 items" (widest images)._
-
 ![Radio Group with Image](radio-group/radio-group-with-image-40938-4281.png)
-
-_Figure: Building Element Radio with Image shown as a matrix of purple placeholder images, each with a radio and a "Radio Label", once without and once with a hint text. Columns are the states default, hover/pressed, focus and disabled (disabled is faded), rows are selected false, selected true, invalid true selected false and invalid true selected true (invalid has a red radio, no disabled column). Below, Radio Image Stroke compares show stroke: false and show stroke: true, and Radio Image Aspect Ratios shows the image at 1:1, 4:3, 3:2 and 16:9._
 
 ### Further guidelines
 
@@ -342,8 +293,6 @@ Contribute to improving this component by sharing your feedback, asking question
 
 ![Radio Group with Image](radio-group/radio-group-with-image-41031-17618.png)
 
-_Figure: Radio Group with Image with three items, each a placeholder image above a radio, a bold "Radio Label" and a hint, the first one selected. Above the items are the "Radio Group Legend" with an info icon, a hint text and a red "System Feedback Message". Callout 1 points at the legend, 2 at the info button, 3 at the hint below the legend, 4 at the system feedback message and 5 at the hint of a radio item._
-
 #### Radio Item
 
 1. **Image** Displays images or illustrations, representing the option. They support various aspect ratios.
@@ -354,8 +303,6 @@ _Figure: Radio Group with Image with three items, each a placeholder image above
 1. **Hint (Optional)** Provides additional guidance, context, or clarification.
 
 ![Radio Item](radio-group/radio-item-41031-17588.png)
-
-_Figure: Anatomy of a Radio Item in three variants: a selected radio with the label "Radio Label", an unselected radio with the label, and a selected radio with a bold label and a hint text below. Callout 1 points at the image, 2 at the selected radio, 3 at the unselected radio, 4 at the label, 5 at the label used as a title, and 6 at the hint._
 
 ### Scaling
 
@@ -368,13 +315,9 @@ The Radio Items scale evenly to fill the available container width, always left-
 
 ![Scaling](radio-group/scaling-42001-12749.png)
 
-_Figure: Four diagrams of how Radio Items scale within a page grid. Callout 1: three items each marked "fill" share the "container width" evenly. Callout 2: two items marked "fill (max.400px)" stop growing at 400 px and stay left-aligned in a wider container. Callout 3: items marked "fill (min.160px)" shrink to 160 px and wrap into two rows in a narrow container. Callout 4: a single item with image, radio and label where the image scales proportionally._
-
 > **Manual Pixel Alignment (Figma Bug)** Sometimes the component creates fractional pixel heights when scaling up and down. This is a known Figma issue. **Workaround:** Manually adjust the component’s height to a whole pixel value (rounded up or down). Enable “Lock aspect ratio” to prevent the component from reverting to fractional dimensions when resizing.
 
 ![Scaling](radio-group/scaling-41296-3991.png)
-
-_Figure: Two copies of the same radio item (placeholder image above an unselected radio with "Radio Label") with their Figma height fields. The left one has a fractional height of 138.67 set to Hug. The right one has the rounded whole-pixel height 139 with the lock aspect ratio option enabled, as the workaround for fractional heights._
 
 ### Responsive behaviour
 
@@ -389,13 +332,9 @@ The component automatically adapts to the width of its container. It uses a hori
 
 ![Alignment and Wrapping](radio-group/alignment-and-wrapping-41031-17631.png)
 
-_Figure: Radio Group with Image with legend and hint in two layouts. Callout 1: horizontal alignment with four items side by side in one row (first one selected). Callout 2: wrapping, where on narrower widths the items wrap into a 2x2 grid and in an even narrower container stack vertically._
-
 > The component features two **📐 layout helpe**r that should be used too ensure the correct item size when they wrap: Use **📐 layout helper** 1 **+ 📐 layout help**er2 to fill two empty item slots U**se 📐 layout help**er 1 to fill one empty item slot
 
 ![Alignment and Wrapping](radio-group/alignment-and-wrapping-42031-13562.png)
-
-_Figure: Two wrapped Radio Groups showing the layout helper. Callout 1: four items in a three-column layout where the second row has one item plus dashed placeholders "layout helper 1" and "layout helper 2" filling the two empty slots. Callout 2: three items in a two-column layout where the second row has one item plus a dashed "layout helper 1" filling the one empty slot._
 
 #### Spacing
 
@@ -406,8 +345,6 @@ Remeber applying the correct **Variable Mode** in your designs.
 [See all Spacing Guidelines →](https://www.figma.com/design/JyyYtoCYbtJrzqHs38OXSQ/Grid---Spacing-%F0%9F%A7%AE?node-id=2-1934&t=ZxWmeoCh3JbSEpcm-4)
 
 ![Spacing](radio-group/spacing-42158-7583.png)
-
-_Figure: Radio Group Legend with a hint above four radio items in a row (first one selected). The horizontal gap between each pair of neighbouring items is highlighted and labelled "spacing-dynamic-xs", the dynamic spacing token used between items._
 
 ### Placement
 
@@ -421,8 +358,6 @@ The Radio Group with Image is ideally placed within the appropriate Grid Content
 
 ![Placement](radio-group/placement-41652-10397.png)
 
-_Figure: Three page layouts with a Radio Group with Image placed in grid content areas. Callout 1: four items spanning the full grid width, labelled "main". Callout 2: three items in a narrow column, left-aligned ("Narrow left") or centered ("Narrow center"). Callout 3: four items in the "Two Thirds" area with "Back" and "Next" buttons below and a stepper on the right._
-
 ## Content and Assets
 
 > Most of the “Formatting and Construction” guidelines from the Radio Group component apply, see above.
@@ -435,16 +370,12 @@ _Figure: Three page layouts with a Radio Group with Image placed in grid content
 
 ![Amount of Text](radio-group/amount-of-text-41079-65119.png)
 
-_Figure: Two Radio Groups with the legend "Wonach suchen Sie?" and three photo options: "Sägekette" (selected), "Führungsschiene" and "Sägekette und Führungsschiene". The first has only short labels, the second has bold labels with a three-line hint each. Callout 1 points at the legend (one line, two at most), 2 at the label (short, one line, two at most), and 3 at the hint (optional, maximum three lines)._
-
 **Don’t use text elements inconsistently.**
 
 1. Don’t omit labels—radio items always require clear text context.
 1. Don’t mix different label types within the same row; if one item uses a hint, apply hints consistently across all items.
 
 ![Amount of Text](radio-group/amount-of-text-41328-12996.png)
-
-_Figure: Don't example with two image radio groups. Callout 1 marks the legend "Welche Art der Vegetation möchten Sie bearbeiten?" above two image radio items that have no labels at all (first selected), and callout 2 marks "Wonach suchen Sie?" with items "Sägekette" (plain label) and "Führungsschiene" (bold label plus a hint), which mixes label types within one row; labels must always be present and label types consistent._
 
 ### Usage of Images and Illustrations
 
@@ -460,8 +391,6 @@ _Figure: Don't example with two image radio groups. Callout 1 marks the legend "
 
 ![Usage of Images and Illustrations](radio-group/usage-of-images-and-illustrations-41079-65173.png)
 
-_Figure: Two image radio groups. Callout 1 marks the first group "Wonach suchen Sie?" with photographic images and the options "Sägekette" (selected), "Führungsschiene" and "Sägekette und Führungsschiene"; callout 2 marks the second group "Welche Steigung weist Ihre Rasenfläche auf?" with light line illustrations of a robotic mower and the options "Die Rasenfläche hat keine Steigung." (selected) and "Die Rasenfläche ist leicht hügelig."; callout 3 points with a magnified detail at the thin grey outline around an illustration, used because the illustration has a light background._
-
 ## Examples
 
 ### Product Advisors
@@ -469,5 +398,3 @@ _Figure: Two image radio groups. Callout 1 marks the first group "Wonach suchen 
 Radio Groups with Images are mainly used within the Digital Advisors. Including images and illustrations helps users more quickly recognize and select the right option.
 
 ![Product Advisors](radio-group/product-advisors-41704-13135.png)
-
-_Figure: Full STIHL web page of the Bar & Chain Advisor, in which a radio group with images is used within the digital advisor. It shows the STIHL header with logo, "Search Site" field, Contact, Dealer, Wishlist, Cart (badge 3), STIHL World and Login, the navigation bar (Products, Accessories, Professionals, Advice, Support), the breadcrumb "Home / Product-Advisors / Bar-and-Chain-Advisor" and the title "STIHL BAR & CHAIN ADVISOR". Under "1. SEARCH" the question "What are you looking for?\*" offers three radios with photos above them, "Saw Chain" (selected), "Guide Bar" and "Guide bar and Saw Chain", followed by the plain radio group "I need the Saw Chain for ..." with "STIHL" (selected) and "a different supplier", and a "Next" button with a right arrow. A vertical stepper on the right lists 1 Search (current), 2 Device Selection, 3 Technical Specification, 4 Usage (Optional) and 5 Recommendation._
