@@ -34,7 +34,7 @@ Design wants to see what a branch changes before it is merged, on the same page 
 
 ## Highlighting changes
 
-"Highlight diff" colours the changed pixels in a bright violet that is not part of the design system palette, so it cannot be mistaken for content of a board. The page computes the overlay in the browser with the same comparison the review was built with. Anti-aliased pixels are not counted as changes; for display, those connected to a changed pixel are coloured too, otherwise a moved text shows as a broken outline.
+"Highlight diff" colours the changed pixels in a bright violet that is not part of the design system palette, so it cannot be mistaken for content of a board. The page computes the overlay in the browser with the same comparison the review was built with. Anti-aliased pixels are not counted as changes; for display, those connected to a changed pixel are coloured too, otherwise a moved text shows as a broken outline. The highlight lies on the new version only: the right pane side by side, the right part of the swipe, "After" when blinking, and in the onion skin it fades with the new version. The previous version stays as it was published, so a change can be checked against an unmarked original.
 
 ## What the design system did not cover
 

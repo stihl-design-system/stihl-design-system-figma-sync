@@ -91,13 +91,19 @@ export function CompareStage({
     ) : null;
   };
 
-  const overlay = (always = false): ReactNode =>
+  /**
+   * The changed pixels in the highlight colour. They mark what is new, so they
+   * only ever lie on the new version: the previous one stays as it was
+   * published, for comparing against.
+   */
+  const overlay = (always = false, style?: CSSProperties): ReactNode =>
     (highlight || always) && comparison.maskUrl ? (
       <img
         className={styles.mask}
         src={comparison.maskUrl}
         width={comparison.width}
         height={comparison.height}
+        style={style}
         alt=''
         draggable={false}
       />
@@ -146,23 +152,14 @@ export function CompareStage({
       board(
         <>
           {layer(blink)}
-          {overlay()}
+          {blink === 'after' && overlay()}
         </>
       )
     );
   } else if (view === 'side') {
     panes = (
       <>
-        {pane(
-          'before',
-          { left: 'Before' },
-          board(
-            <>
-              {layer('before')}
-              {overlay()}
-            </>
-          )
-        )}
+        {pane('before', { left: 'Before' }, board(layer('before')))}
         {pane(
           'after',
           { left: 'After' },
@@ -188,12 +185,7 @@ export function CompareStage({
       'swipe',
       { left: 'Before', right: 'After' },
       <>
-        {board(
-          <>
-            {layer('before')}
-            {overlay()}
-          </>
-        )}
+        {board(layer('before'))}
         <div
           className={styles.clip}
           style={{ clipPath: `inset(0 0 0 ${swipe * 100}%)` }}
@@ -255,7 +247,8 @@ export function CompareStage({
         <>
           {layer('before')}
           {layer('after', { opacity })}
-          {overlay()}
+          {/* Fades with the new version, so the previous one alone shows no highlight */}
+          {overlay(false, { opacity })}
         </>
       )
     );
