@@ -1,0 +1,25 @@
+{
+  "components": [
+    {
+      "id": "60964:15244",
+      "key": "cfe39a0ffbd6aa92080f7e1c5c100ad209a44b87",
+      "name": "carousel",
+      "properties": [
+        {"name":"slot: visible items","id":"60964:53","type":"SLOT"},
+        {"name":"slot: peek","id":"60964:62","type":"SLOT"},
+        {"name":"variant","type":"VARIANT","options":["single item","multi item"]},
+        {"name":"breakpoint","type":"VARIANT","options":["xl","l","m","s"]}
+      ],
+      "variants": [
+        {"id":"60964:15243","key":"0ce561ffd38615c6ac61e0cf38ff6f38525c9b6a","name":"variant=single item, breakpoint=xl"},
+        {"id":"60964:15241","key":"6062463cdb48a5d362f528902d10824248e7435a","name":"variant=single item, breakpoint=l"},
+        {"id":"60964:15242","key":"9b0c085bacfcc07596ed8f2f2f72481443d1b5ae","name":"variant=multi item, breakpoint=m"},
+        {"id":"60964:15239","key":"c5fc2a33a4ae7df139f1998ee2be1fb9aa04ce3f","name":"variant=multi item, breakpoint=s"},
+        {"id":"60964:15238","key":"5bd50c31d8d59464bde66c6c76093dfd3ea79c44","name":"variant=multi item, breakpoint=xl"},
+        {"id":"60964:15236","key":"7e7c46459481f2593ac85879f8e7744c91744d79","name":"variant=multi item, breakpoint=l"},
+        {"id":"60964:15240","key":"ceddaaafab71112649ef32f099fe0ac7870906a4","name":"variant=single item, breakpoint=m"},
+        {"id":"60964:15237","key":"cf1ae57526d0f8604f1402865c2e2945d2879931","name":"variant=single item, breakpoint=s"}
+      ]
+    }
+  ]
+}

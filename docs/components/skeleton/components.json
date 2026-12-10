@@ -1,0 +1,26 @@
+{
+  "components": [
+    {
+      "id": "49527:8981",
+      "key": "1f0e8d29de32572304a9548c96e6819d52a95bda",
+      "name": "skeleton",
+      "properties": [
+        {"name":"line 07 (optional)","id":"51285:0","type":"BOOLEAN"},
+        {"name":"line 06 (optional)","id":"51285:5","type":"BOOLEAN"},
+        {"name":"line 05 (optional)","id":"51285:10","type":"BOOLEAN"},
+        {"name":"line 04 (default)","id":"51285:15","type":"BOOLEAN"},
+        {"name":"line 03 (optional)","id":"51285:20","type":"BOOLEAN"},
+        {"name":"line 09 (optional)","id":"51285:25","type":"BOOLEAN"},
+        {"name":"line 08 (optional)","id":"53778:80","type":"BOOLEAN"},
+        {"name":"line 10 (optional)","id":"53778:85","type":"BOOLEAN"},
+        {"name":"◆ variant","type":"VARIANT","options":["single line","multi line","rectangle","circle"]}
+      ],
+      "variants": [
+        {"id":"49836:9638","key":"81bc39217c205026f3ca5e3a8c9adace4faa3c52","name":"◆ variant=single line"},
+        {"id":"49527:8978","key":"14e2d8181cc390c7d47caacfae5911ff956c8534","name":"◆ variant=multi line"},
+        {"id":"49527:8979","key":"506908de4e49cecd53b85fd27db9b066c958c0ac","name":"◆ variant=rectangle"},
+        {"id":"49882:8896","key":"2ee507405dc7b3d43f2c21978b887561779bf939","name":"◆ variant=circle"}
+      ]
+    }
+  ]
+}

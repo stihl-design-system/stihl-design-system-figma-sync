@@ -1,0 +1,482 @@
+{
+  "components": [
+    {
+      "id": "6163:26444",
+      "key": "8ab4a1946b56c57e6481140afad6843bfc9609b1",
+      "name": "mega menu",
+      "properties": [
+        {"name":"breakpoint","type":"VARIANT","options":["l","xl"]}
+      ],
+      "variants": [
+        {"id":"3655:49934","key":"5dd8003b2324c7989ecb632ba094fcdba360e3f9","name":"breakpoint=xl"},
+        {"id":"6163:26445","key":"faa73f5a26cad78ea96019f9a08be82664e5b13c","name":"breakpoint=l"}
+      ]
+    },
+    {
+      "id": "6081:50892",
+      "key": "f5f38fcc285e39936e06ece37bf99641b603a420",
+      "name": "dropdown-menu",
+      "properties": [
+        {"name":"alignment","type":"VARIANT","options":["left","right"]},
+        {"name":"expanded","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"6081:50891","key":"f598ab5561088b11a204d22f58c87e0fe9ebe3e9","name":"alignment=left, expanded=true"},
+        {"id":"6081:50890","key":"446337b76bae14c63eecab09adc32651dea1e0c2","name":"alignment=left, expanded=false"},
+        {"id":"6081:50889","key":"a7e1c7d7aa9e351dd05928c13768d97195a09d32","name":"alignment=right, expanded=true"},
+        {"id":"6081:50888","key":"fbcebb0588b16cb7570396d61e589b43e38fe02a","name":"alignment=right, expanded=false"}
+      ]
+    },
+    {
+      "id": "10366:38890",
+      "key": "ea405791ed0432059efe95587036785c98b2b52b",
+      "name": "dropdown-menu-content",
+      "properties": [
+        {"name":"action-item 01","id":"10366:2","type":"BOOLEAN"},
+        {"name":"action-item 02","id":"10366:5","type":"BOOLEAN"},
+        {"name":"action-item 03","id":"10366:8","type":"BOOLEAN"},
+        {"name":"action-item 04","id":"10366:11","type":"BOOLEAN"},
+        {"name":"action-item 05","id":"10366:14","type":"BOOLEAN"},
+        {"name":"laction-item 06","id":"10366:17","type":"BOOLEAN"},
+        {"name":"action-item 07","id":"10366:20","type":"BOOLEAN"},
+        {"name":"action-item 08","id":"10366:23","type":"BOOLEAN"}
+      ]
+    },
+    {
+      "id": "6212:53935",
+      "key": "0bac4e9b9fe3fe8902cd870b3538ce11887b1524",
+      "name": "sidebar-menu_simple",
+      "properties": [
+        {"name":"overflow","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"6212:53934","key":"a0a5f07f1919cc7ebf90188c101c5d0d446aa86e","name":"overflow=false"},
+        {"id":"6212:53933","key":"4aa9a18d22d465a927f17cd9e63bb8ef1243bd5d","name":"overflow=true"}
+      ]
+    },
+    {
+      "id": "6214:55084",
+      "key": "5857620673c7eb81ae649125c90c24798d98ee72",
+      "name": "sidebar-menu_expandable",
+      "properties": [
+        {"name":"overflow","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"6214:55083","key":"712fa86c43a5690736d8bb9d65fd9db11595db04","name":"overflow=false"},
+        {"id":"6214:55082","key":"0c9eecab9e88810b55f71dcc664d0f35ee06c6bf","name":"overflow=true"}
+      ]
+    },
+    {
+      "id": "6214:55127",
+      "key": "f8513e91f96dc757eb423ffbf131775d6596b5bf",
+      "name": "sidebar-menu_collapsed",
+      "properties": [
+        {"name":"icons","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"6214:55126","key":"1c6c58f5f631a80ec4be821c5c455adcabb815cb","name":"icons=true"},
+        {"id":"6214:55125","key":"6054ebee56aa08a612288a75903ff8e5bf444bb0","name":"icons=false"}
+      ]
+    },
+    {
+      "id": "6193:29707",
+      "key": "1f445f76ba42c86a284f5997cd722265d2564054",
+      "name": "second-layer-group",
+      "properties": []
+    },
+    {
+      "id": "5381:2195",
+      "key": "54bd47310e259950b276c1b7cbabcc7315d6b175",
+      "name": "top-bar",
+      "properties": [
+        {"name":"◆ grid variant","type":"VARIANT","options":["full","main"]},
+        {"name":"🖥️ breakpoint","type":"VARIANT","options":["s","m","l","xl"]},
+        {"name":"brand add-on","type":"VARIANT","options":["false","true"]},
+        {"name":"number areas","type":"VARIANT","options":["1","2"]}
+      ],
+      "variants": [
+        {"id":"5381:2196","key":"010f0c25b7c5d57a8b4f132d811d40a504160a1b","name":"◆ grid variant=main, 🖥️ breakpoint=xl, brand add-on=false, number areas=2"},
+        {"id":"5381:2204","key":"3a13a4fdba66ef52a6137608a236397f7d39c521","name":"◆ grid variant=main, 🖥️ breakpoint=xl, brand add-on=false, number areas=1"},
+        {"id":"5381:2210","key":"99fc6bd4965c0ec0312aea1d1f750dfe35af3476","name":"◆ grid variant=main, 🖥️ breakpoint=xl, brand add-on=true, number areas=2"},
+        {"id":"5381:2218","key":"10b8884e176bfb8968a3b2f38e9aa888bf818461","name":"◆ grid variant=main, 🖥️ breakpoint=xl, brand add-on=true, number areas=1"},
+        {"id":"5381:2224","key":"feb4c00cd7354ed1eac6969e8928c8b4a9ff88e2","name":"◆ grid variant=main, 🖥️ breakpoint=l, brand add-on=false, number areas=2"},
+        {"id":"5381:2231","key":"c2ee732a47b4753346f3917c25c298d422555055","name":"◆ grid variant=main, 🖥️ breakpoint=l, brand add-on=false, number areas=1"},
+        {"id":"5381:2236","key":"a9d7340e41100aad3e2d4089c15a514b4cf31038","name":"◆ grid variant=main, 🖥️ breakpoint=l, brand add-on=true, number areas=2"},
+        {"id":"5381:2243","key":"507b6e410258ef6351259cdba14b5282610e9fad","name":"◆ grid variant=main, 🖥️ breakpoint=l, brand add-on=true, number areas=1"},
+        {"id":"5381:2248","key":"a8f6fa9294828a9deed75b4968a29073929778de","name":"◆ grid variant=full, 🖥️ breakpoint=xl, brand add-on=false, number areas=2"},
+        {"id":"5381:2255","key":"2151d04a8ae7bec1837706f6448eeca9f49b3ec3","name":"◆ grid variant=full, 🖥️ breakpoint=xl, brand add-on=false, number areas=1"},
+        {"id":"5381:2260","key":"5c5035ca7872692776b1c8e82e4bd6b72da99fc3","name":"◆ grid variant=full, 🖥️ breakpoint=xl, brand add-on=true, number areas=2"},
+        {"id":"5381:2267","key":"679ac82362dde4530b55e52caa2e36fac1acc287","name":"◆ grid variant=full, 🖥️ breakpoint=xl, brand add-on=true, number areas=1"},
+        {"id":"5381:2272","key":"63a1289f3fa45adf0429b60ce4acc2cc4efaa058","name":"◆ grid variant=full, 🖥️ breakpoint=l, brand add-on=false, number areas=2"},
+        {"id":"5381:2279","key":"4b56f197fb2334e34cfa2fbc24237ffd749a65f8","name":"◆ grid variant=full, 🖥️ breakpoint=l, brand add-on=false, number areas=1"},
+        {"id":"5381:2284","key":"6a87ce42f719255712cd48d487e178552ac02c9b","name":"◆ grid variant=full, 🖥️ breakpoint=l, brand add-on=true, number areas=2"},
+        {"id":"5381:2291","key":"f7864a5ce41846f3ceda9eb3758502756f34c657","name":"◆ grid variant=full, 🖥️ breakpoint=l, brand add-on=true, number areas=1"},
+        {"id":"5381:2296","key":"8fa6b0939566c0605a880b76495ac35fd999b753","name":"◆ grid variant=main, 🖥️ breakpoint=m, brand add-on=false, number areas=2"},
+        {"id":"5381:2305","key":"f177ccc5cbbfee0c514d60be203a3606996008de","name":"◆ grid variant=full, 🖥️ breakpoint=m, brand add-on=false, number areas=2"},
+        {"id":"5381:2314","key":"cef265a968381d886f7a88007e9655c2630b99c6","name":"◆ grid variant=main, 🖥️ breakpoint=m, brand add-on=false, number areas=1"},
+        {"id":"5381:2319","key":"9ae5d6b7d3aa36dd1b8068822badd3990b49ca7b","name":"◆ grid variant=full, 🖥️ breakpoint=m, brand add-on=false, number areas=1"},
+        {"id":"5381:2324","key":"bbf64aea8378cb3f409171b495f38aacfe277ccb","name":"◆ grid variant=main, 🖥️ breakpoint=m, brand add-on=true, number areas=2"},
+        {"id":"5381:2333","key":"58f5c1248873521ecf4d9f499efb0317f2c00fc9","name":"◆ grid variant=full, 🖥️ breakpoint=m, brand add-on=true, number areas=2"},
+        {"id":"5381:2342","key":"5a28a495fe1458ae1cc0b54d40740b442b598225","name":"◆ grid variant=main, 🖥️ breakpoint=m, brand add-on=true, number areas=1"},
+        {"id":"5381:2347","key":"24b3e407a586e65198e48e553ff34d3abd056294","name":"◆ grid variant=full, 🖥️ breakpoint=m, brand add-on=true, number areas=1"},
+        {"id":"5381:2352","key":"20641c309567483399a86d468c04f10981f6ad59","name":"◆ grid variant=main, 🖥️ breakpoint=s, brand add-on=false, number areas=2"},
+        {"id":"5381:2361","key":"749460269164def7b2525fb380d82bfacea7b42a","name":"◆ grid variant=full, 🖥️ breakpoint=s, brand add-on=false, number areas=2"},
+        {"id":"5381:2370","key":"85a4dae45fa1d0c92f30c416e675e529eeec77ca","name":"◆ grid variant=main, 🖥️ breakpoint=s, brand add-on=false, number areas=1"},
+        {"id":"5381:2375","key":"bc9bc83fd74b9c3a5d7e16ffdd129960ac6e7a20","name":"◆ grid variant=full, 🖥️ breakpoint=s, brand add-on=false, number areas=1"},
+        {"id":"5381:2380","key":"f7a003f82f84521026aab5ed71205cdd955e665a","name":"◆ grid variant=main, 🖥️ breakpoint=s, brand add-on=true, number areas=2"},
+        {"id":"5381:2389","key":"a6b0879d2c1265ad049a7892f1f76b377c56e550","name":"◆ grid variant=full, 🖥️ breakpoint=s, brand add-on=true, number areas=2"},
+        {"id":"5381:2398","key":"fb780e91b27d6bf06d3c423fd867100041dded6f","name":"◆ grid variant=main, 🖥️ breakpoint=s, brand add-on=true, number areas=1"},
+        {"id":"5381:2403","key":"a4ee5647a4a36875c1c3cca9d79195c83eb3fef4","name":"◆ grid variant=full, 🖥️ breakpoint=s, brand add-on=true, number areas=1"}
+      ]
+    },
+    {
+      "id": "5381:2434",
+      "key": "57f2247071c1ba58ce7433e10265367340df5e5b",
+      "name": "top-bar_logo",
+      "properties": [
+        {"name":"⛔️ internal (do not modify): add-on","id":"4791:0","type":"BOOLEAN"},
+        {"name":"⛔️ internal (do not modify) 🖥️ breakpoint","type":"VARIANT","options":["⛔️ internal (do not modify): m - xl","⛔️ internal (do not modify): s"]}
+      ],
+      "variants": [
+        {"id":"5381:2435","key":"1f7e5131a9b4625c5ae0fa3e07e3d850d745bed9","name":"⛔️ internal (do not modify) 🖥️ breakpoint=⛔️ internal (do not modify): m - xl"},
+        {"id":"5381:2438","key":"e17af074d97f81c91d7a3d3fa26258217f6860a3","name":"⛔️ internal (do not modify) 🖥️ breakpoint=⛔️ internal (do not modify): s"}
+      ]
+    },
+    {
+      "id": "5381:2442",
+      "key": "6e048b37fccf3854802e9eb414e69cefc2d0f962",
+      "name": "top-bar_brand-add-on",
+      "properties": [
+        {"name":"⛔️ internal (do not modify): 🖥️ breakpoint","type":"VARIANT","options":["⛔️ internal (do not modify): m – xl","⛔️ internal (do not modify): s"]},
+        {"name":"◆ add-on variant","type":"VARIANT","options":["placeholder","title-douple","title-single"]}
+      ],
+      "variants": [
+        {"id":"5381:2443","key":"876ba3862ff46132cfe9df0f8b3361d1053ca93e","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m – xl, ◆ add-on variant=title-single"},
+        {"id":"5381:2445","key":"4b5326f154159c861393ea4c3567efd5debd50d4","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ add-on variant=title-single"},
+        {"id":"5381:2447","key":"eb686bad114d20938c901dc1064b81d37448e4e2","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m – xl, ◆ add-on variant=title-douple"},
+        {"id":"5381:2450","key":"04ec153a3656d72d2d7f73699504a3b378b36be0","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ add-on variant=title-douple"},
+        {"id":"5381:2453","key":"6ed63c76ad1ab056bfaca8aa2313cfbd1b17c17f","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m – xl, ◆ add-on variant=placeholder"},
+        {"id":"13369:38887","key":"7ef59da5ef2b622cf08eb6c0f00c7c9096bf4b13","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ add-on variant=placeholder"}
+      ]
+    },
+    {
+      "id": "5381:2455",
+      "key": "98c7f17588ae59ea3975cb20c230d1495b5ea18d",
+      "name": "top-bar_logo-helper",
+      "properties": [
+        {"name":"⛔️ internal (do not modify): 🖥️ breakpoint","type":"VARIANT","options":["⛔️ internal (do not modify): s","⛔️ internal (do not modify): m - xl"]},
+        {"name":"◆ logo variant","type":"VARIANT","options":["connected","imow","main","main reduced","my-stihl"]}
+      ],
+      "variants": [
+        {"id":"5381:2456","key":"3800ea8cf497fc775f1514b75604b3b4366e4340","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m - xl, ◆ logo variant=connected"},
+        {"id":"5381:2458","key":"c30372c1c8e209e94239dee045e081deedef2b3a","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ logo variant=connected"},
+        {"id":"5381:2460","key":"67a3d7a7c1c9732fc8f713ef32d6da3ac37cd09f","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m - xl, ◆ logo variant=my-stihl"},
+        {"id":"5381:2462","key":"dd2949af7248cffe13935b1474b4b77f6d0222d6","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m - xl, ◆ logo variant=imow"},
+        {"id":"5381:2464","key":"8b206851fd8d5f4a7796051ffbea26384a74e876","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m - xl, ◆ logo variant=main reduced"},
+        {"id":"5381:2466","key":"7963f9afa17c8daf9a32aae40f8937ae292a977c","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ logo variant=my-stihl"},
+        {"id":"5381:2468","key":"0348112097586ba134163cc0a60e070342de84f0","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ logo variant=imow"},
+        {"id":"5381:2470","key":"1ab0afe40295ffcf76f88e02a4737f9d95dce192","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ logo variant=main reduced"},
+        {"id":"5381:2472","key":"583f2bbfd32e03b2359631c045d3c10ca9aa0eb6","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): m - xl, ◆ logo variant=main"},
+        {"id":"5381:2474","key":"aef5f8fa81884a78df1fb832ac2f3ac002e2d560","name":"⛔️ internal (do not modify): 🖥️ breakpoint=⛔️ internal (do not modify): s, ◆ logo variant=main"}
+      ]
+    },
+    {
+      "id": "5381:2500",
+      "key": "2b99d4446f3fb09606389c5abf390681a5bd5c73",
+      "name": "top-bar_search",
+      "properties": []
+    },
+    {
+      "id": "5381:2598",
+      "key": "f5bcaf3a5b94da12a6d4b174c766c924f7e66683",
+      "name": "top-bar_nav",
+      "properties": [
+        {"name":"alignment","type":"VARIANT","options":["right","center"]}
+      ],
+      "variants": [
+        {"id":"5381:2599","key":"51632b43d4965d96c4cf2491ce1de032f1acba1e","name":"alignment=right"},
+        {"id":"5381:2612","key":"ccd80dee1943d92b649ab9c5b86ee3467fb680ee","name":"alignment=center"}
+      ]
+    },
+    {
+      "id": "5381:2509",
+      "key": "91438a4949fec37526cfac05d9e6f837f7e0b16e",
+      "name": "top-bar_text-with-icon",
+      "properties": []
+    },
+    {
+      "id": "5381:2577",
+      "key": "60f7cebd898cb407caecbe4cacf229b603b21c60",
+      "name": "avatar-building-block",
+      "properties": [
+        {"name":"variant","type":"VARIANT","options":["initials","picture"]}
+      ],
+      "variants": [
+        {"id":"5381:2578","key":"f31438de439f11e00f68123166c29ea601fbd850","name":"variant=initials"},
+        {"id":"5381:2580","key":"9b3ccc99bf168ad968094ff65ed5817fbe238609","name":"variant=picture"}
+      ]
+    },
+    {
+      "id": "5381:2583",
+      "key": "6d34a8c6fae746e3e3a38550d9d8eac2c0ebb5cb",
+      "name": "avatar",
+      "properties": [
+        {"name":"state","type":"VARIANT","options":["enabled","hover","active","focus"]}
+      ],
+      "variants": [
+        {"id":"5381:2584","key":"eef58324980a69bbf77269e58587da9928a953e5","name":"state=enabled"},
+        {"id":"5381:2588","key":"8fc2225e2a150226c36babe0cc5e617f12f9b1c8","name":"state=hover"},
+        {"id":"6396:35023","key":"31a2d015db200b4f31b1525d8e8ff91dc298eaa3","name":"state=active"},
+        {"id":"5381:2593","key":"14b3d543eeddda61275d69f0914d3644bd708f44","name":"state=focus"}
+      ]
+    },
+    {
+      "id": "5399:68085",
+      "key": "369e57a97ef2552af3336054fc9b823e43d316de",
+      "name": "nav-bar",
+      "properties": [
+        {"name":"variant","type":"VARIANT","options":["main","full width"]},
+        {"name":"🀫 breakpoint","type":"VARIANT","options":["l","xl"]}
+      ],
+      "variants": [
+        {"id":"5399:68086","key":"12964a1d74a4dd288de1c3569cd279c94d9694a4","name":"variant=main, 🀫 breakpoint=xl"},
+        {"id":"5399:68088","key":"ffdbde0aa8f2ad27e3a40994c8bd665f6e065daf","name":"variant=full width, 🀫 breakpoint=xl"},
+        {"id":"5399:69108","key":"a8565e6d1f0582379a59edaa51b4909cc394d4a2","name":"variant=main, 🀫 breakpoint=l"},
+        {"id":"5399:69110","key":"d73744c1b2a358644d840b19cc770ae48020fac2","name":"variant=full width, 🀫 breakpoint=l"}
+      ]
+    },
+    {
+      "id": "5399:68432",
+      "key": "e3e216191e36f1269bc7bfbd50c8f5b96c45a4ee",
+      "name": "nav-bar-group",
+      "properties": [
+        {"name":"overflow-right","id":"5399:0","type":"BOOLEAN"},
+        {"name":"overflow-left","id":"5399:1","type":"BOOLEAN"}
+      ]
+    },
+    {
+      "id": "7158:33073",
+      "key": "5627150af8fc670abbdddf7ad4316f75eda6b0d0",
+      "name": "utility-menu",
+      "properties": [
+        {"name":"alignment","type":"VARIANT","options":["left","right"]},
+        {"name":"expanded","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"7158:33077","key":"f92f1a6f4151b4abda6877e897eec2bc6c347e2c","name":"alignment=left, expanded=true"},
+        {"id":"7158:33083","key":"e68aef142d0a426891f9000aa417cddbdb5de343","name":"alignment=left, expanded=false"},
+        {"id":"7158:33089","key":"afadad673a17b3c1282f59a48f362ca55d471729","name":"alignment=right, expanded=true"},
+        {"id":"7158:33095","key":"7c1995db81ac44a60de3e4a7ad011b0f0fde39b7","name":"alignment=right, expanded=false"}
+      ]
+    },
+    {
+      "id": "10234:40307",
+      "key": "94402664a667bb41deb6f85c0d450f79b4b8542f",
+      "name": "utility-menu-content",
+      "properties": [
+        {"name":"🅰 action-item 01","id":"10251:1","type":"BOOLEAN"},
+        {"name":"🅰 action-item 02","id":"10251:4","type":"BOOLEAN"},
+        {"name":"🅰 action-item 03","id":"10251:7","type":"BOOLEAN"},
+        {"name":"🅰 action-item 04","id":"10251:13","type":"BOOLEAN"},
+        {"name":"🅰 action-item 05","id":"10251:16","type":"BOOLEAN"},
+        {"name":"🅰 action-item 06","id":"10251:19","type":"BOOLEAN"},
+        {"name":"🅰 action-item 07","id":"10251:22","type":"BOOLEAN"},
+        {"name":"🅰 action-item 08","id":"10251:25","type":"BOOLEAN"},
+        {"name":"content-placeholder","id":"10251:28","type":"BOOLEAN"},
+        {"name":"🄰 title","id":"10251:31","type":"BOOLEAN"},
+        {"name":"--- divider 01","id":"10251:34","type":"BOOLEAN"},
+        {"name":"--- divider 02","id":"10251:37","type":"BOOLEAN"},
+        {"name":"--- divider 03","id":"10251:40","type":"BOOLEAN"},
+        {"name":"--- divider 04","id":"10251:43","type":"BOOLEAN"},
+        {"name":"⚀ button","id":"10251:46","type":"BOOLEAN"},
+        {"name":"🄰 group title 01","id":"10251:49","type":"BOOLEAN"},
+        {"name":"🄰 group title 02","id":"10251:52","type":"BOOLEAN"},
+        {"name":"🅰 text","id":"10251:55","type":"BOOLEAN"}
+      ]
+    },
+    {
+      "id": "5814:103460",
+      "key": "d522dcd5b4081f1ba889b9bde24499c73740d0d0",
+      "name": "text",
+      "properties": [
+        {"name":"Group Title","id":"10234:0","type":"TEXT"},
+        {"name":"Text","id":"10234:7","type":"TEXT"},
+        {"name":"Main Title","id":"10234:14","type":"TEXT"},
+        {"name":"🀫  breakpoint","type":"VARIANT","options":["l + xl","s + m"]},
+        {"name":"◆  variant","type":"VARIANT","options":["main title","group title","text"]}
+      ],
+      "variants": [
+        {"id":"5814:103459","key":"b99684536d4206e6542a8539bd2a7742c4869864","name":"🀫  breakpoint=l + xl, ◆  variant=text"},
+        {"id":"5814:103457","key":"7307bd26649e85eb848d50f7b1d8428bb5380b93","name":"🀫  breakpoint=s + m, ◆  variant=text"},
+        {"id":"5814:103456","key":"f1c37f9aa1776a31e8ccfede0716b1ab002d62f1","name":"🀫  breakpoint=l + xl, ◆  variant=group title"},
+        {"id":"5814:103455","key":"50091a6a52e930be10a5a2991cace2716bbb4d3a","name":"🀫  breakpoint=s + m, ◆  variant=group title"},
+        {"id":"5814:103454","key":"d70b12598638968cab8dc66123da0f47ccc4c5cb","name":"🀫  breakpoint=l + xl, ◆  variant=main title"},
+        {"id":"5814:103458","key":"e67f0af24b1dfd99054c1fbba65d71b8bd39b56b","name":"🀫  breakpoint=s + m, ◆  variant=main title"}
+      ]
+    },
+    {
+      "id": "5814:90781",
+      "key": "3fa36c3695845852bc72d24e1230ed5723070413",
+      "name": "action-item",
+      "properties": [
+        {"name":"number indicator","id":"3364:0","type":"BOOLEAN"},
+        {"name":"minimal indicator","id":"3364:9","type":"BOOLEAN"},
+        {"name":"label","id":"6006:7","type":"TEXT"},
+        {"name":"❖ state","type":"VARIANT","options":["enabled","hover","focus","active","active-focus","disabled"]},
+        {"name":"stacking","type":"VARIANT","options":["horizontal","vertical"]},
+        {"name":"❤︎ leading-element","type":"VARIANT","options":["none","icon","image"]},
+        {"name":"chevron","type":"VARIANT","options":["false","true"]},
+        {"name":"label-weight","type":"VARIANT","options":["regular","bold"]},
+        {"name":"indent","type":"VARIANT","options":["false","true"]}
+      ],
+      "variants": [
+        {"id":"5814:90782","key":"af2adc4934f13218a79e159958ba08df0f751fa2","name":"❖ state=enabled, stacking=vertical, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:145820","key":"ed5a78e05fdf2bb65f465b19f7697a597d12db23","name":"❖ state=disabled, stacking=vertical, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"5814:90788","key":"7593beda2011d463d6604da913c36ed1c83e7d73","name":"❖ state=enabled, stacking=vertical, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:145826","key":"468b2f20216652ba6cb3d2b075346ac06c80d4f9","name":"❖ state=disabled, stacking=vertical, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"5814:90865","key":"c94d997552b53085f7bd5dc86b4ce66b7628a9a3","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:171258","key":"e661b8860a7a37f29eb52e9a0e4716d2a4ab9446","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164889","key":"bef58a46b81c9942f7121f0e71234d0d0f228eea","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6033:171266","key":"c0d4abeff00aa3fdd979322a7f3de4efe0184288","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6033:145833","key":"a15062de476a89a3a242b1429bdd67916b9fdc21","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:171274","key":"dbf2353409e75f97bc5eeb7df2eef2c44f17dc96","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164897","key":"31cfb1df5af39dacc9a257881e541c382a1d4450","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6033:171282","key":"01a0fb411fc4241f8d4743fcd89e4907597505cc","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5814:94792","key":"895232ec3ab1b2ec173873fcfec0097138e410ff","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:171290","key":"19573d64cc88e036358a93839b9697faf0fd6d49","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164905","key":"5489052faf0d2e7668fb73ea0c9c1ae9728c3470","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6033:171298","key":"a16a5f24f236e18b773b4f4257b0917f8b974f75","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5875:119727","key":"4083845c060cb77ad5e541f6b1e3e1298156c7c8","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6062:24590","key":"a63f89e5e0b18866415ca1eb1f3d65335216f6c1","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:171306","key":"6f5ded606e3a8dc94f46af01e170b9e86ab87717","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6062:24597","key":"1d8384b1c05da420c62705531f53d425f62c6aba","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164913","key":"39cd23a972b11a2fbf5dd9bdef6ef54266dc95e6","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6062:24606","key":"2c04567bdbfdda9b14453092ec6d2512f29fd556","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6033:171315","key":"e7b8e6da0df75764b50b0b4a0190254a2aac7256","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6062:24613","key":"2731852e7eb420e0271fe71b50f671bbb8b40b28","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5814:94831","key":"61f5b93b4002d6be11c2a9afb49bc31b73bcdb72","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:171324","key":"1cb6c077e5bd7615a42903494b7d05759956fc27","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164922","key":"ad222459fd0d07729c866109b33551af049a2f55","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6033:171332","key":"a397af998e1de7132235be68b1be9baae0243080","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5814:94378","key":"1544d4b01b128c9845c348e17b109b1c66de7823","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6033:171340","key":"4696b4372026bbf5dcf1e836d8bd008917028b57","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6033:145841","key":"0451121bf43d8a59be87e745395f41325595ff01","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6033:171348","key":"55f01e49164647468e6b56a358f4a8ae3437cbff","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5814:94903","key":"29fce7e29d4251b865b228369578a83c8c5c8fe0","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6033:171356","key":"a240f9bcdb6ddf616fe10d59e15423f9c1821bbf","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5875:119733","key":"96fb12ef1ea3d104cf4cf73e9bc97b9850e52e7b","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6062:24622","key":"56a395d0494013c16f2978f98f59e98234d05973","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6033:171364","key":"7706c0149e042370ecbdd97dcc43d02e7ffd4d85","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6062:24629","key":"0bd73639c47a16f6d6a80d1c5477313a73454e26","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5814:95015","key":"e1a607e0a5b3a08471f55ea7d66a2797bd4763c5","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=none, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6033:171373","key":"66c7d7781c80c40a6b87e18ccbaa01ec7b77a93a","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5814:93979","key":"4d167d56c73ba3e11e103f7d3ae0b3cab248bb00","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:171381","key":"4226642e6272106329e0aff29e2e924682163b6e","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:164930","key":"6d2d81497afbf16e4d9b41ceec24acd9b704e6f0","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6033:171388","key":"f0ac17b0b0a2fce6c663309f0e417ae3da90c165","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6033:145849","key":"9c2d1a453a62bc24c15589ac8acc55fc41448a21","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:171395","key":"95d7fdc33798d785b3cb6a41926d2c30cba86386","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:164937","key":"f38f32ca1b76e9788b2b5d872df35e5650bd7687","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6033:171402","key":"c2f63c11fbbecb4458407e1f5c801d48638d9896","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5814:94798","key":"c2f7225b615056fac8ce2cb64645da4f5c327490","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:171409","key":"579fdae2a3ab31ca333167305fb59804165a6677","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:164944","key":"32bbad274204336eb599b3b51ac5f1015df914c2","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6033:171416","key":"d3a84c60fcee100d1e88a94c5b207b5447d9ba75","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5875:119739","key":"db85e7f83e1d35f469a4009a878022cd4ab9e98f","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6062:24638","key":"efbf3ddd8fe4f6b804db7a766adf8c36406b68fa","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:171423","key":"0247fd32d85aed5fd548eb564533eca770bd04f3","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6062:24644","key":"5f39d8754ac3458d5c230cf16dd795c7742a87b8","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:164951","key":"7c49d05a503e1ee38d06f45f37d1d352ac039b1d","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6062:24652","key":"8f9d7bf196ace628d9d28d36cab594ff86a8cf28","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6033:171431","key":"3ef86a2a7adbcb71bfb2a022d31cff931f4d9a3f","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6062:24658","key":"22d3b1371531aa56e3b5c37da0e6598e7942c223","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5814:94837","key":"c1be68d3dbf1f54070d9c0c1ca8f8f6a1932040b","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:171439","key":"ae34f54a8ad44f12bf05e66bfaff5d6fecedcc5e","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:164959","key":"6ceead746f82030f0f714a4c4649c38f18985368","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6033:171446","key":"2fd46c6b1ff5cfdb57aa89708fec634bc8e243b5","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5814:94384","key":"d3abe15dc5af73116e32dfbe6ec0eb8f0ed35088","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6033:171453","key":"b9ab384603a52d5873f863ce4ab6554c2cff2327","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6033:145856","key":"88481e4499dc7c663b8d4940342d260a8623d095","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6033:171460","key":"a74c08a456fda57290927f6437c864bd32697094","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5814:94909","key":"1bb502f3fcbb1dc1f775d0a16c70617035a80fee","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6033:171467","key":"63e557340b9eec130ae898d402327cd9d40288a9","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5875:119744","key":"b8b09f03b9bb6d642e5da0a4a81e226ede60bc51","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6062:24666","key":"9872930d35a6f3ed4a6b6eafc0040a9c205adfe0","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6033:171474","key":"6d6bf0b12f8c1e6034f2e5c81b5d86db25b0569f","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6062:24672","key":"6c4929f2f458541cf52afb6ba170c6fd4dbc5144","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5814:95021","key":"8fd54a1eb5d94b1c384d652a04c709520463ad07","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=none, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6033:171482","key":"9bf9c15d79d939093fbef879e0aae23698464623","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5814:93168","key":"959c7e6187e4f57783fc5ad7a40034234bcabd48","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164966","key":"d4cae1e38faa0502467fe310601b916ac518e9ad","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6033:145863","key":"9b68b8dd257ce61a81525d79b2ce242fd891d0ac","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164973","key":"5e1e861176d84f4c996337350879a4ab607d6977","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5814:94914","key":"3e389e4a6e9e37372092ac017b87ed762a05f735","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164980","key":"809d84e16466049f22da8998599a03641c8952c4","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5875:119749","key":"83db0eb274d0d920557b0b93080251d6b68e6f23","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6062:24680","key":"8d83aee1f81cb87fab9d3c4c18f433601de01693","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164987","key":"6fcbe2a0a9be1c31871d3d4f88953f37553b498f","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=bold, indent=false"},
+        {"id":"6062:24687","key":"3a1a4464c9b260d0af509fd34aa443a4438e440c","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5814:95026","key":"eefbd6420b7b5cae1b8fb6f1bffe3bb3dea5569f","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6033:164994","key":"d99c1f997e98090e060ae7dcb6eab9fedd9cc978","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=bold, indent=false"},
+        {"id":"5814:94389","key":"95131060667281b2e1cc7a0fde103e7cb262cb20","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6033:145870","key":"e512a5e6790342c536d59b4d2b2767537ae3aaf2","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5814:94920","key":"88e99711a75bd765a591c0897dd500d852ad1bcc","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5875:119755","key":"9a356263517b07ca596ce0d7fdefdff4493ed77b","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=true"},
+        {"id":"6062:24694","key":"a96dfc1233a6621fc4590800067cbece562b5db5","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5814:95032","key":"d440b65e9310171a3d93ebe115cb6e976c9e71d8","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=image, chevron=true, label-weight=regular, indent=true"},
+        {"id":"5814:94228","key":"678f33dd6a3d859baab6f6210da50ab9f88330e6","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:165001","key":"72699af71e053d3b6b4f9aa7d88fe790b03ee5d7","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6033:145877","key":"137e93aec956fb08e1deb7870d1d4b207bcec556","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:165007","key":"43a7a55d78be40e91624ad6312093c5a30eb6f33","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5814:94926","key":"3754b3e6462a2efb64aaaeda53f52d00c00b0d48","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:165013","key":"640e7915a7fae7f273ab2d83b9c74d7cf40b5ed5","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5875:119761","key":"c64967ea631db28abb80bca0f779aecc66e0fcf3","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6062:24702","key":"801d2d7d2e268871fafff8f831ca94b15a3c5448","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:165019","key":"300867d990f0e509f2025c833bd1b77487e93f29","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=bold, indent=false"},
+        {"id":"6062:24708","key":"91947142d3036281b4649a5c8281e06bbe0f6fb4","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5814:95038","key":"32d380f824a1d6ec1be38647f6d964dd2110d41b","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6033:165025","key":"1c5a2e2be56c1d7bdd8ee1b9006951a251394b11","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=bold, indent=false"},
+        {"id":"5814:94395","key":"19f70f14f632997ec1ed3e94ba9af2c345ef31e2","name":"❖ state=enabled, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6033:145883","key":"53633454cdf647c3f8b48c15d38859716702345b","name":"❖ state=disabled, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5814:94931","key":"c98f24d9ea288f4304f670831efdaec826780731","name":"❖ state=hover, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5875:119766","key":"86f548583e868ee8b8aa7aa3a860cb29edde7400","name":"❖ state=active, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=true"},
+        {"id":"6062:24714","key":"9cb2f4651e7905f678346dd327d6935e3fa96ca9","name":"❖ state=active-focus, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5814:95043","key":"5c9000a33196d859c0566738a17f440be78b2d18","name":"❖ state=focus, stacking=horizontal, ❤︎ leading-element=image, chevron=false, label-weight=regular, indent=true"},
+        {"id":"5814:90795","key":"ac3f882df2c6e92514c3fa9c06ec41493c077bf5","name":"❖ state=hover, stacking=vertical, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"5875:119771","key":"e7c3d2cdb636ea00f04fb4e740b216ecb3bf7e05","name":"❖ state=active, stacking=vertical, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"6062:24721","key":"21d853967d3d50d084c04c8fc6d2a8d942044ec3","name":"❖ state=active-focus, stacking=vertical, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"5814:90802","key":"b425ac5f74fe616238e50010c6f999eac6ca346a","name":"❖ state=hover, stacking=vertical, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"5875:119778","key":"60564cda98c5aa7a242e94b475a35ad63531a545","name":"❖ state=active, stacking=vertical, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"6062:24728","key":"00c5d7af97fca8be24bf9c355cf654ae40324087","name":"❖ state=active-focus, stacking=vertical, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"},
+        {"id":"5814:90810","key":"4a5110f27ed268156fe7915102650bc6d29fc14d","name":"❖ state=focus, stacking=vertical, ❤︎ leading-element=icon, chevron=false, label-weight=regular, indent=false"},
+        {"id":"5814:90817","key":"2079845a0bd82fdf53a0cd88be3d0a8cf4c2f520","name":"❖ state=focus, stacking=vertical, ❤︎ leading-element=icon, chevron=true, label-weight=regular, indent=false"}
+      ]
+    },
+    {
+      "id": "6006:140031",
+      "key": "45853258b8e4b84628712eef9bfe41de5d6c9958",
+      "name": "helper_action-item_image-placeholder",
+      "properties": []
+    },
+    {
+      "id": "6189:26540",
+      "key": "c3edc954628a08a0f0cebebaaeb63df6c3d82a87",
+      "name": "mobile-menu",
+      "properties": [
+        {"name":"level","type":"VARIANT","options":["level 1","level 2"]},
+        {"name":"overflow","type":"VARIANT","options":["true","false"]},
+        {"name":"variant","type":"VARIANT","options":["drilldown","list"]}
+      ],
+      "variants": [
+        {"id":"6189:26539","key":"d53980dc127a0473093670f141ca3f8c3b5c60e1","name":"level=level 1, overflow=false, variant=drilldown"},
+        {"id":"6214:56066","key":"db66028eca3e5762231e6f1ae62d372e4308b001","name":"level=level 1, overflow=false, variant=list"},
+        {"id":"7422:36371","key":"e1e608c3a1843b50bcff02e64d8f7e890d2c5e1b","name":"level=level 2, overflow=false, variant=list"},
+        {"id":"6189:26538","key":"464472f035dde505930489ec83c53ddcfedb3e66","name":"level=level 1, overflow=true, variant=drilldown"},
+        {"id":"6214:56295","key":"b784d10f8d865b33d9b50ac7225e22d0dc3054e2","name":"level=level 1, overflow=true, variant=list"},
+        {"id":"7422:36394","key":"305a4685de22d8e58e13bb00e6dacd30c5133406","name":"level=level 2, overflow=true, variant=list"},
+        {"id":"6189:26537","key":"5e6a1eee9ea1918665de77e84e4584aec53c77e8","name":"level=level 2, overflow=false, variant=drilldown"},
+        {"id":"6189:26536","key":"0c27f29a8b848f2d18c2c9664f7ea4b3c83ea992","name":"level=level 2, overflow=true, variant=drilldown"}
+      ]
+    }
+  ]
+}

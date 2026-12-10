@@ -1,0 +1,50 @@
+{
+  "components": [
+    {
+      "id": "25290:6874",
+      "key": "0b4d9e05d0fd0a6574f90e4369c2fc9fef2c5e54",
+      "name": "tabs",
+      "properties": [
+        {"name":"⚀ button right","id":"24573:0","type":"BOOLEAN"},
+        {"name":"⚀ button left","id":"24573:1","type":"BOOLEAN"},
+        {"name":"tab pane","id":"24686:0","type":"BOOLEAN"},
+        {"name":"tab item 3","id":"24686:5","type":"BOOLEAN"},
+        {"name":"tab item4","id":"24686:10","type":"BOOLEAN"},
+        {"name":"tab item 5","id":"24686:15","type":"BOOLEAN"},
+        {"name":"tab item 6","id":"24686:20","type":"BOOLEAN"},
+        {"name":"tab item 7","id":"24686:25","type":"BOOLEAN"},
+        {"name":"tab item 8","id":"24686:30","type":"BOOLEAN"},
+        {"name":"tab item 9","id":"24686:35","type":"BOOLEAN"},
+        {"name":"tab item 10","id":"24686:40","type":"BOOLEAN"},
+        {"name":"⎅ grid","type":"VARIANT","options":["main / narrow","full"]},
+        {"name":"↹ alignment","type":"VARIANT","options":["center","left"]}
+      ],
+      "variants": [
+        {"id":"25290:6875","key":"c9a1961e1c312000be868a29b1bc6a3a26024abd","name":"⎅ grid=main / narrow, ↹ alignment=left"},
+        {"id":"25290:6891","key":"053da5fac8c11c4c6b2c8258a1416eaba56083b2","name":"⎅ grid=full, ↹ alignment=left"},
+        {"id":"25290:6907","key":"2c66a198da7766c78b6ce127097aec2d19711679","name":"⎅ grid=full, ↹ alignment=center"},
+        {"id":"25290:6923","key":"476dcd1b360b141198b3031450d2d17c1d227ff8","name":"⎅ grid=main / narrow, ↹ alignment=center"}
+      ]
+    },
+    {
+      "id": "25290:7292",
+      "key": "bcff6f2e9c140e993b282663052061b23c21ff3c",
+      "name": "tab-item",
+      "properties": [
+        {"name":"❤️ icon","id":"24263:0","type":"BOOLEAN"},
+        {"name":"➓ number indicator","id":"24263:5","type":"BOOLEAN"},
+        {"name":"label","id":"24306:2","type":"TEXT"},
+        {"name":"❖ state","type":"VARIANT","options":["enabled","focus","hover"]},
+        {"name":"✓ selected","type":"VARIANT","options":["off","on"]}
+      ],
+      "variants": [
+        {"id":"25290:7293","key":"eab2c79b1caa52570b1e6fe0d45ea0d1a73d40cb","name":"❖ state=enabled, ✓ selected=off"},
+        {"id":"25290:7297","key":"b6a588c5905a32edd44ee87dc4479417b6d3edc0","name":"❖ state=enabled, ✓ selected=on"},
+        {"id":"25290:7302","key":"782ce16528e7f5f241f9f0423ca0cecc5de24d95","name":"❖ state=hover, ✓ selected=on"},
+        {"id":"25290:7307","key":"6e4e19b746397f0a125ea4fa08dd5d4071a456cb","name":"❖ state=focus, ✓ selected=on"},
+        {"id":"25290:7313","key":"6496147762b795aba068ba7569a9b519f5a2bc03","name":"❖ state=hover, ✓ selected=off"},
+        {"id":"25290:7317","key":"1db63eb3086c206657f95a4faca9c92e84624949","name":"❖ state=focus, ✓ selected=off"}
+      ]
+    }
+  ]
+}

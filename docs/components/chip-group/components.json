@@ -1,0 +1,59 @@
+{
+  "components": [
+    {
+      "id": "18693:3541",
+      "key": "587a2ec2035ddb58c8ca46e6dfa032490c18c1fc",
+      "name": "chip",
+      "properties": [
+        {"name":"label","id":"18693:0","type":"TEXT"},
+        {"name":"❤ leading icon","id":"18693:23","type":"BOOLEAN"},
+        {"name":"leading icon","id":"18693:46","type":"INSTANCE_SWAP"},
+        {"name":"tailing icon","id":"18693:69","type":"INSTANCE_SWAP"},
+        {"name":"◆ type","type":"VARIANT","options":["selectable","removable"]},
+        {"name":"❖ state","type":"VARIANT","options":["disabled","enabled","focus","hover/pressed"]},
+        {"name":"↕️ size","type":"VARIANT","options":["small","medium"]},
+        {"name":"✓ selected","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"18693:3540","key":"eacbf47e66faac430be097feb72c8d84b1cc8621","name":"◆ type=selectable, ❖ state=enabled, ↕️ size=medium, ✓ selected=false"},
+        {"id":"18693:3536","key":"35c18966ee868f54579af175d0d26719f9ac1ee4","name":"◆ type=removable, ❖ state=enabled, ↕️ size=medium, ✓ selected=false"},
+        {"id":"18693:3533","key":"9f092b8d33c74003b9705550b174a91ccc4750fe","name":"◆ type=selectable, ❖ state=enabled, ↕️ size=medium, ✓ selected=true"},
+        {"id":"18693:3534","key":"e94ce78a685a79704cf5af617ffe3fc3c6cce5ec","name":"◆ type=selectable, ❖ state=disabled, ↕️ size=medium, ✓ selected=false"},
+        {"id":"18693:3530","key":"3a68fe3f4469a03b510f8dd9119d6fa326895014","name":"◆ type=selectable, ❖ state=disabled, ↕️ size=medium, ✓ selected=true"},
+        {"id":"18693:3531","key":"5b0fdbc65ab8e6f084e6a2b59e87fd656bbc2758","name":"◆ type=selectable, ❖ state=focus, ↕️ size=medium, ✓ selected=false"},
+        {"id":"18693:3529","key":"9bc9b931f4f0222bc30d7adc6f244f681da9b674","name":"◆ type=removable, ❖ state=focus, ↕️ size=medium, ✓ selected=false"},
+        {"id":"18693:3527","key":"266ef3e658d25a699274f3f7e3c1179747af449c","name":"◆ type=selectable, ❖ state=focus, ↕️ size=medium, ✓ selected=true"},
+        {"id":"18693:3526","key":"dee1ff55e8c1519b2d97c22bd9e8a26f2c775e97","name":"◆ type=selectable, ❖ state=hover/pressed, ↕️ size=medium, ✓ selected=false"},
+        {"id":"18693:3538","key":"395a0b7515b2e382c1a9047ccf359cf62270d6f3","name":"◆ type=removable, ❖ state=hover/pressed, ↕️ size=medium, ✓ selected=false"},
+        {"id":"18693:3524","key":"3a0594fae95257b2649617288d3f2dc6e7f6faf3","name":"◆ type=selectable, ❖ state=hover/pressed, ↕️ size=medium, ✓ selected=true"},
+        {"id":"18693:3525","key":"41c810e61e985688413d624b6a1eaf1d5c85bad6","name":"◆ type=selectable, ❖ state=enabled, ↕️ size=small, ✓ selected=false"},
+        {"id":"18693:3523","key":"3f017622c8953d7aa951d03c72692adb265d7a79","name":"◆ type=removable, ❖ state=enabled, ↕️ size=small, ✓ selected=false"},
+        {"id":"18693:3539","key":"7afb7d751e8a8626bef17766c3e4b3109223e6c3","name":"◆ type=selectable, ❖ state=enabled, ↕️ size=small, ✓ selected=true"},
+        {"id":"18693:3535","key":"8636e0d44cb9c8ddd4fd1b9f634a3a9c9514c633","name":"◆ type=selectable, ❖ state=disabled, ↕️ size=small, ✓ selected=false"},
+        {"id":"18693:3522","key":"423079a73be8b7a956d105ae452270bf33294b66","name":"◆ type=selectable, ❖ state=disabled, ↕️ size=small, ✓ selected=true"},
+        {"id":"18693:3521","key":"73247ce8e4dd222f190de545b2ed90529dcb1f48","name":"◆ type=selectable, ❖ state=focus, ↕️ size=small, ✓ selected=false"},
+        {"id":"18693:3537","key":"d944c00d34a33797443a6f02956c59a640a20d5b","name":"◆ type=removable, ❖ state=focus, ↕️ size=small, ✓ selected=false"},
+        {"id":"18693:3528","key":"de3bd73331177b2bd6a9dfc8e3dd435661866bd0","name":"◆ type=selectable, ❖ state=focus, ↕️ size=small, ✓ selected=true"},
+        {"id":"18693:3532","key":"699d29cf3d6422ae5d969183e024ed752ad326f0","name":"◆ type=selectable, ❖ state=hover/pressed, ↕️ size=small, ✓ selected=false"},
+        {"id":"18693:3520","key":"c5c8a1493e1de1c65f65ba7c726af81f32e071bc","name":"◆ type=removable, ❖ state=hover/pressed, ↕️ size=small, ✓ selected=false"},
+        {"id":"18693:3519","key":"72178eaa9052f21eb0b407307909174cee2addaa","name":"◆ type=selectable, ❖ state=hover/pressed, ↕️ size=small, ✓ selected=true"}
+      ]
+    },
+    {
+      "id": "19507:2408",
+      "key": "fc0291fde08efcb91022e176ee8eb3f5fa6c700b",
+      "name": "chip-group",
+      "properties": [
+        {"name":"🅰 lable","id":"19507:0","type":"BOOLEAN"},
+        {"name":"◆ type","type":"VARIANT","options":["removable","selectable"]},
+        {"name":"↕️ size","type":"VARIANT","options":["small","medium"]}
+      ],
+      "variants": [
+        {"id":"19507:2407","key":"da4bba9bd9863263241ae6023a376e6ec665ae66","name":"◆ type=selectable, ↕️ size=medium"},
+        {"id":"19507:2405","key":"1493c8c206c6a18e780272053ce20a6f55d88c91","name":"◆ type=selectable, ↕️ size=small"},
+        {"id":"19507:2406","key":"a052dbeb240d17e480e359689dcc8232916037a0","name":"◆ type=removable, ↕️ size=medium"},
+        {"id":"19507:2404","key":"90afa0420184704293b435108701a49075fcabf8","name":"◆ type=removable, ↕️ size=small"}
+      ]
+    }
+  ]
+}

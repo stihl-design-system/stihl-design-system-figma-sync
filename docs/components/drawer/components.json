@@ -1,0 +1,64 @@
+{
+  "components": [
+    {
+      "id": "14859:64968",
+      "key": "58e4a909a909e50f67b09dd676eeec9722e074b2",
+      "name": "Drawer",
+      "properties": [
+        {"name":"Property 1","type":"VARIANT","options":["desktop","mobile"]},
+        {"name":"Property 2","type":"VARIANT","options":["left","right"]},
+        {"name":"Scrollbar","type":"VARIANT","options":["false","true"]}
+      ],
+      "variants": [
+        {"id":"14859:64984","key":"b370c2da8a8cbb0f66725c940428d30ea2b89e93","name":"Property 1=desktop, Property 2=left, Scrollbar=false"},
+        {"id":"14859:64969","key":"8c4954f0cd1e983e4d74a5ae3d10dded6731c7df","name":"Property 1=desktop, Property 2=right, Scrollbar=false"},
+        {"id":"16282:8510","key":"4c451ab193810c404553495a73997181bb9306bf","name":"Property 1=desktop, Property 2=left, Scrollbar=true"},
+        {"id":"16282:8500","key":"4e96bfaa45f413b38e6580de43c5a249d3d2a6b8","name":"Property 1=desktop, Property 2=right, Scrollbar=true"},
+        {"id":"14859:65014","key":"1fdf3d609d620168ae241d70cd80b7386f7737db","name":"Property 1=mobile, Property 2=left, Scrollbar=false"},
+        {"id":"16282:8490","key":"fe28e0d591348c0f054acc77f1612048f81e7122","name":"Property 1=mobile, Property 2=right, Scrollbar=false"},
+        {"id":"14859:64999","key":"f5fe6e0fbda5dd4bc3bbaf5dd7e6fec3d05711c9","name":"Property 1=mobile, Property 2=left, Scrollbar=true"},
+        {"id":"16282:8480","key":"55c294e327cc3fa4f0aa7cb635b378644ffa0868","name":"Property 1=mobile, Property 2=right, Scrollbar=true"}
+      ]
+    },
+    {
+      "id": "16231:16773",
+      "key": "64ebac17875f83dea68d3708a77aef8e554a5361",
+      "name": "footer-drawer",
+      "properties": [
+        {"name":"⚀ third button","id":"15808:0","type":"BOOLEAN"},
+        {"name":"⚀ second button","id":"15808:4","type":"BOOLEAN"},
+        {"name":"⚀ first button","id":"15808:8","type":"BOOLEAN"},
+        {"name":"⎚ viewport","type":"VARIANT","options":["desktop","mobile"]},
+        {"name":"↔️ direction","type":"VARIANT","options":["horizontal","vertical"]},
+        {"name":"↤ primary position","type":"VARIANT","options":["left","right"]}
+      ],
+      "variants": [
+        {"id":"16231:16774","key":"c9effa53282c58a4d4f1ec59d3660c1ecc87dd9d","name":"⎚ viewport=desktop, ↔️ direction=horizontal, ↤ primary position=left"},
+        {"id":"16231:16779","key":"824192e733547d140541be0408df27cf179dd935","name":"⎚ viewport=desktop, ↔️ direction=horizontal, ↤ primary position=right"},
+        {"id":"16231:16784","key":"49c9f58902d8300821d46dc6f1805861a3e0e4f1","name":"⎚ viewport=desktop, ↔️ direction=vertical, ↤ primary position=left"},
+        {"id":"16231:16789","key":"4582c35866254b5ba306c22007872af87ea28c74","name":"⎚ viewport=desktop, ↔️ direction=vertical, ↤ primary position=right"},
+        {"id":"16231:16794","key":"7fc7863022bc40096ce9120077df67ecc0028e57","name":"⎚ viewport=mobile, ↔️ direction=vertical, ↤ primary position=left"},
+        {"id":"16231:16799","key":"382d5a9caa9c9fd650a58286e39c877b0781c412","name":"⎚ viewport=mobile, ↔️ direction=vertical, ↤ primary position=right"}
+      ]
+    },
+    {
+      "id": "15828:8245",
+      "key": "dae9adb220a76d5fd3c188383d349bca2f0da98a",
+      "name": "header-drawer",
+      "properties": [
+        {"name":"🅰 subline","id":"15184:3","type":"BOOLEAN"},
+        {"name":"⚀ close button","id":"15184:4","type":"BOOLEAN"},
+        {"name":"⚀ back button","id":"15184:5","type":"BOOLEAN"},
+        {"name":"🅰 heading","id":"15293:0","type":"BOOLEAN"},
+        {"name":"⎚ viewport","type":"VARIANT","options":["desktop","mobile"]},
+        {"name":"style","type":"VARIANT","options":["button","heading"]}
+      ],
+      "variants": [
+        {"id":"15828:8246","key":"70cbd499fc2ceaa0925cf64a9f92fe5aae3ea416","name":"⎚ viewport=desktop, style=heading"},
+        {"id":"34335:1829","key":"d2e2fad7cb9a5b78e48d004b8f50fa327a16f0d1","name":"⎚ viewport=desktop, style=button"},
+        {"id":"15828:8252","key":"54c15fd8424631a707422a8731a43c82e576f7e3","name":"⎚ viewport=mobile, style=heading"},
+        {"id":"34335:1835","key":"222dfd5c29cece5d35c92f3671f023bbea9ef749","name":"⎚ viewport=mobile, style=button"}
+      ]
+    }
+  ]
+}

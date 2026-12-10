@@ -1,0 +1,20 @@
+{
+  "components": [
+    {
+      "id": "7:92",
+      "key": "1ff1f83ed5e6585702d40111fbf4e9763f71ac1c",
+      "name": "title",
+      "properties": [
+        {"name":"title text","id":"78:0","type":"TEXT"},
+        {"name":"↕️ size","type":"VARIANT","options":["l","xl"]},
+        {"name":"⎚ viewport","type":"VARIANT","options":["desktop","mobile"]}
+      ],
+      "variants": [
+        {"id":"7:93","key":"6f90bb7ff2d5fe65a0facda49d7fb6cae49c6c2c","name":"↕️ size=xl, ⎚ viewport=desktop"},
+        {"id":"7:96","key":"15ac1958a3816c57d1acd0ff7f544cd00fca71fe","name":"↕️ size=xl, ⎚ viewport=mobile"},
+        {"id":"7:99","key":"8c6ab50a74634bf24014332f40d29bc010682be1","name":"↕️ size=l, ⎚ viewport=mobile"},
+        {"id":"7:102","key":"667d1e0847a6de0a41edc90ef4e80e9f05265646","name":"↕️ size=l, ⎚ viewport=desktop"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "components": [
+    {
+      "id": "19734:255",
+      "key": "cd10751c599f112e046a5ebdb309bfdce18b623e",
+      "name": "flag",
+      "properties": [
+        {"name":"label","id":"19734:0","type":"TEXT"},
+        {"name":"❤ icon","id":"19734:7","type":"BOOLEAN"},
+        {"name":"icon","id":"19734:14","type":"INSTANCE_SWAP"},
+        {"name":"❂ color","type":"VARIANT","options":["status: info","status: success","status: warning","status: error","promo: neutral","promo: highlight"]}
+      ],
+      "variants": [
+        {"id":"19734:254","key":"e0ba46ad4f3f5166d4f83d3fb8d1db5e167c9e85","name":"❂ color=status: info"},
+        {"id":"19734:256","key":"0e2f3f7b6bf65ecf72ddbdcb9e39341413d56827","name":"❂ color=status: warning"},
+        {"id":"19734:260","key":"3efd542f7692bf07db0f01267cdb92f5b2c75a5e","name":"❂ color=status: error"},
+        {"id":"19734:264","key":"97d0f7c051665c2e7d316e51a6f41f5a219663c8","name":"❂ color=status: success"},
+        {"id":"19734:268","key":"9335762ab30014fa718498a59f8e7a680d923c29","name":"❂ color=promo: highlight"},
+        {"id":"51628:1457","key":"1565ac77f8007ef82fa1d769c40edd6e14a7a0c5","name":"❂ color=promo: neutral"}
+      ]
+    }
+  ]
+}

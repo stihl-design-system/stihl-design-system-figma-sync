@@ -1,0 +1,101 @@
+{
+  "components": [
+    {
+      "id": "9050:6064",
+      "key": "e1f68523d3123e77e46ed9cc3fe4e804d4e0ae01",
+      "name": "logo",
+      "properties": [
+        {"name":"◆ type","type":"VARIANT","options":["reduced","default"]},
+        {"name":"logos","type":"VARIANT","options":["connected","my-stihl","imow","main"]}
+      ],
+      "variants": [
+        {"id":"9050:819","key":"91a0762bbab99afb4fa16cd7de75ba86cf31cb1c","name":"◆ type=default, logos=main"},
+        {"id":"9050:6304","key":"acbfc9c775b29eeaff27fc4ae2a04a95c9222a8d","name":"◆ type=reduced, logos=main"},
+        {"id":"33497:1244","key":"20a48afbeb67a604ce8392322f73ce2e8cbbb66b","name":"◆ type=reduced, logos=connected"},
+        {"id":"33497:1246","key":"1842d18b57c746ad244e1f218018af03fd17226f","name":"◆ type=reduced, logos=my-stihl"},
+        {"id":"33497:1299","key":"9d7c243320420d4fcd7cec02acf20e0fcef9e761","name":"◆ type=reduced, logos=imow"}
+      ]
+    },
+    {
+      "id": "9050:6279",
+      "key": "f89824f71d8ee50234fe2c1f62cefcc84b14b64b",
+      "name": "favicon_stihl",
+      "properties": [
+        {"name":"↕️ size","type":"VARIANT","options":["16px","32px","128px","180px","192px","512px"]}
+      ],
+      "variants": [
+        {"id":"9050:6280","key":"7546265137cf662470f26f26145ae62c54f2670e","name":"↕️ size=16px"},
+        {"id":"9050:6283","key":"b9e3d826574bbcd44f273a5b03031563d161c0d8","name":"↕️ size=32px"},
+        {"id":"9050:6286","key":"4fd1481223f7b49608fae8c5ac84b32411c1a71b","name":"↕️ size=128px"},
+        {"id":"9050:6289","key":"079cd35a480d8358beab287d6f4f4669b311ab49","name":"↕️ size=180px"},
+        {"id":"9050:6292","key":"7d6eb00b9efa8bd0a187517728663deab1d5f47a","name":"↕️ size=192px"},
+        {"id":"9050:6295","key":"5a6fbf6c00713aa01599d5a4fdfe4bf660233aed","name":"↕️ size=512px"}
+      ]
+    },
+    {
+      "id": "33497:1140",
+      "key": "bb006a7f91da9528046ea6558868cca1d3a84940",
+      "name": "favicon_connected",
+      "properties": [
+        {"name":"↕️ size","type":"VARIANT","options":["16px","32px","128px","180px","192px","512px"]}
+      ],
+      "variants": [
+        {"id":"33497:1141","key":"d755fb80d45285b010309cb8fd05eaa381ff4bee","name":"↕️ size=16px"},
+        {"id":"33497:1143","key":"30506a10c5f76ce6b5f71a67a84223eaf7abefdf","name":"↕️ size=32px"},
+        {"id":"33497:1145","key":"c460996786e6530ef59d9043e34332d31c5a4772","name":"↕️ size=128px"},
+        {"id":"33497:1147","key":"a57a031c0fb22b2cb42f5f3094ea804341de1c5c","name":"↕️ size=180px"},
+        {"id":"33497:1149","key":"ea50562116a270fea84a63ba3a8ffce0ca371e5f","name":"↕️ size=192px"},
+        {"id":"33497:1151","key":"5ac60a9f81b3a7e8a6a3dcdab36f144a12e3399e","name":"↕️ size=512px"}
+      ]
+    },
+    {
+      "id": "33497:1153",
+      "key": "7423257131fcda30e17f878becc11591598581b4",
+      "name": "favicon_my-stihl",
+      "properties": [
+        {"name":"↕️ size","type":"VARIANT","options":["512px","192px","180px","128px","32px","16px"]}
+      ],
+      "variants": [
+        {"id":"33497:1154","key":"0feb8999a2374ce558f0a4641f58cca3e71ba466","name":"↕️ size=16px"},
+        {"id":"33497:1156","key":"2022e54ce6897664e85ea35fb39bc8cd07155d55","name":"↕️ size=32px"},
+        {"id":"33497:1158","key":"102a034fb31cf73aa9760871f71c879106123efc","name":"↕️ size=128px"},
+        {"id":"33497:1160","key":"b16c9a9d2d1bf6494f164a6cf8935a3fe11a5b39","name":"↕️ size=180px"},
+        {"id":"33497:1162","key":"1e67391b6c0e7b2315881c82ee03a8976b3b71ea","name":"↕️ size=192px"},
+        {"id":"33497:1164","key":"26e58850ee205e3587f270a8d05b1de4f32a15ab","name":"↕️ size=512px"}
+      ]
+    },
+    {
+      "id": "33497:1239",
+      "key": "6ad688acc2611e999369ae3c3ce949b67d182e49",
+      "name": "favicon_imow",
+      "properties": [
+        {"name":"↕️ size","type":"VARIANT","options":["16px","32px","128px","180px","192px","512px"]}
+      ],
+      "variants": [
+        {"id":"33497:1238","key":"c1fdbe7881b793d929337b3c5a9963084ad2ba61","name":"↕️ size=16px"},
+        {"id":"33497:1237","key":"132f5883d3f7a37a6d950155cd062dfdb218a330","name":"↕️ size=32px"},
+        {"id":"33497:1236","key":"f02eff9aa8ff0624ff96bee42c72c4b94ec1acde","name":"↕️ size=128px"},
+        {"id":"33497:1234","key":"79dce867aa3c5c64eb95d140fbc7cc448e42e3fc","name":"↕️ size=180px"},
+        {"id":"33497:1233","key":"24d06ba6a1d28770442a021e721193300a40315a","name":"↕️ size=192px"},
+        {"id":"33497:1235","key":"6ab9287ebb67f1ae971277547999248429c41778","name":"↕️ size=512px"}
+      ]
+    },
+    {
+      "id": "36986:4678",
+      "key": "de430462e9fa5182b26e34ce1197b21ce136ca78",
+      "name": "100-years-logo",
+      "properties": [
+        {"name":"color","type":"VARIANT","options":["black","orange","white"]},
+        {"name":"date","type":"VARIANT","options":["false","true"]}
+      ],
+      "variants": [
+        {"id":"36986:4677","key":"3683b54aef44b8131071eef93ba628ee07265427","name":"color=black, date=false"},
+        {"id":"36986:4676","key":"e9945d604a97caf949110408e66d15b846b01720","name":"color=orange, date=false"},
+        {"id":"36986:4675","key":"c822c5297073c015a978153670f09993c87de677","name":"color=white, date=false"},
+        {"id":"36986:4674","key":"e3ff9f27ac0fc5e2c3a8e84ac4b1f33e2dc719a0","name":"color=black, date=true"},
+        {"id":"36986:4673","key":"662c3f3a1cd1f9ae8732996cbaa9cabab62ae64a","name":"color=orange, date=true"},
+        {"id":"36986:4672","key":"1ae94c17aea38c1476cc004006b75638d6b8de74","name":"color=white, date=true"}
+      ]
+    }
+  ]
+}

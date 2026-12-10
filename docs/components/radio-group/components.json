@@ -1,0 +1,137 @@
+{
+  "components": [
+    {
+      "id": "1007:122",
+      "key": "179fe01de0727768c08be863950f03a686b80066",
+      "name": "radio-group",
+      "properties": [
+        {"name":"🅰 hint","id":"1255:3","type":"BOOLEAN"},
+        {"name":"𐄂 invalid","id":"5626:0","type":"BOOLEAN"},
+        {"name":"ℹ️ info-button","id":"39606:16","type":"BOOLEAN"},
+        {"name":"legend","id":"41055:5","type":"TEXT"},
+        {"name":"hint","id":"41055:9","type":"TEXT"},
+        {"name":"▪ item 3","id":"42116:8","type":"BOOLEAN"},
+        {"name":"▪ item 4","id":"42116:12","type":"BOOLEAN"},
+        {"name":"▪ item 5","id":"42116:16","type":"BOOLEAN"},
+        {"name":"🅰 legend","id":"53378:10","type":"BOOLEAN"},
+        {"name":"↔️ orientation","type":"VARIANT","options":["horizontal","vertical"]},
+        {"name":"🅰 show title","type":"VARIANT","options":["false","true"]}
+      ],
+      "variants": [
+        {"id":"1007:121","key":"20e5ecc1d81d1f7c42b2e990c99a1293de66bec0","name":"↔️ orientation=vertical, 🅰 show title=false"},
+        {"id":"14299:5861","key":"c9ab5f27653fed90293c75d296bd41ec66f7bc6a","name":"↔️ orientation=vertical, 🅰 show title=true"},
+        {"id":"1007:120","key":"d037cfdcc59367a770b08467f1c60cc2c25dcd8e","name":"↔️ orientation=horizontal, 🅰 show title=false"}
+      ]
+    },
+    {
+      "id": "1002:2437",
+      "key": "e914757ae08c040835e419620af4eb4c0d2c32f2",
+      "name": "building-element-radio",
+      "properties": [
+        {"name":"🅰 label","id":"1002:0","type":"BOOLEAN"},
+        {"name":"label","id":"1002:9","type":"TEXT"},
+        {"name":"🅰 checked hint","id":"14295:0","type":"BOOLEAN"},
+        {"name":"☐ images","id":"14784:0","type":"BOOLEAN"},
+        {"name":"◆ type","type":"VARIANT","options":["label","title"]},
+        {"name":"❖ state","type":"VARIANT","options":["enabled","hover/pressed","focus","disabled"]},
+        {"name":"✓ checked","type":"VARIANT","options":["true","false"]},
+        {"name":"𐄂 invalid","type":"VARIANT","options":["false","true"]}
+      ],
+      "variants": [
+        {"id":"1002:2432","key":"1101c4f73e1d726b5d896c76d0b3005e9ed02a6e","name":"◆ type=label, ❖ state=enabled, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"14299:5396","key":"44b011101facf86de79f210f6b84c55796a0801c","name":"◆ type=title, ❖ state=enabled, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"14784:9990","key":"9a377c6d7a92edfadb47307bd2e7a65aa9be05bb","name":"◆ type=title, ❖ state=enabled, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"14784:11098","key":"b81fafecd126c58563235636fbd981377b14c873","name":"◆ type=title, ❖ state=enabled, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"14784:11248","key":"dc13b60a37913927d2070ae69cf67b548661acd7","name":"◆ type=title, ❖ state=enabled, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"14784:7262","key":"b43067684b0a5d8cff63fea7d28619a4335ac7e2","name":"◆ type=title, ❖ state=hover/pressed, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"14784:10000","key":"1da191f8c8f0bd51c820cad0ea3e91d0070d03a4","name":"◆ type=title, ❖ state=hover/pressed, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"14784:11109","key":"98fd93723f0f76e0d86a3d6d5c6dfa4d011cd105","name":"◆ type=title, ❖ state=hover/pressed, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"14784:11258","key":"171ff255bb405f8be3cf98c041648db5114af181","name":"◆ type=title, ❖ state=hover/pressed, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"14784:7276","key":"356b1452d2fca59c84d2db91b549f5a6e1db9662","name":"◆ type=title, ❖ state=focus, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"14784:10010","key":"7e81561c2f0e941af3daf8f531181e17a61609dc","name":"◆ type=title, ❖ state=focus, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"14784:11120","key":"bdd309eb7ac114031f09612038c178fe0481b8a7","name":"◆ type=title, ❖ state=focus, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"14784:11268","key":"ff4afd96023f583cf1a6c6976ca03e03832dd177","name":"◆ type=title, ❖ state=focus, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"14784:7290","key":"1d533e40d9a387779d0a9c213c77c5699c009d67","name":"◆ type=title, ❖ state=disabled, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"14784:10021","key":"b72a6c19e7927db48943295094f19f09b9153595","name":"◆ type=title, ❖ state=disabled, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"5626:2149","key":"64dd6f49d4ef53d50e0909d6b4fc0ff930b981fe","name":"◆ type=label, ❖ state=enabled, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"1002:2434","key":"6df2e91e9b4f657b4292c4ff21318f91b1cdf6c5","name":"◆ type=label, ❖ state=hover/pressed, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"5626:2152","key":"3d2df51f5c2ea929567df0d375a9720367e4e49f","name":"◆ type=label, ❖ state=hover/pressed, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"1002:2435","key":"676add9e93897223d2f8f96665a3ce0d3e6d85b3","name":"◆ type=label, ❖ state=focus, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"5626:2155","key":"333dd2b30762fcd2ba3590e704c097ac15c02eb2","name":"◆ type=label, ❖ state=focus, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"1002:2430","key":"fb78e7d9c570781fdbb7a0ea1fbae15e7c376233","name":"◆ type=label, ❖ state=disabled, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"1002:2436","key":"bb5e85654a0b96f041a9b56aed65289f78e41149","name":"◆ type=label, ❖ state=enabled, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"5626:2159","key":"509be5d40cefc6c9c2986c76de2eeeb5d0a8a91e","name":"◆ type=label, ❖ state=enabled, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"1002:2431","key":"4dc90d43a251e12adafaab2d1d4ffb92111761d6","name":"◆ type=label, ❖ state=hover/pressed, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"5626:2163","key":"8d582660f40cdb3f1f2aa7b678814967b421c882","name":"◆ type=label, ❖ state=hover/pressed, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"1002:2429","key":"e46b0f643f228285bf0868bd447e7584c212e627","name":"◆ type=label, ❖ state=focus, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"5626:2167","key":"b641225ff75b4896c5fe3b4175444de42a9e1bd2","name":"◆ type=label, ❖ state=focus, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"1002:2433","key":"f39c6f10371455ab495eb739eb3f931798d62992","name":"◆ type=label, ❖ state=disabled, ✓ checked=true, 𐄂 invalid=false"}
+      ]
+    },
+    {
+      "id": "41996:8548",
+      "key": "f16af9506e21bc61e9358d9c69fdade8f9d0515a",
+      "name": "radio-group-with-image",
+      "properties": [
+        {"name":"🅰 legend","id":"41996:0","type":"BOOLEAN"},
+        {"name":"🅰 hint","id":"41996:1","type":"BOOLEAN"},
+        {"name":"hint","id":"41996:2","type":"TEXT"},
+        {"name":"▪ item 3","id":"41996:3","type":"BOOLEAN"},
+        {"name":"𐄂 invalid","id":"41996:4","type":"BOOLEAN"},
+        {"name":"📐 layout helper 1","id":"41996:5","type":"BOOLEAN"},
+        {"name":"▪ item 4","id":"41996:6","type":"BOOLEAN"},
+        {"name":"📐 layout helper 2","id":"41996:7","type":"BOOLEAN"},
+        {"name":"ℹ️ info-button","id":"41996:8","type":"BOOLEAN"},
+        {"name":"legend","id":"53368:3","type":"TEXT"},
+        {"name":"🅰 show title","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"42001:16","key":"21c540471bddfd1da404c9e349737041f65caa26","name":"🅰 show title=true"},
+        {"id":"41996:8549","key":"646625b4ddbb3ef4f8649ecd91f5bfba2509ba76","name":"🅰 show title=false"}
+      ]
+    },
+    {
+      "id": "40938:4291",
+      "key": "26c6587e546952e4ce4845e8bb7fc89bde8a5082",
+      "name": "building-element-radio-with-image",
+      "properties": [
+        {"name":"hint text","id":"40771:0","type":"TEXT"},
+        {"name":"label text","id":"40771:43","type":"TEXT"},
+        {"name":"❖ state","type":"VARIANT","options":["enabled","hover / pressed","focus","disabled"]},
+        {"name":"🅰 show title","type":"VARIANT","options":["false","true"]},
+        {"name":"✓ checked","type":"VARIANT","options":["false","true"]},
+        {"name":"𐄂 invalid","type":"VARIANT","options":["true","false"]}
+      ],
+      "variants": [
+        {"id":"40938:4292","key":"1b31ff7447b05daaf799854756b8e2e564c6db87","name":"❖ state=enabled, 🅰 show title=true, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4305","key":"94bb7c02af36be2e29a117adaf609a48316c7e60","name":"❖ state=hover / pressed, 🅰 show title=true, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4318","key":"584305140e05ee060f5e25ffce682e3f7e53d32d","name":"❖ state=focus, 🅰 show title=true, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4332","key":"c17f2ae403f5470ede4336e0514234f97849add0","name":"❖ state=disabled, 🅰 show title=true, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4345","key":"4183c0e2c69c7efcb69389fe5aa05793824fc727","name":"❖ state=enabled, 🅰 show title=true, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4361","key":"7014f9ba765812b8e4c241b773155b0ea17f1e5d","name":"❖ state=hover / pressed, 🅰 show title=true, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4377","key":"0f0f25a93423b6f8aadbab2f9fc900ac5c6d8f28","name":"❖ state=focus, 🅰 show title=true, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4394","key":"c48b55128c70ce977bf1c5b641baa9b0f9ff71b3","name":"❖ state=disabled, 🅰 show title=true, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4410","key":"b456b20b350384fb7db872c7b7885fa9897e1fbc","name":"❖ state=enabled, 🅰 show title=true, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"40938:4423","key":"6cda86622042f6ab7a9705912c720943d8d61a73","name":"❖ state=hover / pressed, 🅰 show title=true, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"40938:4436","key":"fd083fdb6d576c823cebb0aff425ab504bc6d249","name":"❖ state=focus, 🅰 show title=true, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"40938:4450","key":"97d6d25857607a30a7dc93c4c0a50e83ad7f4d57","name":"❖ state=enabled, 🅰 show title=true, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"40938:4466","key":"91c8ab635b1c845c2264bb32d20bdbdf71d5f588","name":"❖ state=hover / pressed, 🅰 show title=true, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"40938:4482","key":"aa14df9b3fb768858755c1506ca7ee3599521637","name":"❖ state=focus, 🅰 show title=true, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"40938:4499","key":"bbafc16083f527d27e8612c43a78935e527b1ac7","name":"❖ state=enabled, 🅰 show title=false, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4509","key":"1308fa51bc7800ab041a6d2349c536e919f92323","name":"❖ state=hover / pressed, 🅰 show title=false, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4519","key":"8e84c9a1f6ec59ea806274ac5c76a13ee323cd2f","name":"❖ state=focus, 🅰 show title=false, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4530","key":"f5e74a33864d703e9aeb6026f96c2054b46eb87d","name":"❖ state=disabled, 🅰 show title=false, ✓ checked=false, 𐄂 invalid=false"},
+        {"id":"40938:4540","key":"6d0253a23ea8c462f51ab21c8d09b160cb6b6d5e","name":"❖ state=enabled, 🅰 show title=false, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4553","key":"e93cf5a23a5795816bcf8e6e79b832129fc0eae9","name":"❖ state=hover / pressed, 🅰 show title=false, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4566","key":"996978b92ad6a46a5298380748ffaac923598b35","name":"❖ state=focus, 🅰 show title=false, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4580","key":"f270b49ef2175aadbd57fcc32ac937e9c7fdf821","name":"❖ state=disabled, 🅰 show title=false, ✓ checked=true, 𐄂 invalid=false"},
+        {"id":"40938:4593","key":"4c6ab9559cf3df276ff39915862f88fd03fbac1a","name":"❖ state=enabled, 🅰 show title=false, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"40938:4603","key":"4441f0e858470ac824596a2be1901d7d869447e2","name":"❖ state=hover / pressed, 🅰 show title=false, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"40938:4613","key":"4d6da44841e48ea03dfb5fdf663a61c648dff28f","name":"❖ state=focus, 🅰 show title=false, ✓ checked=false, 𐄂 invalid=true"},
+        {"id":"40938:4624","key":"4351fc8bfb9e352fdb04f6057dfd53daeb2b6fe0","name":"❖ state=enabled, 🅰 show title=false, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"40938:4637","key":"791796e7b899ed0dec9375cc0e6d780636e79ceb","name":"❖ state=hover / pressed, 🅰 show title=false, ✓ checked=true, 𐄂 invalid=true"},
+        {"id":"40938:4650","key":"63ea9733a766414bf050696e774d635beefeae06","name":"❖ state=focus, 🅰 show title=false, ✓ checked=true, 𐄂 invalid=true"}
+      ]
+    }
+  ]
+}

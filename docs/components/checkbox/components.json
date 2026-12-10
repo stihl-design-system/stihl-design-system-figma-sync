@@ -1,0 +1,55 @@
+{
+  "components": [
+    {
+      "id": "1049:166",
+      "key": "8dff57160bdb0382719f1c72688ebb55e49a14ab",
+      "name": "checkbox",
+      "properties": [
+        {"name":"🅰 system feedback","id":"1049:0","type":"BOOLEAN"},
+        {"name":"label","id":"1049:18","type":"TEXT"},
+        {"name":"🅰 label","id":"1049:36","type":"BOOLEAN"},
+        {"name":"❖ state","type":"VARIANT","options":["default","hover/pressed","focus","disabled"]},
+        {"name":"✓ checked","type":"VARIANT","options":["false","true"]},
+        {"name":"- indeterminate","type":"VARIANT","options":["false","true"]},
+        {"name":"⤬ invalid","type":"VARIANT","options":["false","true"]}
+      ],
+      "variants": [
+        {"id":"1049:157","key":"249c3f11eeb693edc09130b63fca4b0b4efd24aa","name":"❖ state=default, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:164","key":"ca631237d2bfe9a3934b710121ea88d4fd829d29","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:161","key":"fb1d5611760b3bf6bd6c2258b2861138245e2ada","name":"❖ state=focus, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:163","key":"6f9ab0d204df272977d13ee1c18ddaa60bd206e0","name":"❖ state=disabled, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:165","key":"01e3883f5cc757b4a098d4f8d8fc0642d95e0d7f","name":"❖ state=default, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:160","key":"5376b80f0de32495bb279108004e67f434668660","name":"❖ state=default, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
+        {"id":"1049:162","key":"2a91e62348d55f95ccff5e01c0edc41f719e0ab4","name":"❖ state=hover/pressed, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:158","key":"5c89575f1748de6110f49b3b3cc3805648898b84","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
+        {"id":"1049:155","key":"eb84e4c8dc490da406a6411f4f8653b394d62026","name":"❖ state=focus, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:154","key":"11dc13edf9d32d7c58abacc1bcb2c211a50d58c9","name":"❖ state=focus, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
+        {"id":"1049:156","key":"713f7717913f94e52fd62c9d459d95f0c50cc38e","name":"❖ state=disabled, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:152","key":"0fc383023a06c189a8145131c06bef967a2387f4","name":"❖ state=default, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:153","key":"5a0629067f745afa627e4c42126f90618371c95a","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:151","key":"e549f4d2ecd640be3fa7b2c0b9d204d2d2921431","name":"❖ state=focus, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:150","key":"281397861cb3f0d3a4e370261c34b02c598a62e5","name":"❖ state=default, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:159","key":"378fd43228628c790d2a05cec6485e9b7fe54d19","name":"❖ state=hover/pressed, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:149","key":"02c1449c2a902cdbadff835615764e43bb43923e","name":"❖ state=focus, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"}
+      ]
+    },
+    {
+      "id": "1255:134",
+      "key": "51fd096dc7c521429a37a08d183e8d307923cccc",
+      "name": "checkbox-group",
+      "properties": [
+        {"name":"🅰 hint","id":"1255:3","type":"BOOLEAN"},
+        {"name":"⤬ invalid","id":"1255:6","type":"BOOLEAN"},
+        {"name":"ℹ️ info-button","id":"39606:13","type":"BOOLEAN"},
+        {"name":"🅰 legend","id":"53368:0","type":"BOOLEAN"},
+        {"name":"hint","id":"53739:3","type":"TEXT"},
+        {"name":"legend","id":"53739:6","type":"TEXT"},
+        {"name":"↔️ direction","type":"VARIANT","options":["horizontal","vertical"]}
+      ],
+      "variants": [
+        {"id":"1255:135","key":"cdae32079561acf9746ac62f31ded21cdef27d34","name":"↔️ direction=vertical"},
+        {"id":"1255:145","key":"c110e791ce8761be1b7f839b33173636a73ccdbe","name":"↔️ direction=horizontal"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "components": [
+    {
+      "id": "24901:942",
+      "key": "287fed7ed1eee2837dbe5f10f3e9110b3cd36530",
+      "name": "breadcrumb",
+      "properties": [
+        {"name":"level 2","id":"24901:0","type":"BOOLEAN"},
+        {"name":"level 3","id":"24901:3","type":"BOOLEAN"},
+        {"name":"level 4","id":"24901:6","type":"BOOLEAN"},
+        {"name":"level 5","id":"24901:9","type":"BOOLEAN"},
+        {"name":"level 6","id":"24901:12","type":"BOOLEAN"},
+        {"name":"↔️ expanded","type":"VARIANT","options":["false","true"]}
+      ],
+      "variants": [
+        {"id":"24901:943","key":"4bd77d8195352b50a2c03bd86942582cb1621462","name":"↔️ expanded=true"},
+        {"id":"24901:959","key":"d07d5a8fbce1f43ac9bc8c951863daff9e51065c","name":"↔️ expanded=false"}
+      ]
+    }
+  ]
+}

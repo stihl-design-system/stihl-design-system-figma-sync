@@ -1,0 +1,43 @@
+{
+  "components": [
+    {
+      "id": "37084:826",
+      "key": "9c82b62609a6f5a310e3fbf83dfad26bd2f04305",
+      "name": "popover",
+      "properties": [
+        {"name":"overflow","id":"42303:0","type":"BOOLEAN"},
+        {"name":"▼ arrow","type":"VARIANT","options":["false","true"]},
+        {"name":"⎐ arrow placement","type":"VARIANT","options":["above","below","left","right","none"]},
+        {"name":"↹  arrow alignment","type":"VARIANT","options":["start","center","end","none"]},
+        {"name":"color","type":"VARIANT","options":["white","grey"]}
+      ],
+      "variants": [
+        {"id":"37084:808","key":"6e409aa3ba3e703c8b9c834fc2b6178798d0d724","name":"▼ arrow=true, ⎐ arrow placement=above, ↹  arrow alignment=start, color=white"},
+        {"id":"37084:824","key":"a08f30101fcf25178a5530367fe522f34b619e0b","name":"▼ arrow=true, ⎐ arrow placement=above, ↹  arrow alignment=start, color=grey"},
+        {"id":"37084:820","key":"01fa49c02b7cf2201505f4574274354975700ad3","name":"▼ arrow=true, ⎐ arrow placement=left, ↹  arrow alignment=start, color=white"},
+        {"id":"37084:825","key":"2cd9803dea64ed5e85c9b24286ec1be8b52a973e","name":"▼ arrow=true, ⎐ arrow placement=left, ↹  arrow alignment=start, color=grey"},
+        {"id":"37084:823","key":"effbaafdd4be7362d8bd2d57f4f6521a54394786","name":"▼ arrow=true, ⎐ arrow placement=right, ↹  arrow alignment=start, color=white"},
+        {"id":"37084:813","key":"1d0a518d758b5ed5eadf27ab67f22625daece0a0","name":"▼ arrow=true, ⎐ arrow placement=right, ↹  arrow alignment=start, color=grey"},
+        {"id":"37084:818","key":"788d951e5b20a56bf99966fa5640452f0f8bd80f","name":"▼ arrow=true, ⎐ arrow placement=above, ↹  arrow alignment=center, color=white"},
+        {"id":"37084:805","key":"fba9b782944dd83849c8972a50f925a453612f76","name":"▼ arrow=true, ⎐ arrow placement=above, ↹  arrow alignment=center, color=grey"},
+        {"id":"37084:803","key":"ea37507ba90e75e7f8c2cc92ba7da7cd18f5a21f","name":"▼ arrow=true, ⎐ arrow placement=left, ↹  arrow alignment=center, color=white"},
+        {"id":"37084:809","key":"2c48843ac1327aa29d6ba13ab0ffc0ede9b95196","name":"▼ arrow=true, ⎐ arrow placement=left, ↹  arrow alignment=center, color=grey"},
+        {"id":"37084:817","key":"57b42c0fa4fbaa6544bd0b521080a2341a6f953f","name":"▼ arrow=true, ⎐ arrow placement=right, ↹  arrow alignment=center, color=white"},
+        {"id":"37084:819","key":"d6badc6112efbb29ef2746b697376ebb128e15b3","name":"▼ arrow=true, ⎐ arrow placement=right, ↹  arrow alignment=center, color=grey"},
+        {"id":"37084:815","key":"3c917b39daf809e2565f5ed84c077614912d48e8","name":"▼ arrow=true, ⎐ arrow placement=above, ↹  arrow alignment=end, color=white"},
+        {"id":"37084:821","key":"1e34c880cb281d7e19c070206cafd5b40e46e7da","name":"▼ arrow=true, ⎐ arrow placement=above, ↹  arrow alignment=end, color=grey"},
+        {"id":"37084:814","key":"498ddcd23274fa086bceba4c220086e0f0d4965e","name":"▼ arrow=true, ⎐ arrow placement=left, ↹  arrow alignment=end, color=white"},
+        {"id":"37084:816","key":"2ae63e72dbc30bc92348f6ba930c61be729d503b","name":"▼ arrow=true, ⎐ arrow placement=left, ↹  arrow alignment=end, color=grey"},
+        {"id":"37084:812","key":"17ed9d323d1f6ad05319e07709e03f2f6413597b","name":"▼ arrow=true, ⎐ arrow placement=right, ↹  arrow alignment=end, color=white"},
+        {"id":"37084:811","key":"0b45ba35165bc60c3920ebfd3e13edd44f0157a8","name":"▼ arrow=true, ⎐ arrow placement=right, ↹  arrow alignment=end, color=grey"},
+        {"id":"37084:810","key":"e9c4d21c1f12f98d4225f92d88aaf83963357c68","name":"▼ arrow=true, ⎐ arrow placement=below, ↹  arrow alignment=start, color=white"},
+        {"id":"37084:807","key":"f8fcbb5598a49c3feec286908704b4478a4ed6ca","name":"▼ arrow=true, ⎐ arrow placement=below, ↹  arrow alignment=start, color=grey"},
+        {"id":"37084:806","key":"f7d164b887f549c82efb05b607a8c85659313170","name":"▼ arrow=true, ⎐ arrow placement=below, ↹  arrow alignment=center, color=white"},
+        {"id":"37084:804","key":"6e0b8af09c7075c3324fbed0f15d340fb47e1684","name":"▼ arrow=true, ⎐ arrow placement=below, ↹  arrow alignment=center, color=grey"},
+        {"id":"37084:822","key":"f7d2e63e4b615e0a77d410b38ea386f24f982e97","name":"▼ arrow=true, ⎐ arrow placement=below, ↹  arrow alignment=end, color=white"},
+        {"id":"37084:802","key":"14bd2cb9fdf1aa5185ebbb6ae464d5af43280515","name":"▼ arrow=true, ⎐ arrow placement=below, ↹  arrow alignment=end, color=grey"},
+        {"id":"37084:801","key":"c2960b9cb7fac57abc74f07a918334564a5788af","name":"▼ arrow=false, ⎐ arrow placement=none, ↹  arrow alignment=none, color=white"}
+      ]
+    }
+  ]
+}

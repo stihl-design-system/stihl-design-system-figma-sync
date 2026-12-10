@@ -1,0 +1,16 @@
+{
+  "components": [
+    {
+      "id": "33501:7744",
+      "key": "e9c518fc52041a20945de90aef51f8aef14a3b1e",
+      "name": "divider",
+      "properties": [
+        {"name":"Direction","type":"VARIANT","options":["horizontal","vertical"]}
+      ],
+      "variants": [
+        {"id":"33501:7745","key":"889ad37f1f7dd93c852e660d5d39f5fc84ec788b","name":"Direction=horizontal"},
+        {"id":"33501:7747","key":"9fc986c558128cb5a5ca4b1ef8dd46b7d183adb0","name":"Direction=vertical"}
+      ]
+    }
+  ]
+}

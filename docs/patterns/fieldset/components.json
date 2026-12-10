@@ -1,0 +1,17 @@
+{
+  "components": [
+    {
+      "id": "8:2334",
+      "key": "2ecb9ea2e8f1da3e12081e8dee4b4b9d4f5c7444",
+      "name": "fieldset",
+      "properties": [
+        {"name":"🅰 description","id":"4420:2","type":"BOOLEAN"},
+        {"name":"🅰 system feedback","id":"4420:3","type":"BOOLEAN"},
+        {"name":"ℹ️ info-button","id":"10438:0","type":"BOOLEAN"},
+        {"name":"🅰 legend","id":"13393:0","type":"BOOLEAN"},
+        {"name":"description","id":"13393:1","type":"TEXT"},
+        {"name":"legend","id":"13393:2","type":"TEXT"}
+      ]
+    }
+  ]
+}
