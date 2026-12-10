@@ -1,6 +1,6 @@
 import {
+  countDecisions,
   countImages,
-  needsDecision,
   reviewId,
   type CaptionEdit,
   type CaptionEditStatus,
@@ -31,6 +31,7 @@ interface ReviewRow {
   title: string;
   counts: string;
   texts: number;
+  components: number;
   total: number;
   status: ReviewStatus;
   finished_at: string | null;
@@ -45,17 +46,22 @@ const SUMMARY_COLUMNS = `r.id, r.created_at, r.title, r.counts, r.total, r.statu
   json_extract(r.header, '$.branch.name') AS branch,
   (SELECT b.requested_by FROM branch_requests b WHERE b.review_id = r.id ORDER BY b.id DESC LIMIT 1) AS requested_by,
   (SELECT COUNT(*) FROM json_each(r.header, '$.texts')) AS texts,
+  (SELECT COUNT(*) FROM json_each(r.header, '$.components') c WHERE json_extract(c.value, '$.breaking')) AS components,
   (SELECT COUNT(*) FROM decisions d WHERE d.review_id = r.id AND d.status = 'accepted') AS accepted,
   (SELECT COUNT(*) FROM decisions d WHERE d.review_id = r.id AND d.status = 'rejected') AS rejected`;
 
-/** Ids of the images and text sections of a review that take a decision; texts live in the header */
+/** Ids of the images, text sections and components of a review that take a decision; texts and components live in the header */
 const DECIDABLE_ITEMS = `SELECT json_extract(image.value, '$.id')
   FROM review_images part, json_each(part.images) image
   WHERE part.review_id = ?1 AND json_extract(image.value, '$.status') != 'renamed'
   UNION ALL
   SELECT json_extract(text.value, '$.id')
   FROM reviews review, json_each(review.header, '$.texts') text
-  WHERE review.id = ?1`;
+  WHERE review.id = ?1
+  UNION ALL
+  SELECT json_extract(component.value, '$.id')
+  FROM reviews review, json_each(review.header, '$.components') component
+  WHERE review.id = ?1 AND json_extract(component.value, '$.breaking')`;
 
 function toSummary(row: ReviewRow): ReviewSummary {
   return {
@@ -67,6 +73,7 @@ function toSummary(row: ReviewRow): ReviewSummary {
     finishedBy: row.finished_by,
     counts: JSON.parse(row.counts) as ReviewCounts,
     texts: row.texts,
+    components: row.components,
     total: row.total,
     accepted: row.accepted,
     rejected: row.rejected,
@@ -77,7 +84,7 @@ function toSummary(row: ReviewRow): ReviewSummary {
 
 /**
  * Stores a review. Publishing the same pair of commits again replaces the
- * images and texts and keeps the decisions of the ones that still exist.
+ * images, texts and components and keeps the decisions of the ones that still exist.
  */
 export async function saveReview(
   db: D1Database,
@@ -104,7 +111,7 @@ export async function saveReview(
         now,
         manifest.title,
         JSON.stringify(countImages(images)),
-        images.filter(needsDecision).length + (header.texts?.length ?? 0),
+        countDecisions(manifest),
         JSON.stringify(header)
       ),
     db.prepare('DELETE FROM review_images WHERE review_id = ?1').bind(id),

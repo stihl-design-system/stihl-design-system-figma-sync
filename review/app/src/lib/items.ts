@@ -1,11 +1,13 @@
 import type {
+  ComponentStatus,
   ImageStatus,
+  ReviewComponent,
   ReviewImage,
   ReviewManifest,
   ReviewText,
 } from '../../../shared/manifest.ts';
 
-/** What the review lists and takes decisions on: a changed image or a changed text section */
+/** What the review lists and takes decisions on: a changed image, text section or published component */
 export type ReviewItem =
   | {
       kind: 'image';
@@ -20,14 +22,25 @@ export type ReviewItem =
       documentKey: string;
       status: ImageStatus;
       text: ReviewText;
+    }
+  | {
+      kind: 'component';
+      id: string;
+      documentKey: string;
+      status: ComponentStatus;
+      /** Only additions: shown for information, takes no decision */
+      breaking: boolean;
+      component: ReviewComponent;
     };
 
 export type ItemKind = ReviewItem['kind'];
+export type ItemStatus = ReviewItem['status'];
 
 /**
- * Images and texts in reading order: page by page as the manifest lists the
- * pages, within a page by position. Reviews from before text changes have no
- * positions, their images keep the order of the manifest.
+ * Components, images and texts in reading order: page by page as the manifest
+ * lists the pages, within a page the components first and then by position.
+ * Reviews from before text changes have no positions, their images keep the
+ * order of the manifest.
  */
 export function reviewItems(manifest: ReviewManifest): ReviewItem[] {
   const documentOrder = new Map(
@@ -53,6 +66,17 @@ export function reviewItems(manifest: ReviewManifest): ReviewItem[] {
         text,
       },
       position: text.position,
+    })),
+    ...(manifest.components ?? []).map((component) => ({
+      item: {
+        kind: 'component' as const,
+        id: component.id,
+        documentKey: component.documentKey,
+        status: component.status,
+        breaking: component.breaking,
+        component,
+      },
+      position: component.position,
     })),
   ];
   return items

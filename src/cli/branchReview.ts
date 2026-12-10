@@ -6,6 +6,7 @@ import { createGitReader } from '../review/git.ts';
 import { publishReview } from '../review/publish.ts';
 import { syncDocuments } from '../sync/syncDocuments.ts';
 import {
+  countDecisions,
   describeChanges,
   needsDecision,
   reviewId,
@@ -194,13 +195,10 @@ async function main(): Promise<void> {
                 });
               })()
             : undefined;
-          const texts = manifest?.texts?.length ?? 0;
-          const changes =
-            (manifest?.images.filter(needsDecision).length ?? 0) + texts;
-          if (!manifest || changes === 0) {
+          if (!manifest || countDecisions(manifest) === 0) {
             await report(request, 'unchanged', {
               message:
-                'The documented pages of this branch look and read like the published documentation. Pages that only exist in the branch are not compared.',
+                'The documented pages of this branch look and read like the published documentation, and their published components are the same. Pages that only exist in the branch are not compared.',
             });
             continue;
           }
@@ -219,7 +217,7 @@ async function main(): Promise<void> {
           }
           const published = await publishReview(manifest, url);
           console.log(
-            `${request.branchName}: ${describeChanges(manifest.counts, texts)}, ${published.url}`
+            `${request.branchName}: ${describeChanges(manifest.counts, manifest.texts?.length ?? 0, (manifest.components ?? []).filter(needsDecision).length)}, ${published.url}`
           );
           await report(request, 'done', { reviewId: published.id });
         } catch (error) {

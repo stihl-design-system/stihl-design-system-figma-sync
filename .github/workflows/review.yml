@@ -7,6 +7,8 @@ on:
       - 'docs/**/*.png'
       # Text changes of the pages are reviewed too
       - 'docs/**/*.md'
+      # And the published components of the pages
+      - 'docs/**/components.json'
   workflow_dispatch:
     inputs:
       base:

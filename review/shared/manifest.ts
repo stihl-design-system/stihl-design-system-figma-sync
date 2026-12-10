@@ -59,6 +59,50 @@ export interface ReviewText {
   position: number;
 }
 
+/** `replaced`: gone and back under the same name as another component in Figma */
+export type ComponentStatus = 'replaced' | 'changed' | 'added' | 'removed';
+
+/** A published component of the library at one of the two states */
+export interface ComponentSide {
+  /** Node id in the Figma file */
+  nodeId: string;
+  /** What instances in consumer files are linked to; a branch has keys of its own */
+  key: string;
+  /** Number of variants; 0 for a component that is not a set */
+  variants: number;
+  /** The component in Figma at the version of this side */
+  figmaUrl?: string;
+}
+
+/** One difference of a component: a variant, a property or a value of a variant property */
+export interface ComponentChange {
+  subject: 'variant' | 'property' | 'option';
+  /** `replaced`: recreated under the same name, so what was linked to the previous one is not linked to it */
+  change: 'removed' | 'replaced' | 'renamed' | 'added';
+  /** For a value: "property: value" */
+  name: string;
+  /** Name before a property was renamed */
+  previous?: string;
+  /** Whether instances, overrides or code mappings of consumers stop working */
+  breaking: boolean;
+}
+
+/** A component the library publishes, whose identity or interface changed */
+export interface ReviewComponent {
+  /** `<category dir>/<document id>@<node id>` */
+  id: string;
+  documentKey: string;
+  name: string;
+  status: ComponentStatus;
+  /** false when only variants, properties or values were added; such a change takes no decision */
+  breaking: boolean;
+  before?: ComponentSide;
+  after?: ComponentSide;
+  changes: ComponentChange[];
+  /** Before the images and texts of the page */
+  position: number;
+}
+
 export interface FigmaVersionInfo {
   id: string;
   label: string;
@@ -116,6 +160,8 @@ export interface ReviewManifest {
   images: ReviewImage[];
   /** Changed text sections; reviews created before text changes were compared have none */
   texts?: ReviewText[];
+  /** Changed published components; reviews created before components were compared have none */
+  components?: ReviewComponent[];
   /** Set when `head` is a rendering of a Figma branch instead of a release on main */
   branch?: ReviewBranch;
 }
@@ -143,7 +189,9 @@ export interface ReviewSummary {
   counts: ReviewCounts;
   /** Text sections that changed */
   texts: number;
-  /** Images and text sections that need a decision (everything but renamed images) */
+  /** Published components changed in a way that breaks consumers */
+  components: number;
+  /** What needs a decision: images but renamed ones, text sections and breaking component changes */
   total: number;
   accepted: number;
   rejected: number;
@@ -235,8 +283,23 @@ export function reviewId(base: string, head: string): string {
   return `${base.slice(0, 7)}-${head.slice(0, 7)}`;
 }
 
-export function needsDecision(image: Pick<ReviewImage, 'status'>): boolean {
-  return image.status !== 'renamed';
+/** Renamed images and component changes that only add something are shown for information */
+export function needsDecision(item: {
+  status: ImageStatus | ComponentStatus;
+  breaking?: boolean;
+}): boolean {
+  return item.status !== 'renamed' && item.breaking !== false;
+}
+
+/** Number of images, text sections and components of a review that take a decision */
+export function countDecisions(
+  manifest: Pick<ReviewManifest, 'images' | 'texts' | 'components'>
+): number {
+  return (
+    manifest.images.filter(needsDecision).length +
+    (manifest.texts?.length ?? 0) +
+    (manifest.components ?? []).filter(needsDecision).length
+  );
 }
 
 export function countImages(
@@ -249,8 +312,15 @@ export function countImages(
   return counts;
 }
 
-/** Images and text sections, for example "2 changed, 1 added images; 3 text sections" */
-export function describeChanges(counts: ReviewCounts, texts: number): string {
+/**
+ * Breaking component changes first, then images and text sections, for example
+ * "1 breaking component change; 2 changed, 1 added images; 3 text sections"
+ */
+export function describeChanges(
+  counts: ReviewCounts,
+  texts: number,
+  components = 0
+): string {
   const images = (['changed', 'added', 'removed', 'renamed'] as const).some(
     (status) => counts[status] > 0
   )
@@ -260,7 +330,13 @@ export function describeChanges(counts: ReviewCounts, texts: number): string {
     texts > 0
       ? `${texts} ${texts === 1 ? 'text section' : 'text sections'}`
       : '';
-  return [images, sections].filter(Boolean).join('; ') || 'no changes';
+  const breaking =
+    components > 0
+      ? `${components} breaking component ${components === 1 ? 'change' : 'changes'}`
+      : '';
+  return (
+    [breaking, images, sections].filter(Boolean).join('; ') || 'no changes'
+  );
 }
 
 export function describeCounts(counts: ReviewCounts): string {

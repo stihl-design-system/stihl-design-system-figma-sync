@@ -167,3 +167,66 @@
     overflow-y: auto;
   }
 }
+
+// A changed component: what it means for consumers, its identity at both states and what differs
+.component {
+  display: flex;
+  flex-direction: column;
+  gap: ds.$spacing-24;
+  max-width: 90ch;
+  color: ds.$theme-light-content-color-primary;
+}
+
+.componentIdentity {
+  width: 100%;
+  border-collapse: collapse;
+
+  caption {
+    padding-bottom: ds.$spacing-8;
+    text-align: left;
+  }
+
+  th,
+  td {
+    padding: ds.$spacing-8 ds.$spacing-16 ds.$spacing-8 0;
+    border-bottom: ds.$border-width-1 solid
+      ds.$theme-light-border-color-tertiary;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+
+  th {
+    @include ds.utility-small-bold;
+  }
+
+  td {
+    @include ds.utility-small;
+  }
+
+  // The value that is another one than before
+  .differs {
+    @include ds.utility-small-bold;
+  }
+}
+
+.componentChanges {
+  display: flex;
+  flex-direction: column;
+  gap: ds.$spacing-8;
+
+  ul {
+    display: grid;
+    gap: ds.$spacing-8;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: 11em minmax(0, 1fr);
+    gap: ds.$spacing-12;
+    align-items: baseline;
+  }
+}

@@ -5,6 +5,7 @@ mcp/public
 docs/**/*.md
 docs/**/*.png
 docs/**/captions.json
+docs/**/components.json
 test/fixtures/*.json
 package-lock.json
 review/public

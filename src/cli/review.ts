@@ -5,6 +5,7 @@ import { loadConfig } from '../config.ts';
 import { buildReview } from '../review/buildReview.ts';
 import { createGitReader } from '../review/git.ts';
 import {
+  countDecisions,
   describeChanges,
   needsDecision,
 } from '../../review/shared/manifest.ts';
@@ -64,8 +65,8 @@ function repositoryName(): string {
 }
 
 /**
- * Compares the documentation images and texts of two commits and, with
- * --publish, creates the review on the review page. Exit code 0 also when
+ * Compares the documentation images and texts and the published components
+ * of two commits and, with --publish, creates the review on the review page. Exit code 0 also when
  * nothing changed; `changes` in the step outputs tells the workflow.
  */
 async function main(): Promise<void> {
@@ -84,9 +85,12 @@ async function main(): Promise<void> {
     repository: repositoryName(),
     log: console.log,
   });
-  const texts = manifest.texts?.length ?? 0;
-  const changes = manifest.images.filter(needsDecision).length + texts;
-  const counts = describeChanges(manifest.counts, texts);
+  const changes = countDecisions(manifest);
+  const counts = describeChanges(
+    manifest.counts,
+    manifest.texts?.length ?? 0,
+    (manifest.components ?? []).filter(needsDecision).length
+  );
   console.log(`${manifest.title}: ${counts}`);
 
   mkdirSync(dirname(args.out), { recursive: true });
@@ -96,7 +100,7 @@ async function main(): Promise<void> {
   let published: PublishedReview | undefined;
   if (changes === 0) {
     console.log(
-      'No visible image changes and no text changes, no review needed'
+      'No visible image changes, no text changes and no breaking component changes, no review needed'
     );
   } else if (args.publish) {
     const url = args.url ?? process.env.REVIEW_URL;
@@ -132,7 +136,7 @@ async function main(): Promise<void> {
         published
           ? `Review: ${published.url}`
           : changes === 0
-            ? 'No visible image changes and no text changes, no review was created.'
+            ? 'No visible image changes, no text changes and no breaking component changes, no review was created.'
             : 'Not published.',
         '',
       ].join('\n')

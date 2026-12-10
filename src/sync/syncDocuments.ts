@@ -1,5 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { dirname } from 'node:path';
+import { dirname, join } from 'node:path';
 import {
   headingLevelsFor,
   type ResolvedDocument,
@@ -8,6 +8,13 @@ import {
 } from '../config.ts';
 import { readFrontmatter, type TargetVersion } from '../cli/shared.ts';
 import { collectBlocks } from '../extract/collectBlocks.ts';
+import {
+  collectComponents,
+  COMPONENTS_FILE,
+  parseComponents,
+  serializeComponents,
+  type FigmaComponent,
+} from '../extract/collectComponents.ts';
 import type { FigmaClient } from '../figma/client.ts';
 import {
   captionImages,
@@ -16,11 +23,49 @@ import {
 } from '../images/captionImages.ts';
 import { exportImages } from '../images/exportImages.ts';
 import { figmaNodeUrl, renderMarkdown } from '../markdown/renderMarkdown.ts';
+import { compareComponents } from '../review/compareComponents.ts';
 
 const PACKAGE_NAME = '@stihl-design-system/components';
 
 function withoutSyncedAt(markdown: string): string {
   return markdown.replace(/^syncedAt: .*$/m, '');
+}
+
+/**
+ * Writes the published components of a page next to its images, where the
+ * review compares them between two states, and names the ones that changed in
+ * a way that breaks consumers.
+ */
+async function writeComponents(
+  imageDir: string,
+  components: FigmaComponent[],
+  identity: 'key' | 'id',
+  log: (message: string) => void
+): Promise<void> {
+  const path = join(imageDir, COMPONENTS_FILE);
+  const existing = await readFile(path, 'utf8').catch(() => undefined);
+  // A page that publishes nothing gets no file; one that stopped publishing keeps an empty list as the record of that
+  if (components.length === 0 && existing === undefined) {
+    return;
+  }
+  const serialized = serializeComponents(components);
+  if (serialized === existing) {
+    return;
+  }
+  for (const { name, status, breaking } of compareComponents(
+    parseComponents(existing) ?? components,
+    components,
+    identity
+  )) {
+    if (breaking) {
+      log(
+        `  WARNING: published component "${name}" was ${status === 'changed' ? 'changed in a way that breaks consumers' : status}`
+      );
+    }
+  }
+  await mkdir(imageDir, { recursive: true });
+  await writeFile(path, serialized);
+  log(`  wrote ${path} (${components.length} published components)`);
 }
 
 export interface SyncOptions {
@@ -83,6 +128,14 @@ export async function syncDocuments(options: SyncOptions): Promise<void> {
         `Node ${document.nodeId} not found in file ${file.fileKey} (${file.name})`
       );
     }
+
+    await writeComponents(
+      document.imageDir,
+      collectComponents(node),
+      // A branch has keys of its own, but the node ids of its main file
+      branch ? 'id' : 'key',
+      log
+    );
 
     const blocks = collectBlocks(node.document, {
       // Links between pages keep pointing to the main file, so a branch differs only where it was edited

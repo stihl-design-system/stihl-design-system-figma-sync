@@ -444,6 +444,46 @@ describe('review worker', () => {
     );
   });
 
+  it('asks for a decision on component changes that break consumers and announces them first', async () => {
+    const component = (node: string, breaking: boolean) => ({
+      id: `components/button@${node}`,
+      documentKey: 'components/button',
+      name: 'button',
+      status: breaking ? 'replaced' : 'changed',
+      breaking,
+      after: { nodeId: node, key: 'key', variants: 2 },
+      changes: [],
+      position: -1,
+    });
+    env.NOTIFY_WEBHOOK_URL = WEBHOOK;
+    await call('/api/reviews', {
+      json: {
+        ...manifest([image('1-1', 'changed')]),
+        components: [component('9:1', true), component('9:2', false)],
+      },
+      headers: { authorization: `Bearer ${TOKEN}` },
+    });
+    await Promise.all(background);
+
+    expect(await detail()).toMatchObject({ total: 2, components: 1 });
+    const announced = JSON.parse(String(upstream.mock.calls[0]?.[1]?.body)) as {
+      text: string;
+    };
+    expect(announced.text).toContain(
+      '1 breaking component change; 1 changed image in Button. A published component was replaced'
+    );
+
+    // A component that only gained something is shown for information
+    await decide({
+      imageIds: ['components/button@9:1', 'components/button@9:2'],
+      status: 'rejected',
+      comment: 'Pasted copy',
+    });
+    expect((await detail()).decisions.map((d) => d.imageId)).toEqual([
+      'components/button@9:1',
+    ]);
+  });
+
   it('keeps edited descriptions with editor and time until the pipeline applied them', async () => {
     await publish();
     const edit = (body: Record<string, unknown>) =>

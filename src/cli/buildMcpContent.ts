@@ -16,6 +16,7 @@ import {
 } from '../../mcp/src/content.ts';
 import { renderLandingPage, renderLlmsTxt } from '../../mcp/src/landing.ts';
 import { CATEGORY_DIRS, loadConfig } from '../config.ts';
+import { COMPONENTS_FILE } from '../extract/collectComponents.ts';
 import { stripFrontmatter } from '../markdown/headings.ts';
 import type { Frontmatter } from '../markdown/renderMarkdown.ts';
 
@@ -104,9 +105,11 @@ function main(): void {
         if (/\.(png|svg)$/.test(source)) {
           images++;
         }
+        // Caches and records of the pipeline, not documentation
         return (
           !basename(source).startsWith('.') &&
-          basename(source) !== 'captions.json'
+          basename(source) !== 'captions.json' &&
+          basename(source) !== COMPONENTS_FILE
         );
       },
     });

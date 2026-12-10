@@ -19,6 +19,7 @@ import {
   RejectDialog,
 } from '../components/Dialogs.tsx';
 import { ImageViewer } from '../components/ImageViewer.tsx';
+import { ComponentViewer } from '../components/ComponentViewer.tsx';
 import { Sidebar, type Filters } from '../components/Sidebar.tsx';
 import { TextViewer } from '../components/TextViewer.tsx';
 import { itemTitle, undecided } from '../lib/format.ts';
@@ -158,8 +159,10 @@ export function ReviewPage({
   );
   // `image` is the parameter of links from before text changes were reviewed
   const requested = query.get('item') ?? query.get('image');
+  // A component change that breaks consumers is what a reviewer has to see first
   const selected =
     items.find((item) => item.id === requested) ??
+    items.find((item) => item.kind === 'component' && isOpenItem(item)) ??
     items.find(isOpenItem) ??
     items[0];
   const index = selected
@@ -170,7 +173,7 @@ export function ReviewPage({
     (entry) => entry.key === selected?.documentKey
   );
   const selectedTitle = selected && itemTitle(selected, selectedDocument);
-  // Specific to general: image or text, page of the documentation, review
+  // Specific to general: component, image or text, page of the documentation, review
   usePageTitle(selectedTitle, selectedDocument?.title, review?.title);
 
   const select = useCallback(
@@ -229,7 +232,7 @@ export function ReviewPage({
     [id, load, queueDSToastMessage]
   );
 
-  /** Moves on to the next image or text that still needs a decision, if the list has one */
+  /** Moves on to the next change that still needs a decision, if the list has one */
   const advance = useCallback(() => {
     const next =
       filtered.slice(index + 1).find(isOpenItem) ??
@@ -387,6 +390,14 @@ export function ReviewPage({
               onEditCaption={(caption, saved) =>
                 editCaption(selected.id, caption, saved)
               }
+              {...decisionBar}
+            />
+          ) : selected.kind === 'component' ? (
+            <ComponentViewer
+              key={selected.id}
+              component={selected.component}
+              document={selectedDocument}
+              branch={Boolean(review.manifest.branch)}
               {...decisionBar}
             />
           ) : (

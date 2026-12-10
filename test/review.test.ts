@@ -1,5 +1,6 @@
 import { PNG } from 'pngjs';
 import { describe, expect, it } from 'vitest';
+import { serializeComponents } from '../src/extract/collectComponents.ts';
 import { buildReview, parseFigures } from '../src/review/buildReview.ts';
 import {
   compareImage,
@@ -8,6 +9,7 @@ import {
   type ImagePair,
 } from '../src/review/compareImages.ts';
 import type { GitReader } from '../src/review/git.ts';
+import { countDecisions } from '../review/shared/manifest.ts';
 import { diffImages } from '../review/shared/pixelDiff.ts';
 
 type Rect = [x: number, y: number, width: number, height: number];
@@ -563,6 +565,91 @@ describe('buildReview', () => {
         position: expect.any(Number),
       },
     ]);
+  });
+
+  it('reviews a published component that was replaced, also when the page looks the same', () => {
+    const file = 'docs/components/button/components.json';
+    const component = (id: string, key: string) =>
+      serializeComponents([
+        {
+          id,
+          key,
+          name: 'button',
+          properties: [],
+          variants: [{ id: `${id}1`, key: `${key}-1`, name: 'size=medium' }],
+        },
+      ]);
+    const review = (
+      base: Record<string, string>,
+      head: Record<string, string>
+    ) =>
+      buildReview({
+        git: fakeGit({
+          [BASE]: {
+            'docs/components/button.md': markdown('100', 'Old release', []),
+            ...base,
+          },
+          [HEAD]: {
+            'docs/components/button.md': markdown('200', 'Rebuilt', []),
+            ...head,
+          },
+        }),
+        base: BASE,
+        head: HEAD,
+        docsDir: 'docs',
+        repository: 'owner/repo',
+      });
+    const original = { [file]: component('165:153', 'original') };
+
+    const manifest = review(original, {
+      [file]: component('72280:395', 'copy'),
+    });
+    expect(manifest.title).toBe('Rebuilt');
+    expect(manifest.components).toEqual([
+      {
+        id: 'components/button@72280:395',
+        documentKey: 'components/button',
+        name: 'button',
+        status: 'replaced',
+        breaking: true,
+        before: {
+          nodeId: '165:153',
+          key: 'original',
+          variants: 1,
+          figmaUrl:
+            'https://www.figma.com/design/FILEKEY?node-id=165-153&version-id=100',
+        },
+        after: {
+          nodeId: '72280:395',
+          key: 'copy',
+          variants: 1,
+          figmaUrl:
+            'https://www.figma.com/design/FILEKEY?node-id=72280-395&version-id=200',
+        },
+        changes: [],
+        position: -1,
+      },
+    ]);
+    expect(countDecisions(manifest)).toBe(1);
+
+    // The first sync that records the components has nothing to compare them with
+    expect(
+      review({}, { [file]: component('72280:395', 'copy') }).components
+    ).toEqual([]);
+    // A branch has keys of its own: the same node is the same component
+    expect(
+      review(original, {
+        'docs/components/button.md': markdown(
+          '300',
+          '"Branch: DS-1"',
+          []
+        ).replace(
+          'figmaFileKey: FILEKEY',
+          'figmaFileKey: FILEKEY\nfigmaBranchKey: BRANCHKEY'
+        ),
+        [file]: component('165:153', 'key-in-branch'),
+      }).components
+    ).toEqual([]);
   });
 
   it('gives every image the text of its section', () => {

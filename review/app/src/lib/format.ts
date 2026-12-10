@@ -1,11 +1,12 @@
 import type {
+  ComponentStatus,
   ImageStatus,
   ReviewDocument,
   ReviewImage,
   ReviewStatus,
   ReviewSummary,
 } from '../../../shared/manifest.ts';
-import type { ReviewItem } from './items.ts';
+import type { ItemStatus, ReviewItem } from './items.ts';
 
 export const IMAGE_STATUS_LABEL: Record<ImageStatus, string> = {
   changed: 'Changed',
@@ -13,6 +14,17 @@ export const IMAGE_STATUS_LABEL: Record<ImageStatus, string> = {
   removed: 'Removed',
   renamed: 'Renamed',
 };
+
+/** Kinds of change across images, texts and components */
+export const ITEM_STATUS_LABEL: Record<ItemStatus, string> = {
+  ...IMAGE_STATUS_LABEL,
+  replaced: 'Replaced',
+};
+
+/** "Component replaced", "Component changed", "Component added" or "Component removed" */
+export function componentLabel(status: ComponentStatus): string {
+  return `Component ${ITEM_STATUS_LABEL[status].toLowerCase()}`;
+}
 
 /** Flag colours follow the Flag guidelines: info for neutral states, positive and warning for outcomes */
 export const REVIEW_STATUS: Record<
@@ -67,13 +79,16 @@ export function imageTitle(image: ReviewImage): string {
   );
 }
 
-/** Last heading of the section, the page title for text above the first heading */
+/** Last heading of the section, the page title for text above the first heading; the name of a component */
 export function itemTitle(
   item: ReviewItem,
   document?: Pick<ReviewDocument, 'title'>
 ): string {
   if (item.kind === 'image') {
     return imageTitle(item.image);
+  }
+  if (item.kind === 'component') {
+    return item.component.name;
   }
   const side = item.text.after ?? item.text.before;
   return side?.section.split(' › ').at(-1) || document?.title || item.id;

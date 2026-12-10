@@ -68,6 +68,7 @@ const MAX_NAME_LENGTH = 80;
 const MAX_IMAGES = 20_000;
 const IMAGE_STATUSES = ['changed', 'added', 'removed', 'renamed'];
 const TEXT_STATUSES = ['changed', 'added', 'removed'];
+const COMPONENT_STATUSES = ['replaced', 'changed', 'added', 'removed'];
 const MAX_BRANCHES = 500;
 const MAX_BRANCH_TEXT_LENGTH = 300;
 const MAX_MESSAGE_LENGTH = 500;
@@ -143,6 +144,19 @@ function isManifest(value: unknown): value is ReviewManifest {
             typeof text.id === 'string' &&
             typeof text.documentKey === 'string' &&
             TEXT_STATUSES.includes(String(text.status))
+        ))) &&
+    (value.components === undefined ||
+      (Array.isArray(value.components) &&
+        value.components.length <= MAX_IMAGES &&
+        value.components.every(
+          (component) =>
+            isRecord(component) &&
+            typeof component.id === 'string' &&
+            typeof component.documentKey === 'string' &&
+            typeof component.name === 'string' &&
+            typeof component.breaking === 'boolean' &&
+            Array.isArray(component.changes) &&
+            COMPONENT_STATUSES.includes(String(component.status))
         ))) &&
     (value.branch === undefined || isBranch(value.branch))
   );

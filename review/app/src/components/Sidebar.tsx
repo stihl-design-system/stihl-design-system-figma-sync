@@ -15,25 +15,26 @@ import {
   needsDecision,
   type Decision,
   type DecisionStatus,
-  type ImageStatus,
   type ReviewDetail,
 } from '../../../shared/manifest.ts';
 import {
   formatDate,
+  componentLabel,
   IMAGE_STATUS_LABEL,
+  ITEM_STATUS_LABEL,
   itemTitle,
   REVIEW_STATUS,
   textLabel,
   undecided,
 } from '../lib/format.ts';
-import type { ItemKind, ReviewItem } from '../lib/items.ts';
+import type { ItemKind, ItemStatus, ReviewItem } from '../lib/items.ts';
 import styles from './Sidebar.module.scss';
 
 export type DecisionFilter = DecisionStatus | 'open';
 
 export interface Filters {
   decisions: DecisionFilter[];
-  statuses: ImageStatus[];
+  statuses: ItemStatus[];
   kinds: ItemKind[];
 }
 
@@ -43,9 +44,16 @@ const DECISION_FILTERS: { id: DecisionFilter; label: string }[] = [
   { id: 'rejected', label: 'Rejected' },
 ];
 
-const STATUSES: ImageStatus[] = ['changed', 'added', 'removed', 'renamed'];
+const STATUSES: ItemStatus[] = [
+  'replaced',
+  'changed',
+  'added',
+  'removed',
+  'renamed',
+];
 
 const KINDS: { id: ItemKind; label: string }[] = [
+  { id: 'component', label: 'Components' },
   { id: 'image', label: 'Images' },
   { id: 'text', label: 'Texts' },
 ];
@@ -68,7 +76,7 @@ function decisionState(
 
 interface SidebarProps {
   review: ReviewDetail;
-  /** All images and texts of the review, in reading order */
+  /** All components, images and texts of the review, in reading order */
   items: ReviewItem[];
   /** The ones the filters leave */
   listed: ReviewItem[];
@@ -133,12 +141,16 @@ export function Sidebar({
         needsDecision(item) &&
         (decisions.get(item.id)?.status ?? 'open') === filter
     ).length;
-  const statusCount = (status: ImageStatus): number =>
+  const statusCount = (status: ItemStatus): number =>
     items.filter((item) => item.status === status).length;
   const presentStatuses = STATUSES.filter((status) => statusCount(status) > 0);
   const kindCount = (kind: ItemKind): number =>
     items.filter((item) => item.kind === kind).length;
   const presentKinds = KINDS.filter(({ id }) => kindCount(id) > 0);
+  // The one kind of change that reaches beyond the documentation, so it is named above everything else
+  const breaking = items.filter(
+    (item) => item.kind === 'component' && item.breaking
+  );
 
   return (
     <aside className={styles.sidebar} aria-label='Review overview'>
@@ -162,6 +174,26 @@ export function Sidebar({
             {review.rejected > 0 && `, ${review.rejected} rejected`}
           </DSTextUtility>
         </div>
+        {breaking[0] && (
+          <DSNotification
+            variant='warning'
+            customActionArea={
+              <DSButton
+                type='button'
+                variant='outline'
+                size='small'
+                onClick={() => onSelect(breaking[0]?.id ?? '')}
+              >
+                Show
+              </DSButton>
+            }
+          >
+            {breaking.length === 1
+              ? 'A published component changed'
+              : `${breaking.length} published components changed`}{' '}
+            in a way that breaks consumer files.
+          </DSNotification>
+        )}
       </div>
 
       <div className={styles.filters}>
@@ -216,7 +248,7 @@ export function Sidebar({
             disableTooltips
             chips={presentStatuses.map((status) => ({
               id: status,
-              label: `${IMAGE_STATUS_LABEL[status]} (${statusCount(status)})`,
+              label: `${ITEM_STATUS_LABEL[status]} (${statusCount(status)})`,
               isSelected: filters.statuses.includes(status),
             }))}
             onChipsChange={(chips) =>
@@ -224,7 +256,7 @@ export function Sidebar({
                 ...filters,
                 statuses: chips
                   .filter((chip) => chip.isSelected)
-                  .map((chip) => chip.id as ImageStatus),
+                  .map((chip) => chip.id as ItemStatus),
               })
             }
           />
@@ -244,8 +276,13 @@ export function Sidebar({
           if (inDocument.length === 0) {
             return null;
           }
-          const toDecide = inDocument
-            .filter((item) => needsDecision(item) && !decisions.has(item.id))
+          const undecidedItems = inDocument.filter(
+            (item) => needsDecision(item) && !decisions.has(item.id)
+          );
+          const toDecide = undecidedItems.map((item) => item.id);
+          // A component change that breaks consumers is decided on its own, never waved through with the rest
+          const acceptable = undecidedItems
+            .filter((item) => item.kind !== 'component')
             .map((item) => item.id);
           const isOpen = open.has(document.key);
           return (
@@ -274,16 +311,18 @@ export function Sidebar({
             >
               {isOpen && (
                 <>
-                  {!locked && toDecide.length > 1 && (
+                  {!locked && acceptable.length > 1 && (
                     <DSButton
                       type='button'
                       variant='ghost'
                       size='small'
                       iconName='check'
                       isFlush
-                      onClick={() => onAcceptAll(toDecide, document.title)}
+                      onClick={() => onAcceptAll(acceptable, document.title)}
                     >
-                      Accept all {toDecide.length} open
+                      Accept all {acceptable.length} open
+                      {acceptable.length < toDecide.length &&
+                        ' images and texts'}
                     </DSButton>
                   )}
                   <ul className={styles.images}>
@@ -309,7 +348,17 @@ export function Sidebar({
                             <span className={styles.rowTitle}>
                               {itemTitle(item, document)}
                             </span>
-                            {item.kind === 'text' ? (
+                            {item.kind === 'component' ? (
+                              <DSFlag
+                                color={
+                                  item.breaking
+                                    ? 'status-warning'
+                                    : 'status-info'
+                                }
+                              >
+                                {componentLabel(item.status)}
+                              </DSFlag>
+                            ) : item.kind === 'text' ? (
                               <DSFlag color='status-info'>
                                 {textLabel(item.status)}
                               </DSFlag>

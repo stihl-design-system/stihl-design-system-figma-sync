@@ -114,6 +114,21 @@ export function describeReview(
         },
       ]
     ),
+    ...(manifest.components ?? []).map(
+      (
+        component
+      ): [
+        string,
+        { documentKey: string; section?: string; figmaUrl?: string },
+      ] => [
+        component.id,
+        {
+          documentKey: component.documentKey,
+          section: `Component ${component.name}`,
+          figmaUrl: (component.after ?? component.before)?.figmaUrl,
+        },
+      ]
+    ),
   ]);
   return {
     review,
@@ -156,12 +171,22 @@ export function buildNotification(input: NotificationInput): Notification {
   const subject = created
     ? `Design review: ${review.title}`
     : `Design review ${review.status === 'approved' ? 'approved' : 'needs changes'}: ${review.title}`;
+  const changes = describeChanges(
+    review.counts,
+    review.texts,
+    review.components
+  );
+  // Nothing else in a review reaches beyond the documentation, so it is said in words
+  const breaking =
+    review.components > 0
+      ? ` ${review.components === 1 ? 'A published component was' : `${review.components} published components were`} replaced, removed or lost variants or properties, which breaks instances in consumer files.`
+      : '';
   const summary = created
-    ? `A Figma documentation release changed the documentation: ${describeChanges(review.counts, review.texts)} in ${listed(input.documents)}. Please check whether every change was intended.`
+    ? `A Figma documentation release changed the documentation: ${changes} in ${listed(input.documents)}.${breaking} Please check whether every change was intended.`
     : `The review was finished by ${review.finishedBy ?? 'unknown'}: ${result}.`;
 
   const facts = [
-    { title: 'Changes', value: describeChanges(review.counts, review.texts) },
+    { title: 'Changes', value: changes },
     { title: 'Pages', value: listed(input.documents) },
     ...(input.versions.length > 0
       ? [{ title: 'Figma version', value: input.versions.join('; ') }]

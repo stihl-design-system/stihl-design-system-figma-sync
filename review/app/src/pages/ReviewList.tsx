@@ -142,13 +142,24 @@ export function ReviewList() {
                         {review.title}
                       </DSHeading>
                       <DSText>
-                        {describeChanges(review.counts, review.texts)}.{' '}
-                        {progress(review)}.
+                        {describeChanges(
+                          review.counts,
+                          review.texts,
+                          review.components
+                        )}
+                        . {progress(review)}.
                       </DSText>
                       <ul className={styles.flags} aria-label='Status'>
                         <li>
                           <DSFlag color={status.color}>{status.label}</DSFlag>
                         </li>
+                        {review.components > 0 && (
+                          <li>
+                            <DSFlag color='status-warning'>
+                              Breaks consumer files
+                            </DSFlag>
+                          </li>
+                        )}
                         {review.branch !== null && (
                           <li>
                             <DSFlag color='status-info'>Figma branch</DSFlag>

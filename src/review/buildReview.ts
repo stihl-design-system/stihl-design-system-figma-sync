@@ -1,17 +1,25 @@
 import { posix } from 'node:path';
 import { parse } from 'yaml';
 import { CATEGORY_DIRS } from '../config.ts';
+import {
+  COMPONENTS_FILE,
+  parseComponents,
+  type FigmaComponent,
+} from '../extract/collectComponents.ts';
 import { figmaNodeUrl, type Frontmatter } from '../markdown/renderMarkdown.ts';
 import {
   countImages,
   needsDecision,
+  type ComponentSide,
   type FigmaVersionInfo,
   type ImageSide,
+  type ReviewComponent,
   type ReviewDocument,
   type ReviewImage,
   type ReviewManifest,
   type ReviewText,
 } from '../../review/shared/manifest.ts';
+import { compareComponents } from './compareComponents.ts';
 import {
   compareImage,
   pairImages,
@@ -127,6 +135,25 @@ function imageSide(
   };
 }
 
+function componentSide(
+  component: FigmaComponent | undefined,
+  side: DocumentSide | undefined
+): ComponentSide | undefined {
+  if (!component) {
+    return undefined;
+  }
+  const { figmaFileKey, figmaBranchKey, figmaVersion } =
+    side?.frontmatter ?? {};
+  return {
+    nodeId: component.id,
+    key: component.key,
+    variants: component.variants?.length ?? 0,
+    figmaUrl: figmaFileKey
+      ? `${figmaNodeUrl(figmaFileKey, component.id, figmaBranchKey)}${figmaVersion ? `&version-id=${figmaVersion}` : ''}`
+      : undefined,
+  };
+}
+
 /** Named after the Figma versions the changed pages were published with */
 function reviewTitle(labels: string[]): string | undefined {
   const [first, second, ...rest] = labels;
@@ -151,7 +178,10 @@ export interface BuildReviewOptions {
   log?: (message: string) => void;
 }
 
-/** Compares the documentation images and texts of two commits and describes every change */
+/**
+ * Compares the documentation images and texts and the published components
+ * of two commits and describes every change
+ */
 export function buildReview(options: BuildReviewOptions): ReviewManifest {
   const { git, docsDir, log = () => undefined } = options;
   const base = git.commitInfo(options.base);
@@ -267,6 +297,56 @@ export function buildReview(options: BuildReviewOptions): ReviewManifest {
     log(`${texts.length} text sections changed`);
   }
 
+  // A component is what consumer files hold instances of, so its changes lead the page
+  const components: ReviewComponent[] = [];
+  for (const [path, blob] of headFiles) {
+    const match = path.match(/^(.+)\/([^/]+\/[^/]+)\/([^/]+)$/);
+    const documentKey = match?.[2];
+    if (
+      !documentKey ||
+      match[1] !== docsDir ||
+      match[3] !== COMPONENTS_FILE ||
+      baseFiles.get(path) === blob
+    ) {
+      continue;
+    }
+    const previous = parseComponents(git.readText(base.sha, path));
+    const next = parseComponents(git.readText(head.sha, path));
+    // Without the components of the previous state there is nothing to compare with
+    if (!previous || !next) {
+      continue;
+    }
+    const before = documentSide(base.sha, documentKey);
+    const after = documentSide(head.sha, documentKey);
+    const compared = compareComponents(
+      previous,
+      next,
+      // A branch has keys of its own, but the node ids of its main file
+      after?.frontmatter.figmaBranchKey ? 'id' : 'key'
+    );
+    if (compared.length > 0) {
+      addDocument(documentKey, before, after);
+    }
+    compared.forEach((component, index) => {
+      components.push({
+        id: `${documentKey}@${(component.after ?? component.before)?.id}`,
+        documentKey,
+        name: component.name,
+        status: component.status,
+        breaking: component.breaking,
+        before: componentSide(component.before, before),
+        after: componentSide(component.after, after),
+        changes: component.changes,
+        position: index - compared.length,
+      });
+    });
+  }
+  if (components.length > 0) {
+    log(
+      `${components.length} published components changed, ${components.filter(needsDecision).length} in a way that breaks consumers`
+    );
+  }
+
   const images: (ReviewImage & { order: number })[] = [];
   for (const image of compared) {
     const before = documentSide(base.sha, image.documentKey);
@@ -310,14 +390,17 @@ export function buildReview(options: BuildReviewOptions): ReviewManifest {
       a.order - b.order ||
       a.id.localeCompare(b.id)
   );
-  texts.sort(
-    (a, b) =>
-      (documentOrder.get(a.documentKey) ?? 0) -
-        (documentOrder.get(b.documentKey) ?? 0) || a.position - b.position
-  );
+  for (const list of [texts, components]) {
+    list.sort(
+      (a, b) =>
+        (documentOrder.get(a.documentKey) ?? 0) -
+          (documentOrder.get(b.documentKey) ?? 0) || a.position - b.position
+    );
+  }
 
   const labels = new Set(
-    [...images.filter(needsDecision), ...texts]
+    [...images, ...components, ...texts]
+      .filter(needsDecision)
       .map((item) => documents.get(item.documentKey)?.after?.label)
       .filter((label): label is string => Boolean(label))
   );
@@ -331,6 +414,7 @@ export function buildReview(options: BuildReviewOptions): ReviewManifest {
     documents: sortedDocuments,
     images: images.map(({ order: _order, ...image }) => image),
     texts,
+    components,
   };
 }
 
