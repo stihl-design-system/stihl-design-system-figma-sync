@@ -219,6 +219,109 @@ describe('review worker', () => {
     expect(await session(false)).toEqual([200, null, { loggedIn: false }]);
   });
 
+  describe('staying logged in', () => {
+    const DAY = 24 * 60 * 60 * 1000;
+
+    /** What a browser sends back after this response: the cookies it set, without the ones it deleted */
+    function cookiesOf(response: Response): string {
+      return response.headers
+        .getSetCookie()
+        .filter((cookie) => !cookie.includes('Max-Age=0'))
+        .map((cookie) => cookie.split(';')[0])
+        .join('; ');
+    }
+
+    /** Answers the login prompt like a browser does and returns the cookies of the device */
+    async function logIn(): Promise<string> {
+      const challenge = await call('/', { login: false });
+      expect(challenge.status).toBe(401);
+      const answer = await call('/', {
+        headers: { cookie: cookiesOf(challenge) },
+      });
+      expect(answer.status).toBe(200);
+      return cookiesOf(answer);
+    }
+
+    const visit = (cookie: string, path = '/api/reviews') =>
+      call(path, { login: false, headers: { cookie } });
+
+    afterEach(() => {
+      vi.useRealTimers();
+    });
+
+    it('remembers the device that answered the login prompt', async () => {
+      const challenge = await call('/', { login: false });
+      const answer = await call('/', {
+        headers: { cookie: cookiesOf(challenge) },
+      });
+
+      const [session] = answer.headers.getSetCookie();
+      expect(session).toMatch(
+        /^__Host-review-session=[\w-]{43}; Path=\/; HttpOnly; Secure; SameSite=Lax; Max-Age=7776000$/
+      );
+      expect(await answer.text()).toBe('<html>app</html>');
+      // Without the login from here on, as after a restart of the browser
+      expect((await visit(cookiesOf(answer))).status).toBe(200);
+      expect((await visit(cookiesOf(answer), '/r/x')).status).toBe(200);
+    });
+
+    it('starts no session for a login the browser was not asked for', async () => {
+      // A script, or a browser that kept the login over a logout
+      const response = await call('/');
+
+      expect(response.status).toBe(200);
+      expect(response.headers.getSetCookie()).toEqual([]);
+    });
+
+    it('forgets a device 90 days after its last visit', async () => {
+      vi.useFakeTimers({ toFake: ['Date'] });
+      const start = Date.now();
+      const cookie = await logIn();
+
+      vi.setSystemTime(start + 60 * DAY);
+      const later = await visit(cookie);
+      expect(later.status).toBe(200);
+      expect(cookiesOf(later)).toBe(cookie);
+      // Within a day the session is not written again
+      expect((await visit(cookie)).headers.getSetCookie()).toEqual([]);
+
+      vi.setSystemTime(start + 149 * DAY);
+      expect((await visit(cookie)).status).toBe(200);
+      vi.setSystemTime(start + 240 * DAY);
+      const expired = await visit(cookie);
+      expect(expired.status).toBe(401);
+      expect(expired.headers.getSetCookie()).toContainEqual(
+        expect.stringMatching(/^__Host-review-session=; .*Max-Age=0$/)
+      );
+    });
+
+    it('ends the session on logout, not only the cookie', async () => {
+      const cookie = await logIn();
+
+      const logout = await visit(cookie, '/api/logout');
+      expect(logout.status).toBe(401);
+      expect(cookiesOf(logout)).toBe('');
+      const session = await visit(cookie, '/api/session');
+      expect(await session.json()).toEqual({ loggedIn: false });
+    });
+
+    it('ends every session when the password changes', async () => {
+      const cookie = await logIn();
+
+      env.REVIEW_PASSWORD = 'battery staple';
+      expect((await visit(cookie)).status).toBe(401);
+      env.REVIEW_PASSWORD = undefined;
+      expect((await visit(cookie)).status).toBe(401);
+    });
+
+    it('accepts no session the page did not hand out', async () => {
+      const forged = `__Host-review-session=${'A'.repeat(43)}`;
+
+      expect((await visit(forged)).status).toBe(401);
+      expect((await visit('__Host-review-session=x')).status).toBe(401);
+    });
+  });
+
   it('accepts reviews only from the pipeline and keeps them for the page', async () => {
     expect((await publish(IMAGES, 'wrong')).status).toBe(401);
     // The shared login must not be able to create reviews

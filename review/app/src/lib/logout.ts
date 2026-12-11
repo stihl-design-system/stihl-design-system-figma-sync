@@ -1,6 +1,7 @@
 /**
- * The browser login (Basic authentication) has no logout. A request with
- * explicit wrong credentials makes the browser discard the login it remembers.
+ * Ends the session of this device and the login the browser remembers. The
+ * browser login (Basic authentication) has no logout: a request with explicit
+ * wrong credentials makes the browser discard it.
  * Resolves to false when the browser kept the login anyway.
  */
 export async function logOut(): Promise<boolean> {

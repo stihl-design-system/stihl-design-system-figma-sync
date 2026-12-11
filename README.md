@@ -50,7 +50,7 @@ Designers publish documentation by saving a named version in Figma (File > Save 
 
 ## Design review
 
-After a Figma documentation release, Design checks on https://design-review.stihl-design-system.workers.dev which images and texts changed, whether a published component changed in a way that breaks consumer files, and whether every change was intended. The page asks for the shared team login. [docs/decisions/005-visual-review.md](docs/decisions/005-visual-review.md) explains the choices.
+After a Figma documentation release, Design checks on https://design-review.stihl-design-system.workers.dev which images and texts changed, whether a published component changed in a way that breaks consumer files, and whether every change was intended. The page asks for the shared team login once per device and then stays logged in for 90 days after the last visit; "Log out" in the top bar ends that. [docs/decisions/005-visual-review.md](docs/decisions/005-visual-review.md) explains the choices.
 
 1. `.github/workflows/review.yml` runs after the sync workflow merged its pull request, and when any other push to `main` changes a PNG, a Markdown file or a `components.json` under `docs/`. `npm run review` compares the commit before the merge or push with the new one: images are matched by document and Figma node id (not by file name, so a renamed section is not reported as removed and added), compared pixel by pixel and classified as changed, added, removed or renamed. `src/review/compareTexts.ts` splits each changed page into sections (heading to next heading, without figures and captions) and compares their text; a renamed heading counts as a change of its section. `src/review/compareComponents.ts` compares the published components of each page (`components.json`): a component that is gone while one of the same name appeared was replaced, which is what happens when designers paste in a copy or rebuild a component instead of editing it; instances in consumer files stay linked to the previous one. Removed or replaced variants, removed, replaced or renamed properties and removed values of a variant property break consumers too; additions are listed for information. Between two releases a component is the same when its key is, in a branch when its node id is (a branch has keys of its own). A page whose components were not recorded at the previous commit is not compared. Without a visible image change, a text change or a breaking component change no review is created.
 2. The result is published to the review page, a Cloudflare Worker (`review/`) that stores reviews and decisions in a D1 database. Images are not copied: the page reads both versions from the two commits on GitHub.
@@ -89,11 +89,11 @@ The second command serves the built page with API and images on port 8788, the t
 
 `.github/workflows/deploy-review.yml` applies the database migrations and deploys on every change under `review/`. The token in `CLOUDFLARE_API_TOKEN` needs the D1 edit permission for that.
 
-| Secret                 | Where             | Purpose                                                    |
-| ---------------------- | ----------------- | ---------------------------------------------------------- |
-| `REVIEW_PASSWORD`      | Worker            | Password of the shared login (user `designsystem`)         |
-| `REVIEW_PUBLISH_TOKEN` | Worker and GitHub | Lets the workflow create reviews; the shared login cannot  |
-| `NOTIFY_WEBHOOK_URL`   | Worker            | Power Automate webhook; without it no notification is sent |
+| Secret                 | Where             | Purpose                                                                             |
+| ---------------------- | ----------------- | ----------------------------------------------------------------------------------- |
+| `REVIEW_PASSWORD`      | Worker            | Password of the shared login (user `designsystem`); a new one logs out every device |
+| `REVIEW_PUBLISH_TOKEN` | Worker and GitHub | Lets the workflow create reviews; the shared login cannot                           |
+| `NOTIFY_WEBHOOK_URL`   | Worker            | Power Automate webhook; without it no notification is sent                          |
 
 Worker secrets are set with `npx wrangler secret put <NAME> -c review/wrangler.jsonc`.
 

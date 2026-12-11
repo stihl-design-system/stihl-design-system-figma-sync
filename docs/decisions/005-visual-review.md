@@ -46,6 +46,17 @@ The review compared how a page looks and reads. In November the Textarea compone
 
 Limits: a release is compared after it was published, so for the main file this is an alarm, not a gate; before the merge only the comparison of the branch catches it. A component moved to another documented page shows as removed there and added here. A branch that was not updated from the main file shows what was released since as removed, like its images and texts.
 
+## Addendum (2026-12-11): staying logged in
+
+A browser forgets a Basic authentication login when it is closed, so the page asked for the shared login on almost every visit (DS-1615).
+
+- **A session per device, started by the login.** The login stays Basic authentication. The first request that answers the login prompt starts a session: a random token in a cookie, valid for 90 days after the last visit. From then on the cookie is enough.
+- **A cookie, not the password in the local storage.** Every request passes the login, including the app files and the images an `img` element loads; a script cannot attach a stored password to those, and it cannot read what was typed into the prompt of the browser. The cookie is `HttpOnly`, so a script cannot read it either, and Safari keeps a cookie set by the server longer than what a script stores. It is `SameSite=Lax`, not `Strict`, so the link in an announcement opens the review without the login.
+- **Sessions are stored, in the database of the reviews.** Logging out ends the session and not only the cookie, and a copied cookie stops working with it. A session is stored under a hash of its token that is keyed with the login: the table alone opens no session, the cookie tells nothing about the password, and a new password ends all sessions.
+- **Only after the prompt.** The request for the login sets a second cookie that lasts until the browser is closed; only a login that comes back with it starts a session. A login the browser merely still remembers does not: where "Log out" cannot make the browser discard the login, the page says that it ends when the browser is closed, and that has to stay true. Requests of scripts that send the login without having been asked start no session either.
+
+Limit: a device that was logged in before this change is remembered from its next login on.
+
 ## Highlighting changes
 
 "Highlight diff" colours the changed pixels in a bright violet that is not part of the design system palette, so it cannot be mistaken for content of a board. The page computes the overlay in the browser with the same comparison the review was built with. Anti-aliased pixels are not counted as changes; for display, those connected to a changed pixel are coloured too, otherwise a moved text shows as a broken outline. The highlight lies on the new version only: the right pane side by side, the right part of the swipe, "After" when blinking, and in the onion skin it fades with the new version. The previous version stays as it was published, so a change can be checked against an unmarked original.

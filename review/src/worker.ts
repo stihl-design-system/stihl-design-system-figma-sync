@@ -10,8 +10,9 @@ import {
   usualSeconds,
   type BranchTiming,
 } from '../shared/estimate.ts';
-import { hasLogin, hasToken } from './auth.ts';
+import { hasToken } from './auth.ts';
 import type { D1Database } from './d1.ts';
+import { checkLogin, endLogin, promptCookie } from './session.ts';
 import {
   describeReview,
   sendNotification,
@@ -622,26 +623,60 @@ async function route(
     return env.ASSETS.fetch(request);
   }
 
-  const loggedIn = await hasLogin(
-    request,
-    env.REVIEW_USER,
-    env.REVIEW_PASSWORD
-  );
-  // Tells the page whether the browser still sends a valid login, without asking for one
-  if (pathname === '/api/session' && method === 'GET') {
-    return json({ loggedIn });
-  }
   // The page logs out by sending wrong credentials here; rejecting every login makes the browser forget its own
-  if (!loggedIn || pathname === '/api/logout') {
-    return new Response('Login required', {
+  if (pathname === '/api/logout') {
+    return loginRequired(await endLogin(request, env));
+  }
+  const login = await checkLogin(request, env);
+  // Tells the page whether the browser is still logged in, without asking for the login
+  if (pathname === '/api/session' && method === 'GET') {
+    return withCookies(json({ loggedIn: login.loggedIn }), login.cookies);
+  }
+  if (!login.loggedIn) {
+    return loginRequired([...login.cookies, promptCookie()]);
+  }
+  return withCookies(await page(request, env, ctx, url), login.cookies);
+}
+
+function loginRequired(cookies: string[]): Response {
+  return withCookies(
+    new Response('Login required', {
       status: 401,
       headers: {
         'WWW-Authenticate':
           'Basic realm="STIHL Design System review", charset="UTF-8"',
         'Cache-Control': 'no-store',
       },
-    });
+    }),
+    cookies
+  );
+}
+
+function withCookies(response: Response, cookies: string[]): Response {
+  if (cookies.length === 0) {
+    return response;
   }
+  // Responses of the assets and redirects have headers that cannot be changed
+  const headers = new Headers(response.headers);
+  for (const cookie of cookies) {
+    headers.append('Set-Cookie', cookie);
+  }
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
+/** What a logged in reviewer can reach: the API of the page, the images and the app */
+async function page(
+  request: Request,
+  env: Env,
+  ctx: ExecutionContext,
+  url: URL
+): Promise<Response> {
+  const { pathname, origin } = url;
+  const method = request.method;
 
   if (method !== 'GET' && method !== 'HEAD') {
     // The browser attaches the login to cross-site requests as well

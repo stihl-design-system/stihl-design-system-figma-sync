@@ -674,3 +674,51 @@ export async function updateBranchRequest(
     .run();
   return (result.meta.changes ?? 0) > 0;
 }
+
+/** Until when a device stays logged in; undefined when the session is unknown or over */
+export async function sessionExpiry(
+  db: D1Database,
+  id: string,
+  now: string
+): Promise<string | undefined> {
+  const row = await db
+    .prepare(
+      'SELECT expires_at FROM sessions WHERE id = ?1 AND expires_at > ?2'
+    )
+    .bind(id, now)
+    .first<{ expires_at: string }>();
+  return row?.expires_at;
+}
+
+/** Remembers a device and forgets the ones that did not come back in time */
+export async function addSession(
+  db: D1Database,
+  id: string,
+  now: string,
+  expiresAt: string
+): Promise<void> {
+  await db.batch([
+    db.prepare('DELETE FROM sessions WHERE expires_at <= ?1').bind(now),
+    db
+      .prepare(
+        'INSERT INTO sessions (id, created_at, expires_at) VALUES (?1, ?2, ?3)'
+      )
+      .bind(id, now, expiresAt),
+  ]);
+}
+
+/** Only extends: a session that was ended in the meantime stays ended */
+export async function extendSession(
+  db: D1Database,
+  id: string,
+  expiresAt: string
+): Promise<void> {
+  await db
+    .prepare('UPDATE sessions SET expires_at = ?2 WHERE id = ?1')
+    .bind(id, expiresAt)
+    .run();
+}
+
+export async function removeSession(db: D1Database, id: string): Promise<void> {
+  await db.prepare('DELETE FROM sessions WHERE id = ?1').bind(id).run();
+}
