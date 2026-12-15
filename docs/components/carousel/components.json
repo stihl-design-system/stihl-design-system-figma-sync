@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "60964:15244",
-      "key": "cfe39a0ffbd6aa92080f7e1c5c100ad209a44b87",
+      "key": "9c200f9a04544c6738cec9b941242b52c43a3c58",
       "name": "carousel",
       "properties": [
         {"name":"slot: visible items","id":"60964:53","type":"SLOT"},
@@ -11,14 +11,14 @@
         {"name":"breakpoint","type":"VARIANT","options":["xl","l","m","s"]}
       ],
       "variants": [
-        {"id":"60964:15243","key":"0ce561ffd38615c6ac61e0cf38ff6f38525c9b6a","name":"variant=single item, breakpoint=xl"},
-        {"id":"60964:15241","key":"6062463cdb48a5d362f528902d10824248e7435a","name":"variant=single item, breakpoint=l"},
-        {"id":"60964:15242","key":"9b0c085bacfcc07596ed8f2f2f72481443d1b5ae","name":"variant=multi item, breakpoint=m"},
-        {"id":"60964:15239","key":"c5fc2a33a4ae7df139f1998ee2be1fb9aa04ce3f","name":"variant=multi item, breakpoint=s"},
-        {"id":"60964:15238","key":"5bd50c31d8d59464bde66c6c76093dfd3ea79c44","name":"variant=multi item, breakpoint=xl"},
-        {"id":"60964:15236","key":"7e7c46459481f2593ac85879f8e7744c91744d79","name":"variant=multi item, breakpoint=l"},
-        {"id":"60964:15240","key":"ceddaaafab71112649ef32f099fe0ac7870906a4","name":"variant=single item, breakpoint=m"},
-        {"id":"60964:15237","key":"cf1ae57526d0f8604f1402865c2e2945d2879931","name":"variant=single item, breakpoint=s"}
+        {"id":"60964:15243","key":"cd525e41781e9ba1ff4c855857643c1173dcd848","name":"variant=single item, breakpoint=xl"},
+        {"id":"60964:15241","key":"47f3c644e0acc86405ea145c9458faa6caed7436","name":"variant=single item, breakpoint=l"},
+        {"id":"60964:15242","key":"1d3285516392009cdf25ead821716e07be412917","name":"variant=multi item, breakpoint=m"},
+        {"id":"60964:15239","key":"4f2d22f8c8db9358800656403eeb669985ea9297","name":"variant=multi item, breakpoint=s"},
+        {"id":"60964:15238","key":"3cb09a4bb5151b492c31aea1bb44578a26bc99fd","name":"variant=multi item, breakpoint=xl"},
+        {"id":"60964:15236","key":"7b70e130cda54dbc7240048f2ec6c82f50dec4d3","name":"variant=multi item, breakpoint=l"},
+        {"id":"60964:15240","key":"d0361ecfe5088ef1a90e962ae4f3a7fa20c74938","name":"variant=single item, breakpoint=m"},
+        {"id":"60964:15237","key":"52e2aae46a0cf09c86429407707b3b5c364511b6","name":"variant=single item, breakpoint=s"}
       ]
     }
   ]
