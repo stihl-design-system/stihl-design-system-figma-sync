@@ -54,6 +54,11 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Don't: using a Selectable Card with a checkbox when an option only needs a heading. The recommended alternative is a standard Radio Button labeled \"Radio Label\", annotated \"use a radio button instead\"."
   },
+  "1292ab42db6ad20b64ce66e4dc00c312a6d64040334f9b7e490a42b5ef3839d8": {
+    "nodeId": "66439:54759",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "The orientation variations of the Selectable Card Group component in the STIHL Design System. It shows two orientations: Horizontal Orientation, where cards are arranged side by side and wrap to additional rows as needed, and Vertical Orientation, where cards are stacked vertically. Each Selectable Card Group includes a legend labeled \"Selectable Card Group Legend\" and a hint text starting with \"Lorem ipsum dolor sit amet.\" The cards display titles such as \"Optimizing Charging and Energy Management in the STIHL AP System\" and \"Charging and energy management in the STIHL AP system."
+  },
   "15f9be902afa7463b58ee1e50477e49be41a848d1350796993943fee63b002e2": {
     "nodeId": "44964:12860",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -74,6 +79,11 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Three horizontal Link Card layouts, each with a \"Media Area\" at the left and a Figma Component Panel at the right showing the selected \"content orientation\" option. Callout 1, \"Content orientation: Vertical\": Header and Footer are stacked vertically to the right of the Media Area. Callout 2, \"Content orientation: Horizontal (with Footer)\": Header (\"Header: 2/3\") and Footer (\"Footer: 1/3\") sit side by side. Callout 3, \"Content orientation: Horizontal (without Footer)\": only the Header, spanning the full content area. The panel lists the options \"vertical\", \"horizontal (with footer)\" and \"horizontal (without footer)\", with the matching one checked in each row, and \"alignment\" set to \"hug\"."
   },
+  "2336012799a6414f12b430caaa82812853156f5b64c091bfc6669b455fd767cc": {
+    "nodeId": "66439:55239",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Three instances of a selectable-card-vertical component, each with a checkbox control, hug content sizing, medium padding, and a media slot. Each card has a heading: \"Pickup\", \"Delivery\", or \"Shipping\", followed by descriptive text and pricing details. The headings identify the selectable options and are required for every Selectable Card, distinguishing each option clearly. The \"Pickup\" card indicates readiness in 2 hours and is free, the \"Delivery\" card notes no dealer availability and is free, and the \"Shipping\" card specifies an arrival date and a shipping cost of $50."
+  },
   "235976536f87728e0089982b5e97854da1f8f73fe3bb518a6a2de02711c08227": {
     "nodeId": "57309:22319",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -93,16 +103,6 @@
     "nodeId": "66439:55054",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Do example, marked with a green \"Do\" label: a Selectable Card Group with the visible legend \"Delivery Method\" above three radio cards, Pickup (\"Ready in: 2 hours\", \"Free\", selected), Delivery (\"No dealer available\", \"Free\", disabled) and Shipping (\"Arrives by: Thu, May 24\", \"Shipping: $50\"). It is correct because the legend clearly describes what users are selecting."
-  },
-  "2d0ec50495d41d107df113f11b3e29f3300d802fa4bd1d18d9601ca0c5c02cb7": {
-    "nodeId": "66439:54759",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Responsive behavior of a Selectable Card Group with checkboxes, shown with dashed purple outlines around the group and arrows between container widths. Under \"Horizontal Orientation\", four vertical cards sit side by side, then wrap into a two-by-two grid in a narrower container, then stack in one column in the narrowest container. Under \"Vertical Orientation\", four horizontal cards with the image on the left, the heading \"Charging and energy management in the STIHL AP system\" and the checkbox on the right are stacked in a wide container, keep that layout in a medium container with the heading wrapping to three lines, and switch to four stacked vertical cards in the narrowest container."
-  },
-  "3760c42c188a20ac197b267aa2834355597b9bf946d3b9272a1a935fa8361982": {
-    "nodeId": "66439:55155",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Tool selection step of the STIHL.de battery advisor on a white panel: an orange-edged heading \"1 GERÄTEKATEGORIEN\" with the text \"Bitte wählen Sie alle Gerätekategorien aus, für die Sie sich interessieren.\", a banner \"SÄGEN UND SCHNEIDEN (6)\" and below it horizontal Selectable Cards with a checkbox at the right and a product photo at the left, titled \"MSA Motorsägen\", \"HLA Heckenschneider\" and \"HSA Heckenscheren\", all unchecked. On the right a vertical stepper lists six steps numbered 1 to 6, each with \"Label\" and \"Hint opt.\", where step 1 is highlighted in orange."
   },
   "3b400df7944688b0e2bb84f9cd2e3ddeb1c3d2e66049dde8ae5f4799a7d16f25": {
     "nodeId": "57176:28915",
@@ -179,15 +179,15 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Image behavior of the Product Card in two parts. Callout 1 \"Grid View\" (\"Grows with Card width\") shows a grid card plus a diagram of its image area with a diagonal line and the label \"Aspect Ratio locked\", measured \"Fill to Card\" horizontally and \"Hug to content\" vertically. Callout 2 \"List View\" (\"Grows with Card width\") shows a list card and a diagram of its image area measured \"Fixed Width\" and \"Fixed Height\", followed by three list cards with the image sizes \"large (from 765px to 540px)\", \"medium (from 539px to 420px)\" and \"small (from 419px to 272px)\", where the image becomes smaller as the card gets narrower."
   },
+  "5075ce00e73b6046ef83bc4fda4def58e3234e3a0c8ffe9526a777c16c5ab6bd": {
+    "nodeId": "66439:54431",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Two orientations of the Selectable Card Group component: Horizontal and Vertical. In the Horizontal Orientation, Selectable Cards are arranged side by side, each using a Vertical layout to facilitate comparison. In the Vertical Orientation, Selectable Cards are stacked one below the other, each using a Horizontal layout to efficiently use horizontal space. Both orientations include a legend labeled \"Selectable Card Group Legend\" and a hint text starting with \"Lorem ipsum dolor sit amet\". Each card features a title \"Charging and energy management in the STIHL AP system\", a description starting with \"Benefit now from the expertise of our experts\", metadata section labeled \"Metadata\"..."
+  },
   "55ca6b52847e8441be8c200ecc1e79693e09b48972ed39f3e022bec791698c21": {
     "nodeId": "66439:55144",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Three vertical Selectable Cards for choosing a service package in the STIHL App, each with a photo of a workshop technician at the top, a radio button in the top right corner, a title, a short description and a \"Price on request\" flag. \"STIHL Servicing\" (\"Includes checking device functionality, replacing parts, and cleaning\") is selected with a thick dark outline and a filled orange radio button, \"STIHL Check\" (\"A fundamental diagnostic check to ensure all Stihl tools are functioning optimally.\") and \"STIHL Pro Servicing\" (\"Ensures safety compliance, preventive parts replacement, and thorough cleaning\") are unselected, and \"STIHL Pro Servicing\" carries an orange flag \"Our recommended service\" over its photo."
-  },
-  "565de7b2e23eaf58a75f10c965019a873bf1ed02b9b49f8e843d22ab515dce27": {
-    "nodeId": "66439:55239",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Three vertical Selectable Cards with checkbox control, hug content sizing, medium padding and a media slot, with the headings \"Pickup\", \"Delivery\" and \"Shipping\". Supporting texts include \"Ready in: 2 hours\", \"Free\", \"No dealer available\", \"Arrives by: Thu, May 24\" and \"Shipping: $50\", and the first card has a bold border showing it is selected. The heading identifies each option."
   },
   "576406c901c13173af7c832ac7028f2d7aca2b1ed617ee2a915591e3bb42a8e6": {
     "nodeId": "54990:21452",
@@ -308,11 +308,6 @@
     "nodeId": "54990:20824",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Two Grid View Product Cards at their width limits, both containing a chainsaw image, battery logo, heart button, \"Promo Flag\", \"Productname\", rating \"3.5 (80)\", \"Categorie\", \"Short description of the product\", \"Available now\", price \"11.199,00 € incl. VAT\", \"Compare\" checkbox and round add-to-cart button. The narrow card on the left is measured \"Min. width: 148px\" with a dashed horizontal dimension line below it, the large card on the right is measured \"Max. width: 719px\"."
-  },
-  "7bbdbe4345c9038dd64e420f2ffb6f64da19b8baec0261c82a30f27200a55180": {
-    "nodeId": "66439:55402",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Anatomy of the Selectable Card in vertical and horizontal orientation with a checkbox control, hug content sizing, medium padding and a media slot. Callout 1 marks the Card Container, 2 the Control Indicator (radio button or checkbox), 3 the Media Slot, 4 the Header Slot and 5 the Footer Slot. The Control and the Heading are always required."
   },
   "7e9ce83133c83f4d473c110add515b666c4d2b63729615cc104da7ad50663458": {
     "nodeId": "54990:22517",
@@ -489,11 +484,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Link Cards in \"Vertical Orientation\" and \"Horizontal Orientation\", each with a \"Promo Flag\" on the media area, heading \"Charging and energy management in the STIHL AP system\", description, \"Metadata\", three \"Flag\" tags and a \"Decorative Link\" with chevron. The vertical card is shown with a raised shadow and a hand cursor near the bottom right, and the horizontal card with a hand cursor inside its content area, indicating that the whole card is clickable."
   },
-  "aea4936f6d5c111dca852c2c04f9f6a58a3cfc0e9ceb482eb11b727127544e5b": {
-    "nodeId": "66439:54809",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Two horizontal Selectable Card Groups with the legend \"Selectable Card Group Legend\", each with three cards per row and an incomplete second row filled by dashed purple placeholders. Callout 1 marks the group with four cards, where the last two positions in the second row hold \"layout helper 1\" and \"layout helper 2\"; callout 2 marks the group with five cards, where the last position holds \"layout helper 1\". The helpers keep the cards at the correct size when wrapping."
-  },
   "af51f0321a8c7b53b369553b894124ed56e198487ac4ec5fc52ec140220b5d4d": {
     "nodeId": "66439:55867",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -514,15 +504,15 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Link Cards with the maximum number of elements, in \"Vertical Orientation\" and \"Horizontal Orientation\". Both show a \"Promo Flag\" on the media area, a graphic area, the heading \"Charging and energy management in the STIHL AP system\", a description and \"Metadata\". The vertical card additionally shows six \"Flag\" tags and a \"Decorative Link\" with chevron, the horizontal card shows three \"Flag\" tags."
   },
-  "b45d6f0e802d62b8cabbe927189343d0b94b9ffbde629af3519fc6a68b734284": {
-    "nodeId": "66439:54431",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Two Selectable Card Group orientations with radio buttons, side by side, each with the \"Selectable Card Group Legend\" and a lorem ipsum hint. \"Horizontal Orientation\" arranges four narrow vertical cards in one row, with the image on top, a title truncated to \"Charging and energy management in t...\", \"Metadata\" and three \"Flag\" tags. \"Vertical Orientation\" stacks four wide horizontal cards one below another, with the image on the left and the full title \"Optimizing Charging and Energy Management in the STIHL AP System\"."
-  },
   "b966fb0e5c95aba5186cdcd51c16572ef22231d1c6dd58b4f16365a7918852da": {
     "nodeId": "57292:24205",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Two Action Card variants, \"Vertical Orientation\" and \"Horizontal Orientation\", each with flags at the top, a graphic area, the heading \"Charging and energy management in the STIHL AP system\" and the description \"Benefit now from the expertise of our experts - because you deserve advice and service just as much as high-performance appliances\". Both use a supplementary slot, a media slot, medium padding and content sizing set to hug, and their slots are pre-filled with component instances that can be swapped for other components."
+  },
+  "bca862bf88dcd6aecb639fe985a1576e7a1582e141a8d930f4a28df2c5141fb4": {
+    "nodeId": "66439:55155",
+    "model": "github-copilot/claude-sonnet-5.5",
+    "caption": "Tool selection step of the STIHL.de battery advisor on a white panel: an orange-edged heading \"1 GERÄTEKATEGORIEN\" with the text \"Bitte wählen Sie alle Gerätekategorien aus, für die Sie sich interessieren.\", a banner \"SÄGEN UND SCHNEIDEN (6)\" and below it horizontal Selectable Cards with a checkbox at the right and a product photo at the left, titled \"MSA Motorsägen\", \"HLA Heckenschneider\" and \"HSA Heckenscheren\", all unchecked. On the right a vertical stepper lists six steps numbered 1 to 6, each with \"Label\" and \"Hint opt.\", where step 1 is highlighted in orange."
   },
   "c09212793af5b1adec578cffab48b27088ba4c757a3dd259f4ba9b8d86ca45e4": {
     "nodeId": "66680:42207",
@@ -589,6 +579,11 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Cards on the primary (white) background in two panels. Under \"Vertical Orientation\" eight vertical cards sit in a grid of two rows of four, each with a media area on top, the heading \"Charging and energy management in the STIHL AP system\", a truncated description and three \"Flag\" tags. Under \"Horizontal Orientation\" four horizontal cards are stacked in a list, each with the media area on the left and heading, description, \"Metadata\" and \"Flag\" tags on the right, and a fifth card is cut off at the bottom."
   },
+  "e44b067f72717cc071ed23a29b39e144150682969764769465f1ae6ec9928ad4": {
+    "nodeId": "66439:55402",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "The anatomy of a Card component in both vertical and horizontal orientations, detailing its various slots and content areas. The numbered callouts indicate specific parts of the card: 1 points to the checkbox control, 2 points to the selectable card, 3 points to the Media Slot, 4 points to the Header Slot, and 5 points to the Footer Slot. Each slot is labeled to show its purpose, such as the Promo Flag for marketing messages, the Media Content for images, and the Header Slot for primary content. The figure illustrates the layout and optional or required nature of each component within the card."
+  },
   "e500dc8555133e846f9156b23839a9dc9188769781877098acc8e11830600ce4": {
     "nodeId": "54990:20903",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -613,6 +608,11 @@
     "nodeId": "54990:20687",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Product Card in Grid View: a large single card on the left with a chainsaw image, battery logo, heart button, \"Promo Flag\", \"Productname\", rating \"3.5 (80)\", \"Categorie\", \"Short description of the product\", \"Available now\", price \"11.199,00 € incl. VAT\", round add-to-cart button and \"Compare\" checkbox. On the right, a browser mockup labeled \"desktop\" shows four of these cards side by side in one row, and a mockup labeled \"mobile\" shows the cards stacked in a single column."
+  },
+  "edf285861e82be1aad72773d9e645f9d4461ff2d2c9e7069fc45c684a3f853d7": {
+    "nodeId": "66439:54809",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "The \"Selectable Card Group\" component in a horizontal orientation, demonstrating how to maintain card size when wrapping. The numbered callouts 1 and 2 both point to instances of the \"Selectable Card Group\" component. The component includes two \"📐 Layout Helpers\" within the Slot, labeled \"📐 layout helper 1\" and \"📐 layout helper 2,\" which ensure that cards maintain the correct size when some card positions are empty. These helpers are used to manage the layout when there are empty card positions, with specific instructions on which helpers to use based on the number of empty slots."
   },
   "ef2adbfb41b9cdd2ad120f0ffed954ac737ce052455f1c93c542391850582259": {
     "nodeId": "66439:55846",

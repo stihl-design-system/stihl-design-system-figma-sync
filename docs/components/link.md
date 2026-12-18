@@ -16,10 +16,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 26711:8034
-figmaVersion: "2434351936498297397"
-figmaVersionLabel: DS-519 I Design I Web I Flush alignment standalone links
-figmaVersionCreatedAt: 2026-12-18T14:55:45Z
-syncedAt: 2026-12-18T15:30:45.218Z
+figmaVersion: "2434361655463016404"
+figmaVersionLabel: Components published
+figmaVersionCreatedAt: 2026-12-18T15:48:28Z
+syncedAt: 2026-12-18T16:01:48.599Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26711-8034
 ---
 

@@ -14,10 +14,10 @@ figmaFile: Iconography
 figmaProject: 01. Fundamentals
 figmaFileKey: U218NNP4OsipaHOtv5flns
 figmaNodeId: 9857:3242
-figmaVersion: "2418055142655843337"
+figmaVersion: "2434360354096169491"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-04T16:16:31Z
-syncedAt: 2026-11-05T21:31:36.197Z
+figmaVersionCreatedAt: 2026-12-18T15:25:11Z
+syncedAt: 2026-12-18T15:50:49.768Z
 sourceUrl: https://www.figma.com/design/U218NNP4OsipaHOtv5flns?node-id=9857-3242
 ---
 
