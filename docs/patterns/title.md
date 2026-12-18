@@ -14,10 +14,10 @@ figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
 figmaNodeId: 7:19
-figmaVersion: "2419476884217641914"
+figmaVersion: "2434362303471876145"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:50.375Z
+figmaVersionCreatedAt: 2026-12-18T16:00:27Z
+syncedAt: 2026-12-18T16:56:51.034Z
 sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7-19
 ---
 
@@ -92,6 +92,6 @@ The exact spacing depends on context — always prioritize clarity and readabili
 
 ![Spacing Guidelines](title/spacing-guidelines-9322-53.png)
 
-_Figure: Four page mockups with a STIHL header, the "Title Component" with stand line and a grey content area, annotated with spacing tokens. Callout 1 (top row) is the variant with breadcrumbs "Home / ... / Previous level / Current": "spacing-24" sits between header and breadcrumbs, "spacing-dynamic-m" between breadcrumbs and title, and below the title either "spacing-dynamic-xs" (left) or "spacing-0" (right, content directly below). Callout 2 (bottom row) is the variant without breadcrumbs: "spacing-dynamic-l" sits between header and title, and below the title again either "spacing-dynamic-xs" (left) or "spacing-0" (right). Measurements in the figure: 0px._
+_Figure: Spacing guidelines for the Title component in the STIHL Design System, showing two different layouts: one with breadcrumbs and one without. The numbered callouts point to different spacing variations above the Title component. Callout 1 highlights spacing-dynamic-m and spacing-dynamic-xs, while callout 2 highlights spacing-dynamic-l and spacing-0. The measurements refer to the vertical spacing between the header, breadcrumbs, and the Title component, as well as the spacing below the Title component. The labels indicate specific spacing tokens used in the design, such as spacing-24, spacing-dynamic-m, spacing-dynamic-xs, spacing-dynamic-l, and spacing-0. Measurements in the figure: 0px._
 
 ## Examples
