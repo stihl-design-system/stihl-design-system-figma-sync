@@ -18,10 +18,10 @@ figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
 figmaNodeId: 5381:18
-figmaVersion: "2419476884217641914"
+figmaVersion: "2434362303471876145"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:44.953Z
+figmaVersionCreatedAt: 2026-12-18T16:00:27Z
+syncedAt: 2026-12-18T16:56:27.771Z
 sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=5381-18
 ---
 
@@ -671,7 +671,7 @@ On **breakpoint s** and **m**, Utility Menus are not used. Instead:
 
 ![Login](navigation/login-6583-58194.png)
 
-_Figure: Login flow in six numbered steps from top to bottom. 1: the "Login" Action Item in the Top Bar is clicked. 2: it opens a Utility Menu with the buttons "Log in" and "Create Account" and the links My Orders, My saved items and My reservations. 3: these lead to the Login and registration page with email and password fields. 4: after login the Action Item is replaced by the avatar "MM". 5: the avatar is clicked. 6: it opens a Utility Menu with the user name "Max Mustermann", "Konto verwalten", a profile picture, the links My Orders, My saved items and My reservations, the app version and a "Sign out" button._
+_Figure: The login process in the STIHL Design System, showing the transition from the "Login" Action Item to the Avatar component in the Top Bar. Callout 1 points to the "Login" Action Item, which opens a Utility Menu (Callout 2) containing links to the Login / Create Account page (Callout 3). After logging in, the Action Item is replaced by the Avatar component (Callout 4), which, when clicked (Callout 5), opens another Utility Menu (Callout 6) displaying user information and profile links. The Top Bar is shown in the main grid variant for breakpoint l, with various Action Items and icons._
 
 #### Language selector
 
@@ -1036,7 +1036,7 @@ Instead, they follow one of two patterns:
 
 ![Breakpoints m and s](navigation/breakpoints-m-and-s-7422-36672.png)
 
-_Figure: Top section "Breakpoints l and xl": a browser window with a Utility Menu popover containing a placeholder, and two arrows leading to "Breakpoints m and s", one labelled "Dialog" to a mobile screen with a centered dialog with a close icon and placeholder (callout 1), and one labelled "Page" to a full mobile page with placeholder (callout 2). Callout 1 example, "Example Language selector": on l and xl the "English" action item opens a Utility Menu with "Search Language", "Global Sites" and "Local Sites" lists ("Deutschland / Deutsch" selected), on m and s it becomes a dialog titled "Language" with a close icon, a search "Input" and the same lists. Callout 2 example, "Example Login": on l and xl the "Login" action item opens a Utility Menu with "Log in", "Create Account", "My Orders", "My saved items" and "My reservations", on m and s it redirects to a page "LOGIN AND REGISTRATION" with the header ("Cart", "Login", "Menu"), a "Search Site" field and a sign in form with "Email" and "Password"._
+_Figure: The behavior of navigation patterns for breakpoints m and s in a UI design system, specifically how menu content appears as a dialog or redirects to a page. Callout 1 points to the anchor element labeled "Label" with an active state, an icon, and a chevron, which triggers a popover. Callout 2 points to the popover containing a dialog for language selection, including an input-search field, a divider, and action-items for different languages. The figure also shows an example of a login action that redirects to a dedicated page on smaller breakpoints._
 
 ### Responsiveness
 
@@ -1054,7 +1054,7 @@ The overall focus order follows a left-to-right and top-to-bottom pattern, depen
 
 ![Focus Order](navigation/focus-order-7456-44092.png)
 
-_Figure: Utility Menu for a signed-in user ("Tim Timber") with focus outlines on every focusable element, showing the focus order. Callouts 1a and 1b mark the "Konto verwalten" link and the avatar edit button in the placeholder area, 2a to 2e mark the action items "Rechtliche Unterlagen", "Cookies verwalten", "Sicherheit & Passwort", "Nutzungsbedingungen" and "STIHL Fachhandel" from top to bottom, and callout 3 marks the "Sign out" button at the end; "iMOW Account", "STIHL Account" and "App-Version: 1.80.2" are non-focusable text._
+_Figure: A utility menu with various focusable elements in a specific order. The menu includes a link labeled "Konto verwalten" in a highlighted state with focus, followed by sections titled "iMOW Account" and "STIHL Account," each containing action items like "Rechtliche Unterlagen," "Cookies verwalten," "Sicherheit & Passwort," "Nutzungsbedingungen," and "STIHL Fachhandel," all in a focused state. There is also a button labeled "Sign out" in a ghost variant and focused state. The numbered callouts point to specific elements: 1a points to the link "Konto verwalten," 1b points to the profile icon labeled "MM," and 2a through 2e point to the action items under both account sections..._
 
 ### Keyboard Navigation
 
@@ -1113,7 +1113,7 @@ Content structure:
 
 ![Account and Settings](navigation/account-and-settings-7407-38626.png)
 
-_Figure: Top bar of a "CORPORATE" site with search, "Contact", "English", "Wishlist", "Cart", "STIHL World" and an avatar with initials MM, whose Utility Menu is open. Callout 1 marks the custom account section with "Max Mustermann", the "Konto verwalten" link and an editable avatar, callout 2 the group labels "iMOW Account" and "STIHL Account", callout 3 the icon action items such as "Rechtliche Unterlagen", "Cookies verwalten", "Sicherheit & Passwort", "Nutzungsbedingungen" and "STIHL Fachhandel", callout 4 the text "App-Version: 1.80.2", and callout 5 the "Sign out" button at the bottom._
+_Figure: A utility menu for managing user accounts, aligned to the right and in a collapsed state. It includes various action items with icons, group labels, and a sign-out button at the bottom. Numbered callouts point to specific elements: 1 highlights the user's name "Max Mustermann" and the "Konto verwalten" link, 2 points to the "iMOW Account" group title, 3 indicates the "Rechtliche Unterlagen" action item, 4 shows the "App-Version: 1.80.2" text, and 5 points to the "Sign out" button. The top bar includes components like the logo, search bar, and other action items such as "Contact," "Wishlist," "Cart," and "STIHL World._
 
 ### Language Selector
 
@@ -1175,7 +1175,7 @@ On mobile and tablet devices, **Utility Menu Items** do not open as popovers. In
 
 ![Top Bar Items + Nav Bar Items (Optional) + Utility Menu Items A fully featured header with enhanced utility.](navigation/top-bar-items-nav-bar-items-optional-utility-menu-items-a-fu-6897-84398.png)
 
-_Figure: Three mobile screens: the "Header" with the STIHL logo, "Cart" with a badge of 3, "Login" and "Menu" above a "Search Site" field; the "Mobile Menu" listing "Products", "Accessories", "Professionals", "Advice", "Support", a separator, and "STIHL World", "Dealer", "Wishlist"; and a "Dialog" opened over the menu from "STIHL World", titled "STIHL World" with a close icon, listing the action items with app images "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and the button "All Services & Apps" with an external link icon._
+_Figure: A mobile UI design for the STIHL Design System, showing three main components: a header, a mobile menu, and a dialog. The header includes icons for Cart, Login, and Menu, along with a search bar labeled "Search Site." The mobile menu lists items such as Products, Accessories, Professionals, Advice, Support, STIHL World, Dealer, and Wishlist. The dialog, titled "Products," contains action items for STIHL Website, MY STIHL, STIHL Connected, iMOW® Web App, and Product Advisor, followed by a button labeled "All Services & Apps." The header is designed for mobile and tablet devices, where Utility Menu Items open as dialogs or redirect to full pages depending on the use case._
 
 #### Top Bar – reduced Minimal header for focused user flows.
 
@@ -1221,7 +1221,7 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Responsiveness](navigation/responsiveness-6897-80662.png)
 
-_Figure: Two annotated header layouts. "Desktop (breakpoint l & xl)": the top bar items ("Contact", "Dealer", "Wishlist", "Cart", "STIHL World", "Login") are highlighted orange with callout 1, the nav bar ("Products", "Accessories", "Professionals", "Advice", "Support") is highlighted blue with callout 2, and the open "STIHL World" Utility Menu popover is highlighted green with callout 3. "Tablet and Mobile (breakpoint s & m)": the closed header ("1st level (Mobile Menu closed)") shows only "Cart" and "Login" as top bar items (1a) and a "Menu" button (4a); an arrow leads to the "2nd level (Mobile Menu open)" with a close icon (4), the nav bar items in blue (2) and the remaining top bar items "STIHL World", "Dealer", "Wishlist", "Contact" in orange (1b); an arrow from "STIHL World" leads to a "Dialog" titled "STIHL World" in green (3) listing the app items and "All Services & Apps"._
+_Figure: The responsiveness of the STIHL Design System's navigation components across different breakpoints. For desktop (breakpoint l & xl), the top bar includes items like "Contact," "Dealer," "Wishlist," "Cart," "STIHL World," and "Login," with a search bar and main navigation items such as "Products," "Accessories," "Professionals," "Advice," and "Support." The popover labeled with number 3 shows additional options under "STIHL World." For tablet and mobile (breakpoint s & m), only the most relevant top bar items are visible, and the rest are moved into the Mobile Menu, accessible via the Menu Action Item labeled 4a..._
 
 ### Scroll behaviour
 
@@ -1554,7 +1554,7 @@ On mobile and tablet devices, **Utility Menu Items** do not open as popovers. In
 
 ![Top Bar Items + Nav Bar Items + Mega Menu Items This is the standard version of the Mega Menu.](navigation/top-bar-items-nav-bar-items-mega-menu-items-this-is-the-stan-7401-42093.png)
 
-_Figure: Four mobile screens of the Mega Menu navigation with Utility Menu, labelled "Header", "Mobile Menu", "Mobile Menu - Drilldown" and "Dialog". The header has the logo, Cart with badge "3", "Login", "Menu" and a "Search Site" field; the mobile menu lists "Products", "Accessories", "Professionals", "Advice", "Support" and below a divider "STIHL World", "Dealer", "Wishlist", "Contact"; the drilldown shows "Products" with "Sawing and cutting" through "All products" under a back arrow "Main Menu". The dialog opens on top of the dimmed mobile menu with the heading "STIHL World", a close button, the entries "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and the link "All Services & Apps"._
+_Figure: The navigation patterns for the STIHL Design System, including the top bar, navigation bar, and mega menu items, adapted for mobile screens. On mobile, the mega menu uses a drilldown pattern showing one level at a time for a touch-friendly experience, while utility menu items open as dialogs or redirect to full pages. The components include a top bar with buttons for Cart, Login, and Menu, a search field labeled Search Site, and a mobile menu with items such as Products, Accessories, Professionals, Advice, and Support. The drilldown navigation shows subcategories like Sawing and cutting, Mowing and planting, and Cleaning and clearing under Products..._
 
 #### Related elements
 
@@ -1589,7 +1589,7 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Responsiveness](navigation/responsiveness-6924-85787.png)
 
-_Figure: Responsiveness overview with numbered callouts, colour-coded by area: orange for Top Bar Items, blue for Nav Bar Items, purple for Mega Menu Items, green for the Utility Menu. The upper part, "Desktop (breakpoint l & xl)", shows the full header with the mega menu and the "STIHL World" popover open (callouts 1 top bar, 2 nav bar, 3 mega menu, 4 utility menu). The lower part, "Tablet and Mobile (breakpoint s & m)", shows the header with only Cart and Login visible (1a) next to the "Menu" button (4a), the "2nd level (Mobile Menu open)" with nav bar items (2) and the moved top bar items STIHL World, Dealer, Wishlist and Contact (1b), the "3rd level (Mobile Menu open - Drilldown 1)" and "4th level (Mobile Menu open - Drilldown 2)" with the mega menu levels (3a, 3b), and a "Dialog" titled "STIHL World" opened from the STIHL World item._
+_Figure: The navigation responsiveness of the STIHL Design System for desktop, tablet, and mobile devices. For desktop (breakpoint l & xl), the top-bar includes a main nav-bar with items like Products, Accessories, and Support, and a utility menu with items such as Contact, Dealer, and Wishlist. Callout 1 points to the STIHL World section in the utility menu. Callout 2 highlights the active action-item Sawing and cutting in the nav-bar, while callout 4 points to the expanded Mobile Menu on tablet and mobile devices. Callout 3a and 3b indicate the drilldown navigation levels accessed by tapping relevant items. Callout 5 points to the STIHL World section within the Mobile Menu..._
 
 ## Dropdown Navigation: Overview
 
@@ -1798,7 +1798,7 @@ On mobile and tablet devices, **Utility Menu Items** do not open as popovers. In
 
 ![Top Bar Items + Nav Bar Items + Dropdown Menu Items This is the standard version of the Dropdown Menu.](navigation/top-bar-items-nav-bar-items-dropdown-menu-items-this-is-the--7422-45483.png)
 
-_Figure: Four mobile screens of the Dropdown Navigation with Utility Menu items. The "Header" shows the STIHL "CORPORATE" logo, a "Search Site" field and a "Menu" button. The "Mobile Menu" lists "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press" with chevrons, and "English" and "Contact" below a divider. The "Mobile Menu – Drilldown" shows "Sustainability" with its seven sub-entries under a "Main Menu" back arrow. The "Dialog" opens over the Mobile Menu after tapping "English" and is titled "Language", with a search input, the group "Global Sites" (Global / English, Español, Français, Portugals) and the group "Local Sites" with "Deutschland / Deutsch" selected and "Argentina / Español"._
+_Figure: The STIHL Design System's navigation patterns for mobile screens, including the Header, Mobile Menu, Mobile Menu drilldown, and Dialog components. The Header contains a search bar labeled "Search Site," a menu button labeled "Menu," and a language selection labeled "English." The Mobile Menu shows main navigation items such as "About STIHL," "Sustainability," "Careers," "STIHL Journal," and "Press." The drilldown navigation pattern displays one level at a time, with items like "STIHL sustainability strategy," "Education and people," and "Economic sustainability." The Dialog component is used for language selection..._
 
 #### Related elements
 
@@ -1833,7 +1833,7 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Responsiveness](navigation/responsiveness-7402-43961.png)
 
-_Figure: Responsive behavior of the Dropdown Navigation, with colour-coded areas (Top Bar items salmon, Nav Bar items blue, Dropdown Menu purple, Utility Menu green) and blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items ("Search Site" field, "Contact" and the open "English" item), callout 2 the Nav Bar ("About STIHL", "Sustainability" open, "Careers", "STIHL Journal", "Press"), callout 3 the Dropdown Menu with seven Sustainability entries from "STIHL sustainability strategy" to "STIHL and the rainforest", and callout 4 the Utility Menu below "English" with "Search Language", "Global Sites" and "Local Sites" ("Deutschland / Deutsch" selected). Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows the STIHL logo with the "Search Site" field (1a) and the "Menu" button (4), an arrow leading to "2nd level (Mobile Menu open)", which lists the Nav Bar items "About STIHL", "Sustainability", "Careers", "STIHL Journal" and "Press" with chevrons (2) and below a divider the relocated "English" and "Contact" items (1b); arrows lead from "About STIHL" to "3rd level (Mobile Menu open - Drilldown 1)", showing a "Main Menu" back arrow, the heading "Sustainability" and its seven entries (3, with callout 5 at the panel's top right), and from "English" to a "Dialog" titled "Language" with a search input, "Global Sites" and "Local Sites" lists (3)._
+_Figure: The responsiveness of a navigation bar in the STIHL Design System across different breakpoints. On desktop (breakpoint l & xl), the top-bar is shown with a full-width nav-bar, including items like "About STIHL," "Sustainability," and "Careers." On tablet and mobile (breakpoint s & m), the nav-bar items move into a Mobile Menu, accessible by tapping the Menu Action Item (4a). Numbered callouts indicate specific elements: 1 points to the dropdown menu items under "Sustainability," 2 points to the second-level navigation item "Sustainability," 3 points to the third-level drilldown navigation, 4 points to the Mobile Menu, and 5 points to the drilldown navigation in mobile view..._
 
 ## Sidebar Navigation: Overview
 
@@ -2251,7 +2251,7 @@ On mobile and tablet devices, **Utility Menu Items** do not open as popovers. In
 
 ![Top Bar Items + Nav Bar Items (Optional) + Sidebar Menu Items This is the standard version of the Sidebar Menu.](navigation/top-bar-items-nav-bar-items-optional-sidebar-menu-items-this-7401-59702.png)
 
-_Figure: Four mobile screens of the Sidebar Menu drilldown with a Utility Menu. The "Header" shows the "CONNECTED" logo with a "STIHL World" action item, the "MM" avatar and a "Menu" button. The "Mobile Menu" lists "Products", "Accessories", "Professionals", "Advice" and "Support". The "Mobile Menu – Drilldown" shows "Products" with the sidebar content ("Fleet Management", "Equipment", "Filtered lists", "List 1" to "List 3", "Connected Hub", "Energy Evaluation", "Organization", "Teams", "Employees"). The "Dialog" titled "STIHL World" opens over the dimmed header and lists "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and "All Services & Apps"._
+_Figure: Various layouts of a navigation menu for the STIHL Design System, including a header, mobile menu, and dialog components. The mobile menu uses a drilldown pattern to show one level at a time, enhancing touch-friendliness. The sidebar menu includes items like Products, Accessories, Professionals, Advice, and Support, with sub-items and group titles visible in different screen sizes. The utility menu items either open as dialogs or redirect to full pages on mobile and tablet devices._
 
 #### Related elements
 
@@ -2292,7 +2292,7 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Top Bar Items + Sidebar Menu Items + Utility Menu Items (Optional) – List Variation](navigation/top-bar-items-sidebar-menu-items-utility-menu-items-optional-7391-38046.png)
 
-_Figure: Responsive behavior of the Sidebar Menu list variation with blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items (the open "STIHL World" action item and the "MM" avatar), callout 2 the purple sidebar ("Fleet Management" with "Equipment", "Filtered lists" with badge "3" and "List 1" selected, "Connected Hub", "Energy Evaluation", the "Organization" entries, "Contact" and "Legal Information"), and callout 3 the green Utility Menu popover "STIHL World" with "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and "All Services & Apps". Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows the header with "STIHL World" and "MM" (1) and the "Menu" button (4a), with no sidebar; an arrow leads from "Menu" to "2nd level (Mobile Menu open)", where the sidebar content fills the open Mobile Menu (2, with the badge reading "123" and callout 4 at the panel's top right); and an arrow leads from "STIHL World" to a "Dialog" showing the same "STIHL World" links (3a)._
+_Figure: The layout and behavior of a responsive navigation system across different screen sizes, focusing on desktop, tablet, and mobile views. Callout 1 points to the top bar in the desktop view, callout 2 indicates the sidebar menu in the desktop view, and callout 3 highlights the utility menu in the desktop view. Callout 4 points to the mobile menu, which integrates the sidebar menu content and utility menu items for smaller screens. The desktop view shows a sidebar menu with expandable items like "Equipment" and "Connected Hub," while the mobile view displays a simplified list structure accessible via a menu action item. The top bar items remain consistent across all screen sizes._
 
 #### Top Bar Items + Sidebar Menu Items + Utility Menu Items (Optional) – Drilldown Variation
 
@@ -2311,7 +2311,7 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Top Bar Items + Sidebar Menu Items + Utility Menu Items (Optional) – Drilldown Variation](navigation/top-bar-items-sidebar-menu-items-utility-menu-items-optional-7391-41543.png)
 
-_Figure: Responsive behavior of the Sidebar Menu drilldown variation with blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items ("Notifications" with an orange dot, "Wishlist", "English", the open "STIHL World" action item and the "MM" avatar), callout 2 the purple sidebar ("Fleet Management" with "Equipment", "Filtered lists" with "List 1" selected, "Connected Hub", "Energy Evaluation", and the "Organization" entries), and callout 3 the green "STIHL World" Utility Menu popover with "STIHL Website", "MY STIHL", "STIHL Connected", "iMOW® Web App", "Product Advisor" and "All Services & Apps". Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows only "STIHL World" and "MM" (1a) and the "Menu" button (4a); "2nd level (Mobile Menu open)" lists "Fleet Management" (5) and "Organization" (2a) with chevrons, then "Contact" and "Legal Information", and in a salmon block the relocated "English", "Wishlist" and "Notifications" (1b); "3rd level (Mobile Menu open - Drilldown)" shows a "Main Menu" back arrow, the heading "Fleet Management" and the sidebar entries with the badge "123" (2b); callout 4 sits at the top right of both open menu panels; and a "Dialog" with the "STIHL World" links opens from the "STIHL World" action item via an arrow (3)._
+_Figure: The navigation design for a UI design system across different breakpoints, showing both desktop and mobile/tablet views. The desktop view (breakpoint l & xl) includes a top bar with items like Notifications, Wishlist, and English, alongside a sidebar menu with expandable items such as Fleet Management and Organization. The mobile/tablet view (breakpoint s & m) integrates the sidebar contents into a Mobile Menu, accessible via drilldown navigation. Callout 1 points to the top bar on desktop, callout 2 points to the second-level navigation in mobile view, callout 3 points to the third-level drilldown in mobile view, callout 4a points to the Menu Action Item on mobile..._
 
 #### Top Bar Items + Nav Bar Items + Sidebar Menu Items + Utility Menu Items (Optional)
 
@@ -2330,7 +2330,7 @@ The **Mobile Menu (4)** can be accessed by tapping the **Menu Action Item (4a)**
 
 ![Top Bar Items + Nav Bar Items + Sidebar Menu Items + Utility Menu Items (Optional)](navigation/top-bar-items-nav-bar-items-sidebar-menu-items-utility-menu--7391-43896.png)
 
-_Figure: Responsive behavior of the Sidebar Menu with a Nav Bar, with blue numbered callouts. Under "Desktop (breakpoint l & xl)": callout 1 marks the Top Bar items ("Notifications", "Wishlist", "English", the open "STIHL World" item and "MM" avatar), callout 2 the blue Nav Bar ("Products", "Accessories", "Professionals", "Advice", "Support"), callout 3 the purple sidebar below it ("Fleet Management" with "Equipment", "Filtered lists", "List 1" selected, "Connected Hub", "Energy Evaluation", "Organization" entries), and callout 4 the green "STIHL World" Utility Menu popover with its app links and "All Services & Apps". Under "Tablet and Mobile (breakpoint s & m)": "1st level (Mobile Menu closed)" shows "STIHL World" and "MM" (1a) and the "Menu" button (4a); "2nd level (Mobile Menu open)" lists the Nav Bar items "Products", "Accessories", "Professionals", "Advice" and "Support" with chevrons (2 and 5) and the relocated "English", "Wishlist" and "Notifications" in a salmon block (1b); "3rd level (Mobile Menu open - Drilldown)" opens "Products" under a "Main Menu" back arrow and shows the sidebar content (5, 3a), with callout 4 at the top right of the open menu panels; and a "Dialog" with the "STIHL World" links opens from "STIHL World" via an arrow (3)._
+_Figure: The layout and behavior of navigation elements in the STIHL Design System across different breakpoints. For desktop (breakpoint l & xl), it shows a top bar with notifications, wishlist, language selection, and STIHL World menu, a full-width nav bar with items like Products, Accessories, Professionals, Advice, and Support, and an expandable sidebar menu for Fleet Management and Equipment. On tablet and mobile (breakpoint s & m), the nav bar items move into a mobile menu accessible via a menu action item, with drilldown navigation for third-level items. Numbered callouts indicate specific elements: 1 points to the top bar on desktop, 2 to the nav bar items..._
 
 ## Action Item
 
@@ -2580,7 +2580,7 @@ _Figure: Don't example: a sidebar section where the group title "Fleet Managemen
 
 ![Dropdown / Utility menu](navigation/dropdown-utility-menu-7376-45148.png)
 
-_Figure: Desktop webshop top bar with the STIHL logo, "Search Site" field, "Contact", "Dealer", "Wishlist", "Cart" (badge 3), "STIHL World" and an "MM" avatar button in hover state. The open utility menu shows "Max Musterman" with an "MM" avatar and the link "Konto verwalten", then a divider and the Group Title "iMOW Account" with "Rechtliche Unterlagen" and "Cookies verwalten", a divider, the Group Title "STIHL Account" with "Sicherheit & Passwort", "Nutzungsbedingungen" and "STIHL Fachhandel", a divider, the plain text "App-Version: 1.80.2", a divider and "Sign out". Callout 1 points at each of the two group titles, "iMOW Account" and "STIHL Account", which together with the dividers organize the content into sections. Callout 2 points at the text variant "App-Version: 1.80.2", which shows contextual details such as the app version._
+_Figure: A dropdown utility menu with various components and variants. The menu includes action items such as Contact, Wishlist, Cart, and STIHL World, along with a utility menu aligned to the right. The dropdown menu features a Group Title variant to organize content into sections like iMOW Account and STIHL Account, and a Text variant to show the app version 1.80.2. Numbered callouts 1 and 2 point to the sections iMOW Account and the app version information, respectively._
 
 ### Sidebar
 

@@ -14,10 +14,10 @@ figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
 figmaNodeId: 8:154
-figmaVersion: "2419476884217641914"
+figmaVersion: "2434362303471876145"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:49.041Z
+figmaVersionCreatedAt: 2026-12-18T16:00:27Z
+syncedAt: 2026-12-18T16:56:39.534Z
 sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=8-154
 ---
 

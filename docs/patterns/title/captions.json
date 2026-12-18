@@ -4,6 +4,11 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Overview of the Title component in a 2 by 2 grid, each cell showing the text \"Title Component\" followed by the short stand line dash. The top row uses Font-styling \"Heading XL\" and the bottom row \"Heading L\"; the left column is for viewports desktop-large, desktop-medium and desktop-small, the right column for tablet and mobile, where the text is set slightly smaller."
   },
+  "6dbdb0d543f2ceed6fa26d090b0a9a14688f05a6000f0579f5ee3fbd8fbe45f7": {
+    "nodeId": "9322:53",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Spacing guidelines for the Title component in the STIHL Design System, showing two different layouts: one with breadcrumbs and one without. The numbered callouts point to different spacing variations above the Title component. Callout 1 highlights spacing-dynamic-m and spacing-dynamic-xs, while callout 2 highlights spacing-dynamic-l and spacing-0. The measurements refer to the vertical spacing between the header, breadcrumbs, and the Title component, as well as the spacing below the Title component. The labels indicate specific spacing tokens used in the design, such as spacing-24, spacing-dynamic-m, spacing-dynamic-xs, spacing-dynamic-l, and spacing-0."
+  },
   "82e9c5d3ebf81a30f8a2a6f4b5bb7bf6ebafc2fee3e9fe51c5499eaaf4f265e4": {
     "nodeId": "7:119",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -13,10 +18,5 @@
     "nodeId": "7:128",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "A white square showing the stand line, a short thick horizontal black bar, next to the heading \"SPECIAL CHARACTER\" and the keyboard shortcuts for typing it: \"Mac: Alt + F\" and \"PC: Alt + 0131\"."
-  },
-  "cd0645dd3b42eb20b42863ad4ff33b09ab94fb3d843a1d5cb1da62e8c6e586a2": {
-    "nodeId": "9322:53",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Four page mockups with a STIHL header, the \"Title Component\" with stand line and a grey content area, annotated with spacing tokens. Callout 1 (top row) is the variant with breadcrumbs \"Home / ... / Previous level / Current\": \"spacing-24\" sits between header and breadcrumbs, \"spacing-dynamic-m\" between breadcrumbs and title, and below the title either \"spacing-dynamic-xs\" (left) or \"spacing-0\" (right, content directly below). Callout 2 (bottom row) is the variant without breadcrumbs: \"spacing-dynamic-l\" sits between header and title, and below the title again either \"spacing-dynamic-xs\" (left) or \"spacing-0\" (right)."
   }
 }

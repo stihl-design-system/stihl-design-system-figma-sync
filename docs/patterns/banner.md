@@ -13,10 +13,10 @@ figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
 figmaNodeId: 7171:9055
-figmaVersion: "2419476884217641914"
+figmaVersion: "2434362303471876145"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-11-08T14:09:24Z
-syncedAt: 2026-11-18T15:18:06.364Z
+figmaVersionCreatedAt: 2026-12-18T16:00:27Z
+syncedAt: 2026-12-18T16:52:14.152Z
 sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7171-9055
 ---
 
@@ -212,7 +212,7 @@ In a promo banner, the focus order should **start with the first interactive ele
 
 ![Focus order](banner/focus-order-7171-11376.png)
 
-_Figure: Default promo banner with the focus order marked by two numbered callouts. Callout 1 points at the link "Only this week free delivery", the first focusable element, and callout 2 points at the close button at the right end, the second focusable element; both show a focus outline._
+_Figure: A promo banner with the text "Only this week free delivery" and a close button. The numbered callout 1 points to the first interactive element in the banner, and the numbered callout 2 points to the close button. The focus order starts with the first interactive element followed by the close button, while the text itself is not focusable but must be accessible to screen readers._
 
 #### Status
 
@@ -268,7 +268,7 @@ Components are chosen based on their level of urgency:
 
 ![Functionality & Priority](banner/functionality-priority-9902-2911.png)
 
-_Figure: Three components ordered by urgency. Callout 1 marks a dialog with the heading "Heading", a close icon, a purple "Placeholder" content area and three buttons (a filled one and an outlined one on the left, an outlined one on the right). Callout 3 marks a grey info notification with the text "This is a notification message that guides the user.", a close icon and two buttons, below it a smaller toast with an info icon and the text "All files lorem ipsum", and a second callout 3 marks a dark promo banner with an image icon, "Promo Banner Link", a right chevron and a close icon._
+_Figure: Three types of UI components: a dialog, a notification, a toast, and a banner. The numbered callouts point to the dialog labeled as number 1 and the notification, toast, and banner labeled as number 3. The dialog includes a heading, a placeholder area, and three buttons laid out horizontally. The notification and toast show informational messages with close buttons, while the banner displays a promotional message with a close button._
 
 ### Use Cases
 

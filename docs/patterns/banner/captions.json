@@ -69,6 +69,11 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two banners illustrating character length. The dark banner holds one long text, \"Longer Banner Copy Lorem ipsum dolor sit amet, consectetur lorem\", with a link chevron and close button. The light grey banner splits the copy into three short items, \"Longer Banner Copy\", \"Lorem ipsum dolor sit\" and \"amet consectetur lorem\", each with its own icon, followed by a close button."
   },
+  "83fdb019ec041f55ea439a72d92410b8d2e20ab500109189bef9ce6fc7ae84c7": {
+    "nodeId": "9902:2911",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Three types of UI components: a dialog, a notification, a toast, and a banner. The numbered callouts point to the dialog labeled as number 1 and the notification, toast, and banner labeled as number 3. The dialog includes a heading, a placeholder area, and three buttons laid out horizontally. The notification and toast show informational messages with close buttons, while the banner displays a promotional message with a close button."
+  },
   "93587928b4fb86be6928ad2187ca782a688e218af1c683f10ac505a970d56992": {
     "nodeId": "7171:11304",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -78,6 +83,11 @@
     "nodeId": "7171:11355",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Header on a desktop viewport (xl) with a yellow warning Notification above the top bar and nav bar, titled \"Important Safety Notice\" with a text and link about a product recall and a close button, shown instead of a promotional banner. The top bar has the STIHL logo, \"This is a Platform name\", a \"Search Site\" field and icon buttons labelled \"Label\", and the nav bar has seven \"Button nav\" items."
+  },
+  "c002c28badcfb3ab1b98389e469392925b4e5c6ead434d263b6075e67ba59900": {
+    "nodeId": "7171:11376",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A promo banner with the text \"Only this week free delivery\" and a close button. The numbered callout 1 points to the first interactive element in the banner, and the numbered callout 2 points to the close button. The focus order starts with the first interactive element followed by the close button, while the text itself is not focusable but must be accessible to screen readers."
   },
   "c04858a5b58185e3a41dcd17a9a397a3a727611e2ac22e65354d3f1d9f0bbddb": {
     "nodeId": "7171:11348",
@@ -99,11 +109,6 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Four numbered states of a page header during scrolling. 1: \"Banner\", \"Top Bar\" and \"Nav Bar\" all visible. 2 (after scrolling down, mouse icon with a double down chevron): only \"Top Bar\". 3 (after scrolling up, mouse icon with a double up chevron): \"Top Bar\" and \"Nav Bar\" without the banner. 4 (back at the top): \"Banner\", \"Top Bar\" and \"Nav Bar\" visible again."
   },
-  "df8469ac49ff67d7fc8aaf2fc8a91f20cd613c2a8cc901ea6e75e41f1dafc9b0": {
-    "nodeId": "9902:2911",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Three components ordered by urgency. Callout 1 marks a dialog with the heading \"Heading\", a close icon, a purple \"Placeholder\" content area and three buttons (a filled one and an outlined one on the left, an outlined one on the right). Callout 3 marks a grey info notification with the text \"This is a notification message that guides the user.\", a close icon and two buttons, below it a smaller toast with an info icon and the text \"All files lorem ipsum\", and a second callout 3 marks a dark promo banner with an image icon, \"Promo Banner Link\", a right chevron and a close icon."
-  },
   "e454939cb33b079c2e116ede83d523f5f9675b08bb9ef72a9be5c34c65b9f941": {
     "nodeId": "7171:11291",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -118,10 +123,5 @@
     "nodeId": "7171:11487",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "E-shop page at breakpoint xl showing banners above the navigation: a dark default promo banner \"Up to 40% off all Chainsaw models\" with a close button, then a grey secondary USP banner with \"Free shipping on orders over €49\", \"Delivery or local pickup available\" and \"30-day return policy\". Below are the top-bar (STIHL logo, \"Search Site\" field, Contact, Dealer, Wishlist, Cart with badge \"3\", STIHL World, Login) and nav-bar (Products, Accessories, Professionals, Advice, Support), followed by a hero with the headline \"OUTDOOR TIME. CHAINSAWS FROM STIHL.\" and a product teaser card \"QUALITY AND EASE OF USE\" with an \"Offer\" flag, \"MS 180\", \"399,00 €\", \"from €399.00*\" and a highlight button \"To the Offer\"."
-  },
-  "f617ae0ce34be8fd093eed0d6566b4a09174bdcb8c514ab399152ba51263f4c4": {
-    "nodeId": "7171:11376",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "Default promo banner with the focus order marked by two numbered callouts. Callout 1 points at the link \"Only this week free delivery\", the first focusable element, and callout 2 points at the close button at the right end, the second focusable element; both show a focus outline."
   }
 }

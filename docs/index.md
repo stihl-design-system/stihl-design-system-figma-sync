@@ -1429,7 +1429,7 @@ Keywords: tooltip, hint, info bubble.
 `DSBanner` from `@stihl-design-system/components`. Keywords: banner, announcement, page level message.
 
 - Document: [patterns/banner.md](patterns/banner.md)
-- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7171-9055) (version "Components published", 2026-11-08)
+- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7171-9055) (version "Components published", 2026-12-18)
 - Chapters:
   - [Banner](patterns/banner.md#banner-1)
     - [Further guidelines](patterns/banner.md#further-guidelines)
@@ -1458,7 +1458,7 @@ Keywords: tooltip, hint, info bubble.
 `DSFieldset` from `@stihl-design-system/components`. Keywords: fieldset, form group, legend, form.
 
 - Document: [patterns/fieldset.md](patterns/fieldset.md)
-- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=8-154) (version "Components published", 2026-11-08)
+- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=8-154) (version "Components published", 2026-12-18)
 - Chapters:
   - [Fieldset](patterns/fieldset.md#fieldset-1)
     - [Further guidelines](patterns/fieldset.md#further-guidelines)
@@ -1485,7 +1485,7 @@ Keywords: tooltip, hint, info bubble.
 `DSHeader`, `DSMegaMenu`, `DSTopBar` from `@stihl-design-system/components`. Keywords: navigation, header, mega menu, dropdown menu, top bar, mobile navigation.
 
 - Document: [patterns/navigation.md](patterns/navigation.md)
-- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=5381-18) (version "Components published", 2026-11-08)
+- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=5381-18) (version "Components published", 2026-12-18)
 - Chapters:
   - [Navigation: Introduction](patterns/navigation.md#navigation-introduction)
     - [Navigation Structural Patterns](patterns/navigation.md#navigation-structural-patterns)
@@ -1692,7 +1692,7 @@ Keywords: tooltip, hint, info bubble.
 `DSTitle` from `@stihl-design-system/components`. Keywords: title, page title, headline, subtitle.
 
 - Document: [patterns/title.md](patterns/title.md)
-- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7-19) (version "Components published", 2026-11-08)
+- Figma: [Web Pattern Library](https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7-19) (version "Components published", 2026-12-18)
 - Chapters:
   - [Title](patterns/title.md#title-1)
     - [Related elements](patterns/title.md#related-elements)
