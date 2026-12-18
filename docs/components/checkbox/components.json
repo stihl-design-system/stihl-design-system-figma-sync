@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "1049:166",
-      "key": "8dff57160bdb0382719f1c72688ebb55e49a14ab",
+      "key": "db7ac9e49ee116a091790768f1210ac12d6be8a8",
       "name": "checkbox",
       "properties": [
         {"name":"🅰 system feedback","id":"1049:0","type":"BOOLEAN"},
@@ -14,28 +14,28 @@
         {"name":"⤬ invalid","type":"VARIANT","options":["false","true"]}
       ],
       "variants": [
-        {"id":"1049:157","key":"249c3f11eeb693edc09130b63fca4b0b4efd24aa","name":"❖ state=default, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:164","key":"ca631237d2bfe9a3934b710121ea88d4fd829d29","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:161","key":"fb1d5611760b3bf6bd6c2258b2861138245e2ada","name":"❖ state=focus, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:163","key":"6f9ab0d204df272977d13ee1c18ddaa60bd206e0","name":"❖ state=disabled, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:165","key":"01e3883f5cc757b4a098d4f8d8fc0642d95e0d7f","name":"❖ state=default, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:160","key":"5376b80f0de32495bb279108004e67f434668660","name":"❖ state=default, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
-        {"id":"1049:162","key":"2a91e62348d55f95ccff5e01c0edc41f719e0ab4","name":"❖ state=hover/pressed, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:158","key":"5c89575f1748de6110f49b3b3cc3805648898b84","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
-        {"id":"1049:155","key":"eb84e4c8dc490da406a6411f4f8653b394d62026","name":"❖ state=focus, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:154","key":"11dc13edf9d32d7c58abacc1bcb2c211a50d58c9","name":"❖ state=focus, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
-        {"id":"1049:156","key":"713f7717913f94e52fd62c9d459d95f0c50cc38e","name":"❖ state=disabled, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
-        {"id":"1049:152","key":"0fc383023a06c189a8145131c06bef967a2387f4","name":"❖ state=default, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
-        {"id":"1049:153","key":"5a0629067f745afa627e4c42126f90618371c95a","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
-        {"id":"1049:151","key":"e549f4d2ecd640be3fa7b2c0b9d204d2d2921431","name":"❖ state=focus, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
-        {"id":"1049:150","key":"281397861cb3f0d3a4e370261c34b02c598a62e5","name":"❖ state=default, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"},
-        {"id":"1049:159","key":"378fd43228628c790d2a05cec6485e9b7fe54d19","name":"❖ state=hover/pressed, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"},
-        {"id":"1049:149","key":"02c1449c2a902cdbadff835615764e43bb43923e","name":"❖ state=focus, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"}
+        {"id":"1049:157","key":"361cb3a7f448f099a6ba645d7ef548b608def513","name":"❖ state=default, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:164","key":"b4d04367360b87dcd4b5d87444c23d75441da739","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:161","key":"79aaf6610c1483421d89d395d17dcf4aaa182b28","name":"❖ state=focus, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:163","key":"cc177de3af6a1641fcb8f4cafdd3aef6c0aea16c","name":"❖ state=disabled, ✓ checked=false, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:165","key":"004d6495aa0f0866b59b85bdd178a157bf5bc65d","name":"❖ state=default, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:160","key":"dc2659c8b0c7c243f13828d59daa1ea4442b2057","name":"❖ state=default, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
+        {"id":"1049:162","key":"51db8ff21345f8d242502a6d88c9b983a388eb6f","name":"❖ state=hover/pressed, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:158","key":"5f4b4c66f2827452dd49f7e6c398eb9ff231990c","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
+        {"id":"1049:155","key":"79a4e80b1499a60a0cbe464352900c4c2d8d5b8f","name":"❖ state=focus, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:154","key":"189131746c74a8b06ba11f885fd0417a6cf6a41a","name":"❖ state=focus, ✓ checked=false, - indeterminate=true, ⤬ invalid=false"},
+        {"id":"1049:156","key":"608254189f5cde100768ee0b1a7b0c5166fa66e6","name":"❖ state=disabled, ✓ checked=true, - indeterminate=false, ⤬ invalid=false"},
+        {"id":"1049:152","key":"d3ac78ed8293f7203cf870139846b21330e3e84f","name":"❖ state=default, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:153","key":"3e15ce63e915412503a9d3b7c06296105a90fa2d","name":"❖ state=hover/pressed, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:151","key":"a12bb1352eea8ef5d631f4b7b55d2bb9cb6a8f1d","name":"❖ state=focus, ✓ checked=false, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:150","key":"2694c202a675dd5c98d83c8db4ddce7f0aca8376","name":"❖ state=default, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:159","key":"2147f81a6adc858845ea147e30c8b91e82664b49","name":"❖ state=hover/pressed, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"},
+        {"id":"1049:149","key":"eabff88ce50e55973c8a9ade2ede6277c41699d5","name":"❖ state=focus, ✓ checked=true, - indeterminate=false, ⤬ invalid=true"}
       ]
     },
     {
       "id": "1255:134",
-      "key": "51fd096dc7c521429a37a08d183e8d307923cccc",
+      "key": "8d81c62974453bec11a58f6c259edff74b2a2656",
       "name": "checkbox-group",
       "properties": [
         {"name":"🅰 hint","id":"1255:3","type":"BOOLEAN"},
@@ -47,8 +47,8 @@
         {"name":"↔️ direction","type":"VARIANT","options":["horizontal","vertical"]}
       ],
       "variants": [
-        {"id":"1255:135","key":"cdae32079561acf9746ac62f31ded21cdef27d34","name":"↔️ direction=vertical"},
-        {"id":"1255:145","key":"c110e791ce8761be1b7f839b33173636a73ccdbe","name":"↔️ direction=horizontal"}
+        {"id":"1255:135","key":"9532f0a5aacab5190419600356a42a6e5edbe974","name":"↔️ direction=vertical"},
+        {"id":"1255:145","key":"f9fa392f99495e54a180ed1d8af41f0723e179dc","name":"↔️ direction=horizontal"}
       ]
     }
   ]

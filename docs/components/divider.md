@@ -10,12 +10,13 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: r6Ts4gDj8x2TDXIUsEr5rZ
 figmaNodeId: 26075:11725
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:55:38.680Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-11725
+figmaVersion: "2434339995423217429"
+figmaVersionLabel: "Branch: DS-1567 Design | Global | Carousel - only 50% of the screen UC"
+figmaVersionCreatedAt: 2026-12-16T09:19:17Z
+syncedAt: 2026-12-18T14:47:44.250Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/r6Ts4gDj8x2TDXIUsEr5rZ/Branch?node-id=26075-11725
 ---
 
 # Divider
