@@ -18,10 +18,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 26075:11591
-figmaVersion: "2434351936498297397"
-figmaVersionLabel: DS-519 I Design I Web I Flush alignment standalone links
-figmaVersionCreatedAt: 2026-12-18T14:55:45Z
-syncedAt: 2026-12-18T15:25:46.055Z
+figmaVersion: "2434361655463016404"
+figmaVersionLabel: Components published
+figmaVersionCreatedAt: 2026-12-18T15:48:28Z
+syncedAt: 2026-12-18T15:55:45.551Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-11591
 ---
 
@@ -1435,7 +1435,7 @@ Available content may vary depending on the use case, while the Control and Head
 
 ![Anatomy](card/anatomy-66439-55402.png)
 
-_Figure: Anatomy of the Selectable Card in vertical and horizontal orientation with a checkbox control, hug content sizing, medium padding and a media slot. Callout 1 marks the Card Container, 2 the Control Indicator (radio button or checkbox), 3 the Media Slot, 4 the Header Slot and 5 the Footer Slot. The Control and the Heading are always required._
+_Figure: The anatomy of a Card component in both vertical and horizontal orientations, detailing its various slots and content areas. The numbered callouts indicate specific parts of the card: 1 points to the checkbox control, 2 points to the selectable card, 3 points to the Media Slot, 4 points to the Header Slot, and 5 points to the Footer Slot. Each slot is labeled to show its purpose, such as the Promo Flag for marketing messages, the Media Content for images, and the Header Slot for primary content. The figure illustrates the layout and optional or required nature of each component within the card._
 
 #### Don’t modify Figma properties labeled “⛔️ Internal (do not modify)
 
@@ -1537,7 +1537,7 @@ See [Foundations: Heading](https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?n
 
 ![Heading](card/heading-66439-55239.png)
 
-_Figure: Three vertical Selectable Cards with checkbox control, hug content sizing, medium padding and a media slot, with the headings "Pickup", "Delivery" and "Shipping". Supporting texts include "Ready in: 2 hours", "Free", "No dealer available", "Arrives by: Thu, May 24" and "Shipping: $50", and the first card has a bold border showing it is selected. The heading identifies each option._
+_Figure: Three instances of a selectable-card-vertical component, each with a checkbox control, hug content sizing, medium padding, and a media slot. Each card has a heading: "Pickup", "Delivery", or "Shipping", followed by descriptive text and pricing details. The headings identify the selectable options and are required for every Selectable Card, distinguishing each option clearly. The "Pickup" card indicates readiness in 2 hours and is free, the "Delivery" card notes no dealer availability and is free, and the "Shipping" card specifies an arrival date and a shipping cost of $50._
 
 ### Description
 
@@ -1785,7 +1785,7 @@ Responsive changes to the arrangement and Card orientation are defined under [Re
 
 ![Layout](card/layout-66439-54431.png)
 
-_Figure: Two Selectable Card Group orientations with radio buttons, side by side, each with the "Selectable Card Group Legend" and a lorem ipsum hint. "Horizontal Orientation" arranges four narrow vertical cards in one row, with the image on top, a title truncated to "Charging and energy management in t...", "Metadata" and three "Flag" tags. "Vertical Orientation" stacks four wide horizontal cards one below another, with the image on the left and the full title "Optimizing Charging and Energy Management in the STIHL AP System"._
+_Figure: Two orientations of the Selectable Card Group component: Horizontal and Vertical. In the Horizontal Orientation, Selectable Cards are arranged side by side, each using a Vertical layout to facilitate comparison. In the Vertical Orientation, Selectable Cards are stacked one below the other, each using a Horizontal layout to efficiently use horizontal space. Both orientations include a legend labeled "Selectable Card Group Legend" and a hint text starting with "Lorem ipsum dolor sit amet". Each card features a title "Charging and energy management in the STIHL AP system", a description starting with "Benefit now from the expertise of our experts", metadata section labeled "Metadata"..._
 
 ### Sizing & Constraints
 
@@ -1871,7 +1871,7 @@ See [Selectable Card: Sizing & Constraints](https://www.figma.com/design/85WZPFz
 
 ![Orientation](card/orientation-66439-54759.png)
 
-_Figure: Responsive behavior of a Selectable Card Group with checkboxes, shown with dashed purple outlines around the group and arrows between container widths. Under "Horizontal Orientation", four vertical cards sit side by side, then wrap into a two-by-two grid in a narrower container, then stack in one column in the narrowest container. Under "Vertical Orientation", four horizontal cards with the image on the left, the heading "Charging and energy management in the STIHL AP system" and the checkbox on the right are stacked in a wide container, keep that layout in a medium container with the heading wrapping to three lines, and switch to four stacked vertical cards in the narrowest container._
+_Figure: The orientation variations of the Selectable Card Group component in the STIHL Design System. It shows two orientations: Horizontal Orientation, where cards are arranged side by side and wrap to additional rows as needed, and Vertical Orientation, where cards are stacked vertically. Each Selectable Card Group includes a legend labeled "Selectable Card Group Legend" and a hint text starting with "Lorem ipsum dolor sit amet." The cards display titles such as "Optimizing Charging and Energy Management in the STIHL AP System" and "Charging and energy management in the STIHL AP system._
 
 #### Figma: Maintaining Card Size When Wrapping
 
@@ -1879,7 +1879,7 @@ _Figure: Responsive behavior of a Selectable Card Group with checkboxes, shown w
 
 ![Figma: Maintaining Card Size When Wrapping](card/figma-maintaining-card-size-when-wrapping-66439-54809.png)
 
-_Figure: Two horizontal Selectable Card Groups with the legend "Selectable Card Group Legend", each with three cards per row and an incomplete second row filled by dashed purple placeholders. Callout 1 marks the group with four cards, where the last two positions in the second row hold "layout helper 1" and "layout helper 2"; callout 2 marks the group with five cards, where the last position holds "layout helper 1". The helpers keep the cards at the correct size when wrapping._
+_Figure: The "Selectable Card Group" component in a horizontal orientation, demonstrating how to maintain card size when wrapping. The numbered callouts 1 and 2 both point to instances of the "Selectable Card Group" component. The component includes two "📐 Layout Helpers" within the Slot, labeled "📐 layout helper 1" and "📐 layout helper 2," which ensure that cards maintain the correct size when some card positions are empty. These helpers are used to manage the layout when there are empty card positions, with specific instructions on which helpers to use based on the number of empty slots._
 
 #### Spacing
 

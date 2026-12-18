@@ -14,10 +14,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 26075:11524
-figmaVersion: "2434351936498297397"
-figmaVersionLabel: DS-519 I Design I Web I Flush alignment standalone links
-figmaVersionCreatedAt: 2026-12-18T14:55:45Z
-syncedAt: 2026-12-18T15:26:52.797Z
+figmaVersion: "2434361655463016404"
+figmaVersionLabel: Components published
+figmaVersionCreatedAt: 2026-12-18T15:48:28Z
+syncedAt: 2026-12-18T15:57:17.893Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-11524
 ---
 
@@ -31,7 +31,7 @@ sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-115
 
 **Characteristics**
 
-- Displays content sequentially within a limited viewport
+- Displays content sequentially within a viewport
 - Supports user-controlled navigation
 - One or multiple items visible depending on the variant
 - Provides multiple navigation methods depending on device and configuration
@@ -80,7 +80,7 @@ The Carousel is available in two variants:
 
 ![Carousel](carousel/carousel-60750-43799.png)
 
-_Figure: Overview of the Carousel in a "Single-Item" and a "Multi-Item" section across Breakpoints XL, L, M and S. Single-Item shows one large "Placeholder Item" per page; for XL and L two variants are shown, "Scrollmarker position: outside, navigation control position: outside" (previous and next arrow buttons beside the item, dots below it) and "Scrollmarker position: inside, navigation control position: inside" (arrows and dots overlaid on the item), while M and S show only "Scrollmarker position: outside" and "inside" with no arrow buttons. Multi-Item shows four items ("Placeholder Item 1" to "4") at XL and L with a disabled left arrow, an enabled dark right arrow and three scrollmarker dots below; at M items 1 and 2 are fully visible while item 3 is partly cut by a vertical line and items 3 and 4 are faded, and at S only item 1 is fully visible with items 2 to 4 faded behind a vertical line, with dots below and no arrows._
+_Figure: Two variants of a Carousel component: Single-Item Carousel and Multi-Item Carousel. The Single-Item Carousel shows one item per page and is used for storytelling and media-focused content, while the Multi-Item Carousel shows multiple items per page and is used for browsing and discovery. The figure includes different breakpoints labeled XL, L, M, and S, indicating responsive design layouts for various screen sizes. The Single-Item Carousel examples show navigation controls and scrollmarker positions both outside and inside the carousel. The Multi-Item Carousel examples illustrate how multiple items are displayed at different breakpoints..._
 
 ![Carousel](carousel/carousel-60750-43802.png)
 
@@ -493,6 +493,82 @@ Image Carousel
 ![Example](carousel/example-62565-16979.png)
 
 _Figure: Example of an image Carousel with reduced elements at two breakpoints, using a photo of an orange and white STIHL chainsaw with a "100" guide bar lying on logs. Under the label XL-L, the image fills the item with small white round previous and next controls inside at the left and right edges and a white-backed three-dot Scrollmarker overlaid at the bottom center. Under the label M-S, a much smaller version of the same image shows only the overlaid Scrollmarker and no controls._
+
+### Configuration: Single-Item – Navigation Controls Inside, Scrollmarker Inside, 50% of grid
+
+Optimized for presenting one primary piece of content with persistent navigation.
+
+#### Specifications
+
+**Variant**
+
+Single-Item
+
+**Navigation Control Variant**
+
+Inverse
+
+**Navigation Control Position**
+
+Inside (XL-L) Hidden (M-S)
+
+**Scrollmarker Variant**
+
+Inverse
+
+**Scrollmarker Position**
+
+Inside
+
+**Tap Zones**
+
+False (Pointer) True (Touch)
+
+**Drag**
+
+True (Pointer) False (Touch)
+
+**Swipe**
+
+False (Pointer) True (Touch)
+
+**Peek**
+
+No
+
+**Items per View**
+
+1
+
+**Items per Navigation Step**
+
+1
+
+**Placement**
+
+Main Content Area
+
+**Layout**
+
+Grid, 50%
+
+**Responsive:** Navigation Controls are visible from breakpoint L and hidden below L.
+
+![Specifications](carousel/specifications-74230-20761.png)
+
+_Figure: A Carousel component in the Single-Item Navigation Control Variant Inverse. The navigation controls are visible from the XL-L breakpoint and hidden below it. The layout is a grid with 50% width, and the carousel includes text describing product highlights. The carousel is placed in the Main Content Area, with one item per view and one item per navigation step. The navigation controls are positioned inside the carousel, and the scrollmarker is also inside. Tap zones are enabled for touch, drag for pointer, and swipe for touch. Peek is not enabled._
+
+#### Example
+
+Image Carousel
+
+**Recommended for**
+
+- Image based Carousels with reduced elements
+
+![Example](carousel/example-74230-20813.png)
+
+_Figure: An example of an Image Carousel component in the single item variant. The carousel is displayed at the "l" breakpoint, with the "XL-L" label indicating the layout size. The carousel includes navigation arrows and a series of dots for selecting images. The text next to the carousel reads "The highlights in detail. Why our customers buy the HSA 130T." and provides additional details about the product features and benefits._
 
 ### Configuration: Multi-Item – Navigation Controls Outside, Scrollmarker Outside
 
@@ -1074,10 +1150,11 @@ The container is the outermost wrapper of the Carousel. The container:
 - determines its placement within the surrounding page or grid.
 - positions navigation elements either outside the viewport or inside as overlays.
 - manages responsive behavior across different screen sizes.
+- can span the full width of the screen grid or only part of it (for example 50%).
 
 ![Container](carousel/container-61435-1979.png)
 
-_Figure: Carousel container outlined with a dashed purple border over a 12-column grid, shown for the Single-Item variant (one full-width Item 1) on the left and the Multi-Item variant (Item 1 to Item 4) on the right, each at Desktop (XL) and Desktop (L). In every example the round navigation controls sit just outside the container on its left (disabled, light grey) and right (enabled, dark), and three scrollmarker dots with the first one active sit centered below it._
+_Figure: Two variants of a Carousel component: Single-Item and Multi-Item, each shown at different screen sizes labeled Desktop (XL) and Desktop (L). The Single-Item variant shows one item at a time, while the Multi-Item variant shows four items. The layout includes left and right navigation controls, with the left control disabled and the right control enabled. The figure also illustrates the Carousel container spanning the full width of the screen grid and 50% of the grid. The navigation controls are positioned outside the viewport, and the responsive behavior is demonstrated across different screen sizes._
 
 #### Viewport
 

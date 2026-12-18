@@ -24,11 +24,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Keyboard-navigation diagram of a multi-item carousel with navigation controls, showing three product cards with dashed peeks of neighbouring items and the next arrow button focused. Callout 3a, \"Move to Next Page: Enter\", and callout 3b, \"Move to Next / Previous Pages: Arrow left or Arrow right\", point from the focused next button to the next page on the right, with 3b also looping around the top back to the previous page on the left. Callout 3c, \"Move to Scrollmarker: Tab\", is an arrow from the next button around the bottom to the dashed scrollmarker below the cards."
   },
-  "179282c580d45ddb4545234ce0a7b26d9b436a3e577334145c283a00860838b4": {
-    "nodeId": "60750:43799",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Overview of the Carousel in a \"Single-Item\" and a \"Multi-Item\" section across Breakpoints XL, L, M and S. Single-Item shows one large \"Placeholder Item\" per page; for XL and L two variants are shown, \"Scrollmarker position: outside, navigation control position: outside\" (previous and next arrow buttons beside the item, dots below it) and \"Scrollmarker position: inside, navigation control position: inside\" (arrows and dots overlaid on the item), while M and S show only \"Scrollmarker position: outside\" and \"inside\" with no arrow buttons. Multi-Item shows four items (\"Placeholder Item 1\" to \"4\") at XL and L with a disabled left arrow, an enabled dark right arrow and three scrollmarker dots below; at M items 1 and 2 are fully visible while item 3 is partly cut by a vertical line and items 3 and 4 are faded, and at S only item 1 is fully visible with items 2 to 4 faded behind a vertical line, with dots below and no arrows."
-  },
   "206a52f875b2541b49c3caf37e4c299153a8d0d74540f5160d1081cf7e2cf02c": {
     "nodeId": "61435:2275",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -68,6 +63,11 @@
     "nodeId": "62524:14825",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Two keyboard-navigation diagrams of a multi-item carousel with navigation controls, showing three product cards (MS 261 C-M chainsaw, MSA 300 without battery and charger brush cutter, MS 162 lawn mower) with previous and next arrow buttons and a scrollmarker below. Callout 1a, \"Move to the next focusable Item: Tab\", shows the first card focused with arrows running from its cart button to the second card and on to the third card's cart button. Callout 1b, \"Move to Previous Navigation Control: Tab\", shows an arrow from the last visible cart button around the bottom of the carousel to the previous arrow button, marked 1c."
+  },
+  "2e7162e14754b3d0105b58254f61019b7d64243ab0561ea9974d5bac8e3fe91d": {
+    "nodeId": "61695:2715",
+    "model": "github-copilot/claude-sonnet-5.5",
+    "caption": "Specification of the Multi-Item Carousel with Filled controls in two layouts. Under the label XL-L, a desktop browser window shows Item 1, Item 2, Item 3 and Item 4 side by side across the grid, with the grey previous and black next control outside on the left and right and a Ghost Scrollmarker of three dots below, within an orange MAIN label. Under the label M-S, a phone frame shows Item 1 spanning most of the width with the start of the next item peeking in at the right edge, a Scrollmarker below, no controls, and a green EXTENDED label marking the Extended content area."
   },
   "30f61f66a6ee4902ca82fbb80a698065e0915cb1f19c507e8be8d6923cc24370": {
     "nodeId": "61435:1960",
@@ -159,11 +159,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Don't example for a multi-item carousel without navigation controls: only the first product card (MS 261 C-M chainsaw, 11.199,00 € incl. VAT) is visible and focused, with the next card cut off and dashed at its right and a scrollmarker below. An arrow runs from the scrollmarker to the cut-off card, showing that hidden items are reachable by keyboard navigation, which is wrong because hidden items must not be focusable or exposed to assistive technologies."
   },
-  "62e96e7925abfd2aa7cc514b9751fa28f0bb366458e0f8602372abe647189e58": {
-    "nodeId": "61695:2715",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Specification of the Multi-Item Carousel with Filled controls in two layouts. Under the label XL-L, a desktop browser window shows Item 1, Item 2, Item 3 and Item 4 side by side across the grid, with the grey previous and black next control outside on the left and right and a Ghost Scrollmarker of three dots below, within an orange MAIN label. Under the label M-S, a phone frame shows Item 1 spanning most of the width with the start of the next item peeking in at the right edge, a Scrollmarker below, no controls, and a green EXTENDED label marking the Extended content area."
-  },
   "645fa0f5f112a5367eab90533dbbc9c5cd8cc3a08dc71254fd3229c433ba5f57": {
     "nodeId": "62581:18823",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -244,11 +239,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Keyboard-navigation diagram of a multi-item carousel with navigation controls and three product cards, where the scrollmarker below the cards is focused. Callout 4a, \"Move to Next / Previous Pages: Arrow left or Arrow right\", shows arrows from the active marker to the markers on either side. Callout 4b, \"Move to next focusable Item: Tab\", shows an arrow from the scrollmarker up to the first card, and callout 4c, \"Leave Carousel: Tab\", shows an arrow from the scrollmarker down to a dashed area below the carousel."
   },
-  "a5d508bd74fc226b8d07cebbd87d271a40386fdc0f017ff10f1d72704415b053": {
-    "nodeId": "61435:1979",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Carousel container outlined with a dashed purple border over a 12-column grid, shown for the Single-Item variant (one full-width Item 1) on the left and the Multi-Item variant (Item 1 to Item 4) on the right, each at Desktop (XL) and Desktop (L). In every example the round navigation controls sit just outside the container on its left (disabled, light grey) and right (enabled, dark), and three scrollmarker dots with the first one active sit centered below it."
-  },
   "af13822329f7b4f627655e1760dd7c2d9974b258763b36aeaa26ee276f70bb67": {
     "nodeId": "61435:2249",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -273,6 +263,11 @@
     "nodeId": "61767:2955",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Single-Item Embedded carousel with navigation controls hidden and scrollmarker inside, shown for XL-L and M-S. XL-L shows four product cards in one row and M-S shows one larger product card. Each card has a placeholder image with three scrollmarker dots (first active) at its bottom edge, then Productname, a 3.5 (80) rating, Categorie, Short description of the product, Available now, the price 11.199,00 € incl. VAT, a Compare checkbox and an orange cart button, and no arrows are shown."
+  },
+  "baf57bdaecfbc154b7fc06ea5d9a1b94b83be85f2352741faf7faab40a474d2e": {
+    "nodeId": "74230:20761",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A Carousel component in the Single-Item Navigation Control Variant Inverse. The navigation controls are visible from the XL-L breakpoint and hidden below it. The layout is a grid with 50% width, and the carousel includes text describing product highlights. The carousel is placed in the Main Content Area, with one item per view and one item per navigation step. The navigation controls are positioned inside the carousel, and the scrollmarker is also inside. Tap zones are enabled for touch, drag for pointer, and swipe for touch. Peek is not enabled."
   },
   "bddd4aa23da7253efd8e4c4263758ba3545ce170580a0ac6de9a38209e3562a2": {
     "nodeId": "61695:2748",
@@ -304,6 +299,11 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Keyboard-navigation diagram of a multi-item carousel without navigation controls, showing two product cards and a third cut off at the right, with the scrollmarker focused below. Callout 4a, \"Move to Next / Previous Pages: Arrow left or Arrow right\", shows arrows from the active marker to the markers on either side. Callout 4b, \"Move to next focusable Item: Tab\", shows an arrow up to the first card, and callout 4c, \"Leave Carousel: Tab\", shows an arrow down to a dashed area below the carousel."
   },
+  "e1311cc49189ca91c078782fcdaddcf2aa9dedfc384bfcc2cb566b382dcedf2e": {
+    "nodeId": "60750:43799",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Two variants of a Carousel component: Single-Item Carousel and Multi-Item Carousel. The Single-Item Carousel shows one item per page and is used for storytelling and media-focused content, while the Multi-Item Carousel shows multiple items per page and is used for browsing and discovery. The figure includes different breakpoints labeled XL, L, M, and S, indicating responsive design layouts for various screen sizes. The Single-Item Carousel examples show navigation controls and scrollmarker positions both outside and inside the carousel. The Multi-Item Carousel examples illustrate how multiple items are displayed at different breakpoints..."
+  },
   "e24ae4648adc4558c9f9ab02ee6554242b41a8f7b1a79bec36af0f4f0adabb13": {
     "nodeId": "62565:18667",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -314,6 +314,11 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Don't example with two Carousel pages side by side. Page 2 shows a chainsaw photo with white round navigation controls and a white scrollmarker pill, while Page 3 shows a battery and charger photo with dark navigation controls and a dark scrollmarker pill, so the Navigation Control variant changes between pages, which is wrong."
   },
+  "e5df7f3ed5647bccbf4fcff4ed4ef1232bd2cc10b68577db1cb5b94402ec71ac": {
+    "nodeId": "74230:20813",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "An example of an Image Carousel component in the single item variant. The carousel is displayed at the \"l\" breakpoint, with the \"XL-L\" label indicating the layout size. The carousel includes navigation arrows and a series of dots for selecting images. The text next to the carousel reads \"The highlights in detail. Why our customers buy the HSA 130T.\" and provides additional details about the product features and benefits."
+  },
   "ebad24232ddc28530d27c5e952881fa435a0e1d49fc7cf61fec5bb15d0b8bec2": {
     "nodeId": "61435:2196",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -323,6 +328,11 @@
     "nodeId": "61435:1775",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Multi-item carousel at the large breakpoint with previous and next arrow buttons and a scrollmarker, showing three content cards, each with a photo, a headline, a truncated description and two tags: \"Interview with Dr Michael Prochaska\" (tags \"People and Stories\", \"Interview\"), \"One lab for all\" (tags \"Backstage\", \"Background Story\"), and \"Charging and energy management in the STIHL AP system\" (tags \"Corporate Development\", \"Background Story\"). It illustrates that items can hold compact, repeatable content such as cards."
+  },
+  "f5912ee4eb37b1c873c3545cd594a6785dc6d64256e2cf0cf08419dbd07960b5": {
+    "nodeId": "61435:1979",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Two variants of a Carousel component: Single-Item and Multi-Item, each shown at different screen sizes labeled Desktop (XL) and Desktop (L). The Single-Item variant shows one item at a time, while the Multi-Item variant shows four items. The layout includes left and right navigation controls, with the left control disabled and the right control enabled. The figure also illustrates the Carousel container spanning the full width of the screen grid and 50% of the grid. The navigation controls are positioned outside the viewport, and the responsive behavior is demonstrated across different screen sizes."
   },
   "f75d37d52617fd8123880a69f729d7202949eee89c55103af2a33641ea02fa93": {
     "nodeId": "62581:20794",
