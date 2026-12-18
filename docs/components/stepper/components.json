@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "38830:10838",
-      "key": "26b11bf064865c616c4b486b7933401b9cfef5a8",
+      "key": "987b8f662dfc764518dc3d310821be350a1758c7",
       "name": "stepper",
       "properties": [
         {"name":"overflow-left","id":"39102:0","type":"BOOLEAN"},
@@ -10,27 +10,27 @@
         {"name":"↔️ orientation","type":"VARIANT","options":["horizontal","vertical"]}
       ],
       "variants": [
-        {"id":"38830:10837","key":"26f605fd2f73f17722b267bfab4a90fd0e5230ad","name":"↔️ orientation=vertical"},
-        {"id":"38830:10836","key":"5a9df5cc453aa399c596c81f302156023fc58702","name":"↔️ orientation=horizontal"}
+        {"id":"38830:10837","key":"49523c95255e60e92cf2c0c87fbb5aee30e73249","name":"↔️ orientation=vertical"},
+        {"id":"38830:10836","key":"f3c0eadb1df025315365c6689087b89fbf86e8d0","name":"↔️ orientation=horizontal"}
       ]
     },
     {
       "id": "38723:8578",
-      "key": "4bcad4503766d4ff40d6659930053d0d724cacd4",
+      "key": "eaa6c043f70e9edf8933202c5c603c51bf172b12",
       "name": "step-inidcator",
       "properties": [
         {"name":"number","id":"38723:66","type":"TEXT"},
         {"name":"status","type":"VARIANT","options":["complete","current","incomplete"]}
       ],
       "variants": [
-        {"id":"38723:8579","key":"c18e95846b4edd027b30318c47e5b0e0dcea6ae0","name":"status=current"},
-        {"id":"38723:8581","key":"909be3e3c5a2aba17273c8470848de26fb5d2826","name":"status=incomplete"},
-        {"id":"38723:8583","key":"6c0e9c33869f9abcda822b81b4c6a9732d4d714b","name":"status=complete"}
+        {"id":"38723:8579","key":"81d70ec79a92cef7c5a508458078d638b4347be7","name":"status=current"},
+        {"id":"38723:8581","key":"511a03c3d2a965600ca8d63ec1f32b4fb97a4cbf","name":"status=incomplete"},
+        {"id":"38723:8583","key":"a6c63912eaeabb1dfe9a65c53b8b7b259abff231","name":"status=complete"}
       ]
     },
     {
       "id": "38723:8642",
-      "key": "cef6b7f6a8ade9bf525a7310db537153a13b893f",
+      "key": "0ab2af09c8698bcb2c21794368629f1d209ccbc8",
       "name": "steps",
       "properties": [
         {"name":"ℹ️ show hint","id":"38723:0","type":"BOOLEAN"},
@@ -41,20 +41,20 @@
         {"name":"↔️ orientation","type":"VARIANT","options":["horizontal","vertical"]}
       ],
       "variants": [
-        {"id":"38723:8643","key":"7d1aab7b12542e847a3ed374f395dfc365261c2d","name":"◆ status=current, 💠 state=enabled, ↔️ orientation=horizontal"},
-        {"id":"38723:10945","key":"9ceb205dfe369eb017d7adbf30333c1d478b9037","name":"◆ status=current, 💠 state=enabled, ↔️ orientation=vertical"},
-        {"id":"38723:10691","key":"72c2cd1ca27b214024de2a7e46599503581eee7e","name":"◆ status=current, 💠 state=focus, ↔️ orientation=horizontal"},
-        {"id":"38723:10950","key":"ae2e7d816bf1ba53b6ae29503913e9b568181c5e","name":"◆ status=current, 💠 state=focus, ↔️ orientation=vertical"},
-        {"id":"39235:17063","key":"2e656d920227704685d3d48763ff06360b666f69","name":"◆ status=incomplete, 💠 state=enabled, ↔️ orientation=horizontal"},
-        {"id":"38933:16633","key":"f0bff9ab9d46e12bb2808b2f37bb3895b306e906","name":"◆ status=incomplete, 💠 state=focus, ↔️ orientation=horizontal"},
-        {"id":"39235:28332","key":"180a86fd9fe6c0e0bb55a59c473acec1e586d275","name":"◆ status=incomplete, 💠 state=enabled, ↔️ orientation=vertical"},
-        {"id":"39235:28344","key":"3999ec4b639c095fe288f4615f5436d081b90345","name":"◆ status=incomplete, 💠 state=focus, ↔️ orientation=vertical"},
-        {"id":"38723:8663","key":"d93bc9a0613e48d1c2ad61da085fec7b3058e5e7","name":"◆ status=completed, 💠 state=enabled, ↔️ orientation=horizontal"},
-        {"id":"38723:10965","key":"c44573696ac4794237a16fca27274e9b6d792082","name":"◆ status=completed, 💠 state=enabled, ↔️ orientation=vertical"},
-        {"id":"38723:10696","key":"0129164754a513542d2650e3332d01af381276d8","name":"◆ status=completed, 💠 state=focus, ↔️ orientation=horizontal"},
-        {"id":"38723:10970","key":"b1e05fd6f190afc8b21907325473a4232effc07e","name":"◆ status=completed, 💠 state=focus, ↔️ orientation=vertical"},
-        {"id":"38723:8668","key":"ae0cc25a30dd93dde7807cf84cc829bcc778b736","name":"◆ status=completed, 💠 state=hover, ↔️ orientation=horizontal"},
-        {"id":"38723:10975","key":"2a95d115b881a2025339844667f76423f3712902","name":"◆ status=completed, 💠 state=hover, ↔️ orientation=vertical"}
+        {"id":"38723:8643","key":"29091b0adf1c493361f54b12871dd8cebfe56c48","name":"◆ status=current, 💠 state=enabled, ↔️ orientation=horizontal"},
+        {"id":"38723:10945","key":"61dad673d68c70c2587da982103fd9d11ca27511","name":"◆ status=current, 💠 state=enabled, ↔️ orientation=vertical"},
+        {"id":"38723:10691","key":"5edcf02f396e6d2be2698afff242243a529c5d15","name":"◆ status=current, 💠 state=focus, ↔️ orientation=horizontal"},
+        {"id":"38723:10950","key":"a014e3ec5395798929bbc0fe5f4b96cfec195f71","name":"◆ status=current, 💠 state=focus, ↔️ orientation=vertical"},
+        {"id":"39235:17063","key":"1e139fed9cd65cd98698694b6dc602de191b8491","name":"◆ status=incomplete, 💠 state=enabled, ↔️ orientation=horizontal"},
+        {"id":"38933:16633","key":"c569d69b6ce25d1e9053f30421ef001c6a3135c2","name":"◆ status=incomplete, 💠 state=focus, ↔️ orientation=horizontal"},
+        {"id":"39235:28332","key":"030787b4ed5fa23ca7b4e7a276c4f4970b17f56d","name":"◆ status=incomplete, 💠 state=enabled, ↔️ orientation=vertical"},
+        {"id":"39235:28344","key":"0364f0db079f0f2f9193803d7f943cbf6b176b06","name":"◆ status=incomplete, 💠 state=focus, ↔️ orientation=vertical"},
+        {"id":"38723:8663","key":"fe6b852db5428518010aa4d0601292a3623a78de","name":"◆ status=completed, 💠 state=enabled, ↔️ orientation=horizontal"},
+        {"id":"38723:10965","key":"9e7c5ce7d469303a9a9fd851598b8e764a04dba7","name":"◆ status=completed, 💠 state=enabled, ↔️ orientation=vertical"},
+        {"id":"38723:10696","key":"5ac923baa3bb7ff85b77c2c05e02a78739cae80b","name":"◆ status=completed, 💠 state=focus, ↔️ orientation=horizontal"},
+        {"id":"38723:10970","key":"d2b1a1807953af00f6833905ab6e066f23629e32","name":"◆ status=completed, 💠 state=focus, ↔️ orientation=vertical"},
+        {"id":"38723:8668","key":"1e3c8ad0a4c9fb894f6674bc46829b65675cc330","name":"◆ status=completed, 💠 state=hover, ↔️ orientation=horizontal"},
+        {"id":"38723:10975","key":"d8c08489cbd4033ea1fb19cb76672c23f3ef7d92","name":"◆ status=completed, 💠 state=hover, ↔️ orientation=vertical"}
       ]
     }
   ]

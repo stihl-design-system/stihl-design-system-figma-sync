@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "7462:22569",
-      "key": "122fedba1586792ab4999311a46eef2af98a5816",
+      "key": "0a4de77e78b0faf912fbd9a1ef717f2bf00057f3",
       "name": "toast",
       "properties": [
         {"name":"❤️ icon","id":"7462:13","type":"BOOLEAN"},
@@ -10,9 +10,9 @@
         {"name":"◆ type","type":"VARIANT","options":["success","warning","info"]}
       ],
       "variants": [
-        {"id":"7462:22568","key":"4d228bf64b575fc007430a8911febdbdf5f41011","name":"◆ type=success"},
-        {"id":"7462:22641","key":"2c2f9d8ddc27ba5f0a7df88a2caacbc7e20f3f35","name":"◆ type=warning"},
-        {"id":"7462:22700","key":"af14f3911aa2f9072e543fc6bca0e35bcb770147","name":"◆ type=info"}
+        {"id":"7462:22568","key":"92ee2ed415a031e379c4db743e9334837b7e38db","name":"◆ type=success"},
+        {"id":"7462:22641","key":"c47d325171ea1b3fcd14e9ec1946f6bf6c432fe4","name":"◆ type=warning"},
+        {"id":"7462:22700","key":"31d99033e657db313183a382a33bdbb94b7f8cbe","name":"◆ type=info"}
       ]
     }
   ]

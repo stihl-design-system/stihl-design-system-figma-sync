@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "19734:255",
-      "key": "cd10751c599f112e046a5ebdb309bfdce18b623e",
+      "key": "19c46efaa320fd11cb924d928a1afaf756059b11",
       "name": "flag",
       "properties": [
         {"name":"label","id":"19734:0","type":"TEXT"},
@@ -11,12 +11,12 @@
         {"name":"❂ color","type":"VARIANT","options":["status: info","status: success","status: warning","status: error","promo: neutral","promo: highlight"]}
       ],
       "variants": [
-        {"id":"19734:254","key":"e0ba46ad4f3f5166d4f83d3fb8d1db5e167c9e85","name":"❂ color=status: info"},
-        {"id":"19734:256","key":"0e2f3f7b6bf65ecf72ddbdcb9e39341413d56827","name":"❂ color=status: warning"},
-        {"id":"19734:260","key":"3efd542f7692bf07db0f01267cdb92f5b2c75a5e","name":"❂ color=status: error"},
-        {"id":"19734:264","key":"97d0f7c051665c2e7d316e51a6f41f5a219663c8","name":"❂ color=status: success"},
-        {"id":"19734:268","key":"9335762ab30014fa718498a59f8e7a680d923c29","name":"❂ color=promo: highlight"},
-        {"id":"51628:1457","key":"1565ac77f8007ef82fa1d769c40edd6e14a7a0c5","name":"❂ color=promo: neutral"}
+        {"id":"19734:254","key":"cb7880a474a37982b7c840ce26c67d5097f0d159","name":"❂ color=status: info"},
+        {"id":"19734:256","key":"cc5c00fd8051e3a31a220c678c2ada8d2f0f8812","name":"❂ color=status: warning"},
+        {"id":"19734:260","key":"ec9c114a4912f272fccc315bc0df735761b4d05e","name":"❂ color=status: error"},
+        {"id":"19734:264","key":"965e8f27f65f9dba818a20c877e3705cbfd3096e","name":"❂ color=status: success"},
+        {"id":"19734:268","key":"09cde248548adc2905aaa21862dd5ea2d4c4d6cd","name":"❂ color=promo: highlight"},
+        {"id":"51628:1457","key":"348da38b0810c50ce28e6f983af703c0c7964b7e","name":"❂ color=promo: neutral"}
       ]
     }
   ]

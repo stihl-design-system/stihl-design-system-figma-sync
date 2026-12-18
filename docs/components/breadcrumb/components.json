@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "24901:942",
-      "key": "287fed7ed1eee2837dbe5f10f3e9110b3cd36530",
+      "key": "f8a159de74b4ba9af56a71f373d07863a0a34d60",
       "name": "breadcrumb",
       "properties": [
         {"name":"level 2","id":"24901:0","type":"BOOLEAN"},
@@ -13,8 +13,8 @@
         {"name":"↔️ expanded","type":"VARIANT","options":["false","true"]}
       ],
       "variants": [
-        {"id":"24901:943","key":"4bd77d8195352b50a2c03bd86942582cb1621462","name":"↔️ expanded=true"},
-        {"id":"24901:959","key":"d07d5a8fbce1f43ac9bc8c951863daff9e51065c","name":"↔️ expanded=false"}
+        {"id":"24901:943","key":"ec98bbbe09d7fa39f96d26322b37ec52a1f39cf9","name":"↔️ expanded=true"},
+        {"id":"24901:959","key":"eff765a49d6b72dce8ccd2bcf2dfc9b71b95a738","name":"↔️ expanded=false"}
       ]
     }
   ]

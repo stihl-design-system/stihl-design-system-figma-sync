@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "513:174",
-      "key": "85d350ecae80dc6bf2786e88bb63c9faccd8d25e",
+      "key": "e4d3406994ca812d006c9c7633cdd21f2e8828a4",
       "name": "switch",
       "properties": [
         {"name":"Label","id":"305:0","type":"TEXT"},
@@ -12,15 +12,15 @@
         {"name":"✓ checked","type":"VARIANT","options":["false","true"]}
       ],
       "variants": [
-        {"id":"513:175","key":"e1b97e9c8150c15c31e3facaa5d6f06cc0091575","name":"❖ state=enabled, ✓ checked=false"},
-        {"id":"513:181","key":"105686a6857414a1cdb9fc7a901e173f321a2945","name":"❖ state=hover/focus, ✓ checked=false"},
-        {"id":"513:187","key":"1bdcec91220a3ecb8189d82e7808c98c50bc8eb6","name":"❖ state=focus, ✓ checked=false"},
-        {"id":"513:194","key":"159022ddda5b639c1acd38bac2347def31a0f5be","name":"❖ state=disabled, ✓ checked=false"},
-        {"id":"513:200","key":"054e2d4c8aca0f2e23f7fffa9e3e703b0ba4d0ef","name":"❖ state=loading, ✓ checked=false"},
-        {"id":"513:205","key":"e88ba5745ca0aa661f81c254460a03dca0734a9a","name":"❖ state=enabled, ✓ checked=true"},
-        {"id":"513:211","key":"f1e6fd1bff6b839b291de89c72b16d22888d02de","name":"❖ state=hover/pressed, ✓ checked=true"},
-        {"id":"513:217","key":"12ff111f9e3a69e80416a0117079a82b1db79f5a","name":"❖ state=focus, ✓ checked=true"},
-        {"id":"513:224","key":"9be03851abf3c13e947c2e36926cb2621439d1b9","name":"❖ state=disabled, ✓ checked=true"}
+        {"id":"513:175","key":"aace36e77bcaef9820716b6786e9a081aa70d3ee","name":"❖ state=enabled, ✓ checked=false"},
+        {"id":"513:181","key":"e45991c287b8ddcf67268f8a7403319c4b991d4a","name":"❖ state=hover/focus, ✓ checked=false"},
+        {"id":"513:187","key":"08958745d94ce8942f13a28409b59665e198c5c4","name":"❖ state=focus, ✓ checked=false"},
+        {"id":"513:194","key":"5842d701a236b1cdf3453ba970e9c98f41d1b896","name":"❖ state=disabled, ✓ checked=false"},
+        {"id":"513:200","key":"a89317dd501cc8828eef5ac7987c72263b4cf910","name":"❖ state=loading, ✓ checked=false"},
+        {"id":"513:205","key":"b7e9aeda5dae06399363f675b2c9d647020e1cb3","name":"❖ state=enabled, ✓ checked=true"},
+        {"id":"513:211","key":"6937fdb200bf82300656d1e9af4c891aae8b7ed4","name":"❖ state=hover/pressed, ✓ checked=true"},
+        {"id":"513:217","key":"11434270ee1d8bf84c31e4b1eba2500f29027e75","name":"❖ state=focus, ✓ checked=true"},
+        {"id":"513:224","key":"d7c2a14060d35f02eae44cbb63893f8f940ce2ee","name":"❖ state=disabled, ✓ checked=true"}
       ]
     }
   ]
