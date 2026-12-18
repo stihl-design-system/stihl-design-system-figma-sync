@@ -39,11 +39,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Do: a wireframe of a content-heavy page with image and text placeholders and, further down, a small headline above a group of three closed accordions with chevrons on the right, followed by more content blocks. A content-heavy layout should use at least three accordions with a headline above that conveys the group's purpose."
   },
-  "457e184ca1da2fe6d568062836a63f7c0664c5172a3ba33a4c99e12efcf010ca": {
-    "nodeId": "17993:7595",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "A STIHL service page for the MS 180 chain saw dimmed behind a \"Filter and Sort\" drawer on the right with a close button. The drawer holds closed accordions \"Length\" (with the hint \"120cm\"), \"Drive link gauge\", \"Saw chain pitch\" (with a number indicator \"123\") and \"Guide bars\", and at the bottom a filled button \"Show results (34)\" and an outline button \"Clear selection\" with an x icon."
-  },
   "4666b0271a6be53b947847b5f8cceb0781bee253ae8d75121fb06ed2005d6266": {
     "nodeId": "17993:7600",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -163,6 +158,11 @@
     "nodeId": "17351:6880",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Top: an expanded accordion item with the summary \"Summary of the accordion content\", the hint \"Hint with a subtitle\", an up-pointing chevron at the right and a purple dashed \"Placeholder\" content area; callout 1 marks the header (summary, hint and chevron) and callout 2 marks the content. Middle: the same item with callout a on the summary, b on the hint and c on the expansion indicator, a chevron or caret depending on the use case. Bottom: an expanded item without hint but with the number indicator \"123\" in a gray pill left of the chevron, marked d."
+  },
+  "be4900047be97e4efda56ede866f03259336e23869a83a1427ea08d7c68d96a7": {
+    "nodeId": "17993:7595",
+    "model": "github-copilot/claude-sonnet-5.5",
+    "caption": "A STIHL service page for the MS 180 chain saw dimmed behind a \"Filter and Sort\" drawer on the right with a close button. The drawer holds closed accordions \"Length\" (with the hint \"120cm\"), \"Drive link gauge\", \"Saw chain pitch\" (with a number indicator \"123\") and \"Guide bars\", and at the bottom a filled button \"Show results (34)\" and an outline button \"Clear selection\" with an x icon."
   },
   "d1f58190dc77ae8373cb56046704403878fef433d32f8b37543c173741609f7f": {
     "nodeId": "18443:6348",

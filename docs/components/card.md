@@ -18,10 +18,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 26075:11591
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:54:47.737Z
+figmaVersion: "2434351936498297397"
+figmaVersionLabel: DS-519 I Design I Web I Flush alignment standalone links
+figmaVersionCreatedAt: 2026-12-18T14:55:45Z
+syncedAt: 2026-12-18T15:25:46.055Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-11591
 ---
 
@@ -2700,7 +2700,7 @@ Product Cards in a grid on a Product Overview Page.
 
 ![STIHL Website](card/stihl-website-54990-20583.png)
 
-_Figure: A STIHL website product overview page showing twelve Grid View product cards in three rows of four on a white page. Cards show chainsaws, hedge trimmers, ride-on lawn mowers and a pair of socks, some with battery logos (AK, AP, AI, ASI) and flags "Offer" or "New", names such as "MS 261 C-M", "MS 231", "MS 162" and "MSA 300 without battery and charger", a 3.5 (80) rating, a category, and a status such as "Available now", "In stock within 2–3 weeks" or "In-store only". Two cards show a discounted orange price "11.199,00 €" with struck-through "21.199,00 €" and "Save 50,00 € (14%)", the sock card shows a "Set Price" label, the "In stock within 2–3 weeks" and "In-store only" cards have a greyed-out cart button, and no card has a Compare checkbox._
+_Figure: Two variants of the product-card component in a grid layout on a Product Overview Page: one with content sizing set to "hug" and the other with content sizing set to "fill". Each card includes details such as "Offer", product names like "MS 261 C-M", ratings, product types, descriptions, availability statuses, and prices including VAT. Some cards also show additional information like "Save 50,00 € (14%)", "In stock within 2–3 weeks", "In-store only", "New", and "Set Price"._
 
 ### STIHL Website
 

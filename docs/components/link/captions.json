@@ -9,10 +9,20 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Link Default in dark mode on two backgrounds. On \"grey deep background\" a light-blue highlight link and a white neutral link are shown; on \"blue dark background\" only a single white link is shown."
   },
+  "211aba904111bca7cef628d325bdda7d7b8461601667a66a04e7634dc11864f9": {
+    "nodeId": "168:7255",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "The Link component in the STIHL Design System, showcasing the link-default variant in both light and dark themes. It displays various states (enabled, hover/pressed, focus, active) and icon positions (none, left, right) for both highlight and neutral styles, including flush alignment options. The layout is organized by theme (light and dark) and state, demonstrating how the link appears under different conditions."
+  },
   "2e7bb51094ab585d8c9aa6fa9a60da6fefd5bed88346ed224d8485bff37bb3b6": {
     "nodeId": "28633:2485",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two ghost medium buttons with the label \"Example of a button with two lines\" wrapped onto two lines. The left one has the chevron icon on the left and the right one has it on the right, in both cases vertically centered to the text."
+  },
+  "4508cdf79e40e7b83395308740880ef8b5025d4097b69f129a87ea9aa2b86d7a": {
+    "nodeId": "73908:5789",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "The flush alignment of link components in a UI design system, comparing default and flush-aligned states for both highlight and neutral variants. Each numbered callout points to a link component: 1 points to \"Link Default\" in the highlight variant without flush alignment, 2 points to \"Link Default Flush\" in the highlight variant with flush alignment, 3 points to \"Link Default\" in the neutral variant without flush alignment, and 4 points to \"Link Default Flush\" in the neutral variant with flush alignment. The measurements indicate a 4-pixel horizontal padding that is compensated by a -4-pixel offset when flush alignment is enabled, while the link height remains at 24 pixels."
   },
   "478686eb52041bc0ad7ddc3a52979f5943c354ed8f8b2fcf2486cfbd0ba4c107": {
     "nodeId": "28123:2592",
@@ -23,6 +33,16 @@
     "nodeId": "5131:1895",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Three highlight inline links \"Link Inline\" with the arrow out icon at decreasing sizes. Callout 1 marks Text M, callout 2 Text S and callout 3 Text XS, and the icon shrinks together with the font size."
+  },
+  "662d64ef97f341f8d4ff961e6db669edcb3ff5ad3c78460e7ab4d1078fbfc900": {
+    "nodeId": "5131:1971",
+    "model": "github-copilot/claude-sonnet-4.5",
+    "caption": "Two highlight inline links \"Link Inline\" with the arrow out icon, with dashed purple guides marking the gap between the end of the text and the icon. For the larger text (M) the gap is \"0.375em = 6px\" and for the smaller text (XS) it is \"0.375em = 4.5px\"."
+  },
+  "7b6e073ebba1fa67f3d28e8900146f5c329ae7fe4a128615534e92b663eda34a": {
+    "nodeId": "1943:12260",
+    "model": "github-copilot/claude-sonnet-4.5",
+    "caption": "Dark mode inline links in the sentence \"Lorem ipsum Link Inline sit amet.\" with white text on two backgrounds. On the grey deep background the link is the highlight variant in light blue with underline, on the blue dark background the link is the neutral variant in white with underline."
   },
   "7c579e555a226cfc7c82eb1eed60f0670b7be258edeab06725fd523eb096c983": {
     "nodeId": "1943:14895",
@@ -64,11 +84,6 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two columns of the same Lorem ipsum paragraph with highlight inline links in the enabled state at text M. In the left column only the single word \"consectetur\" is linked, in the right column the full sentence \"Lorem ipsum dolor sit amet consectetur.\" is linked, showing that inline links can be a single word or a sentence."
   },
-  "a924dc8ad7102e2d71e24bd8477d96cfc6715dbb3244c552ba0f66cdbf2135e4": {
-    "nodeId": "5131:1971",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "Two highlight inline links \"Link Inline\" with the arrow out icon, with dashed purple guides marking the gap between the end of the text and the icon. For the larger text (M) the gap is \"0.375em = 6px\" and for the smaller text (XS) it is \"0.375em = 4.5px\"."
-  },
   "aee4953cfcda99f9dcb42f12520fd93eee9dd6a3e430fa4338893384d28ef6f5": {
     "nodeId": "1943:15059",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -78,11 +93,6 @@
     "nodeId": "28633:2474",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two filled medium buttons on a dark fill, each with a numbered callout. Callout 1 marks a button without icon whose label is 18 characters (\"mmmmmmmmmmmmmmmmmm\"), the maximum without icon. Callout 2 marks a button with an icon on the right whose label is 16 characters (\"mmmmmmmmmmmmmmmm\"), the maximum with icon."
-  },
-  "c44a7930c4b4209afe36ec8f0aa687b81c985e5ac02ea3973e3fbff4cafbc1fe": {
-    "nodeId": "1943:12221",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "Light mode inline links in the sentence \"Lorem ipsum Link Inline sit amet.\" on three backgrounds. On the white background and on the grey ultra-light background (thin dark border) the link is the blue highlight variant, on the orange background the link is the neutral variant shown in dark text with an underline."
   },
   "c810e7c19f14f5bc0e28ac159efff060a2bd0611939406bfaa83228c3c51f84c": {
     "nodeId": "1943:12187",
@@ -104,6 +114,11 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two highlight inline links in the enabled state at text M. \"Link Inline\" is an external link with a trailing arrow-out-of-box icon (opens a dialogue, new tab or new window), and \"Anchor Link\" is an anchor link with a trailing downward arrow icon (jumps within the same tab/page)."
   },
+  "d1a6f07dd7e64f69405a123632f21069c75b5ec7ddf001fa57af5234ea512bcf": {
+    "nodeId": "1943:12221",
+    "model": "github-copilot/claude-sonnet-4.5",
+    "caption": "Light mode inline links in the sentence \"Lorem ipsum Link Inline sit amet.\" on three backgrounds. On the white background and on the grey ultra-light background (thin dark border) the link is the blue highlight variant, on the orange background the link is the neutral variant shown in dark text with an underline."
+  },
   "dc64c84a1ed98919de238923b9ecd19c88e15f1b1a82114df06462520252754a": {
     "nodeId": "1943:14904",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -118,15 +133,5 @@
     "nodeId": "1969:5385",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two highlight Link Default links side by side in the enabled state: one with the icon placed left of the label and one with the icon placed right of the label."
-  },
-  "ed53d16971d890b7d9a4a147981a8b1eaea26692e8ee6069339c9c2d72182511": {
-    "nodeId": "168:7255",
-    "model": "claude-code/claude-opus-5.5",
-    "caption": "State matrix of the Link Default component in light and dark mode, with the columns enabled, hover / pressed, focus and active and the rows highlight and neutral. Each cell has three links: no icon, icon left and icon right. Highlight links are blue and neutral links dark (light blue and white on the black dark-mode panel); hover / pressed adds a grey background, focus adds an outline frame around the link and active adds an underline. Both panels are labelled \"Link default: light\", also the dark one."
-  },
-  "fbf0eab8e030257d9955236ec2b12fdee05beb1a2f17e8ab35431ff443082cc0": {
-    "nodeId": "1943:12260",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "Dark mode inline links in the sentence \"Lorem ipsum Link Inline sit amet.\" with white text on two backgrounds. On the grey deep background the link is the highlight variant in light blue with underline, on the blue dark background the link is the neutral variant in white with underline."
   }
 }

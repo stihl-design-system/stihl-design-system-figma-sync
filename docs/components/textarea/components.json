@@ -13,7 +13,7 @@
         {"name":"ℹ️ info-button","id":"39606:20","type":"BOOLEAN"},
         {"name":"ℹ️ near limit info","id":"73570:16","type":"BOOLEAN"},
         {"name":"↕️ size","type":"VARIANT","options":["medium","small"]},
-        {"name":"❖ state","type":"VARIANT","options":["enabled","hover","focus","near limit","disabled","read-only","limit reached"]},
+        {"name":"❖ state","type":"VARIANT","options":["enabled","hover","focus","disabled","read-only","near limit","limit reached"]},
         {"name":"𐄂 invalid","type":"VARIANT","options":["false","true"]}
       ],
       "variants": [

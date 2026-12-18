@@ -99,11 +99,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Responsive behavior of a Selectable Card Group with checkboxes, shown with dashed purple outlines around the group and arrows between container widths. Under \"Horizontal Orientation\", four vertical cards sit side by side, then wrap into a two-by-two grid in a narrower container, then stack in one column in the narrowest container. Under \"Vertical Orientation\", four horizontal cards with the image on the left, the heading \"Charging and energy management in the STIHL AP system\" and the checkbox on the right are stacked in a wide container, keep that layout in a medium container with the heading wrapping to three lines, and switch to four stacked vertical cards in the narrowest container."
   },
-  "2f61bf34b5d2eb17360294934ec0b0caf3d69ebe152843afe13c094c0d98e569": {
-    "nodeId": "54990:20583",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "A STIHL website product overview page showing twelve Grid View product cards in three rows of four on a white page. Cards show chainsaws, hedge trimmers, ride-on lawn mowers and a pair of socks, some with battery logos (AK, AP, AI, ASI) and flags \"Offer\" or \"New\", names such as \"MS 261 C-M\", \"MS 231\", \"MS 162\" and \"MSA 300 without battery and charger\", a 3.5 (80) rating, a category, and a status such as \"Available now\", \"In stock within 2–3 weeks\" or \"In-store only\". Two cards show a discounted orange price \"11.199,00 €\" with struck-through \"21.199,00 €\" and \"Save 50,00 € (14%)\", the sock card shows a \"Set Price\" label, the \"In stock within 2–3 weeks\" and \"In-store only\" cards have a greyed-out cart button, and no card has a Compare checkbox."
-  },
   "3760c42c188a20ac197b267aa2834355597b9bf946d3b9272a1a935fa8361982": {
     "nodeId": "66439:55155",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -198,6 +193,11 @@
     "nodeId": "54990:21452",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Wireframe of Product Card height behavior in two sections. Under \"Grid View\", \"Card on its own (Hug)\" has its height measured \"Hug to content\", \"Card on its own (Fill)\" is taller with its height measured \"User Defined\" and a vertical \"Fill\" arrow marking the stretching space above the price, and \"Card placed alongside other cards i.e. in a grid\" shows four cards of equal height with \"Fill\" arrows in the inner content area. Under \"List View\", \"Card on its own (Hug)\" is measured \"Hug to content\", \"Card on its own (Fill)\" is measured \"User Defined\" with a \"Fill\" arrow in the content column, and \"Card placed alongside other cards i.e. grid\" shows two rows of two list cards with \"Fill\" arrows."
+  },
+  "58b07736c7bf9a3c547b9a71ecf84c3d11c77a24edc0c8a43223f015c3c62804": {
+    "nodeId": "54990:20583",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Two variants of the product-card component in a grid layout on a Product Overview Page: one with content sizing set to \"hug\" and the other with content sizing set to \"fill\". Each card includes details such as \"Offer\", product names like \"MS 261 C-M\", ratings, product types, descriptions, availability statuses, and prices including VAT. Some cards also show additional information like \"Save 50,00 € (14%)\", \"In stock within 2–3 weeks\", \"In-store only\", \"New\", and \"Set Price\"."
   },
   "5a97a4de1ccc9fc27bed88aaec78928231b9bed2e863283f28271a7073e5b35c": {
     "nodeId": "54990:21065",

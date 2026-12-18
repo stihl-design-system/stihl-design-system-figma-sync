@@ -9,11 +9,6 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Screenshot of the STIHL Service Communication Platform parts list for an MS 180 with an info toast \"Number copied to clipboard\" and a close button shown over the table, after the user copied a part number."
   },
-  "229de5ddde29180ed38d5894fcceff28ef537e5dd9c9b166f8ca4b7d962ee443": {
-    "nodeId": "12521:397",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "Don't example: a red error toast with error icon, the text \"Some required fields are left empty\" and a close button, used for important information. This is wrong because toasts disappear, lie above the content and cannot be reached by keyboard."
-  },
   "24e625fe573ce0b32f5a0f986c6a15c1b23b69f55391e6d05ee6a14ec20aa7e1": {
     "nodeId": "12517:315",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -23,6 +18,11 @@
     "nodeId": "40483:6391",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Examples of system and mandatory messages. On the right is a white Dialog with the heading \"Cookies help us improve your experience.\", the text \"By clicking “Accept all,” you agree to the use of cookies as described in our Cookie Policy.\" (with a link) and two buttons, a filled \"Accept all\" and an outlined \"Manage preferences\". On the left are a grey info Notification with a close button reading \"The system will be unavailable on Monday, October 20, from 2:00 PM to 4:00 PM.\", a green success Toast with a check icon and close button reading \"Settings have been saved.\", and a yellow warning Notification with a warning icon reading \"Recall notice: Product XY has been recalled. Please visit www.example.com for safety and return details.\""
+  },
+  "3724bb83b08903950155c805f1fa1d4cea7d587d37e6fc91f17e9b81415f49b8": {
+    "nodeId": "20741:2994",
+    "model": "github-copilot/claude-sonnet-4.5",
+    "caption": "A warning toast shown at the bottom of two browser windows. On the wide desktop window the toast is marked with the width \"max. 400px\"; on the narrow mobile window the toast is marked with a gap of \"min. 16px\" between the browser edge and the toast."
   },
   "3ebbb57b65d7a3895054dd8886b06aa5dcc06642e0c4af444364818de6762d77": {
     "nodeId": "12546:404",
@@ -53,6 +53,11 @@
     "nodeId": "8844:5356",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Do example: a filled \"Copy number\" button with a copy icon on the right, in hover / pressed state with a mouse cursor on it, followed by an arrow pointing to an info toast reading \"Number copied to clipboard\" with a close button. The toast appears as immediate feedback to the user's action."
+  },
+  "7de7ef18993dec3cbfb76797a9ace8ad5d5e43d823336cba3d24debd7083c1c1": {
+    "nodeId": "12521:397",
+    "model": "github-copilot/claude-sonnet-4.5",
+    "caption": "Don't example: a red error toast with error icon, the text \"Some required fields are left empty\" and a close button, used for important information. This is wrong because toasts disappear, lie above the content and cannot be reached by keyboard."
   },
   "8007c57e14428b05886e06979da24511b60cbcca9d86d518eaee1f1a7e10cf0b": {
     "nodeId": "40483:6405",
@@ -93,11 +98,6 @@
     "nodeId": "8844:5342",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Success toast with the text \"All files updated\" on a light green background with a green left edge. Callout 1 points at the optional icon (check mark) on the left, callout 2 at the content text, and callout 3 at the close icon (X) on the right."
-  },
-  "aa569aaf2cb5dcbfa8330e682b0c0ac6f2e73e2eebb5ef20529a5a733768eda2": {
-    "nodeId": "20741:2994",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "A warning toast shown at the bottom of two browser windows. On the wide desktop window the toast is marked with the width \"max. 400px\"; on the narrow mobile window the toast is marked with a gap of \"min. 16px\" between the browser edge and the toast."
   },
   "bd273163aa2751e9dee00cf50455eeedabc80c6a9b9c4e8ad39b9b9263af82ec": {
     "nodeId": "12517:288",
