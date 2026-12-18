@@ -16,10 +16,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 26711:8034
-figmaVersion: "2428776334520741914"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-03T13:51:48Z
-syncedAt: 2026-12-03T13:56:58.861Z
+figmaVersion: "2434351936498297397"
+figmaVersionLabel: DS-519 I Design I Web I Flush alignment standalone links
+figmaVersionCreatedAt: 2026-12-18T14:55:45Z
+syncedAt: 2026-12-18T15:30:45.218Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26711-8034
 ---
 
@@ -31,7 +31,7 @@ Use links when you want the users to navigate to another internal or external pa
 
 ![Link](link/link-168-7255.png)
 
-_Figure: State matrix of the Link Default component in light and dark mode, with the columns enabled, hover / pressed, focus and active and the rows highlight and neutral. Each cell has three links: no icon, icon left and icon right. Highlight links are blue and neutral links dark (light blue and white on the black dark-mode panel); hover / pressed adds a grey background, focus adds an outline frame around the link and active adds an underline. Both panels are labelled "Link default: light", also the dark one._
+_Figure: The Link component in the STIHL Design System, showcasing the link-default variant in both light and dark themes. It displays various states (enabled, hover/pressed, focus, active) and icon positions (none, left, right) for both highlight and neutral styles, including flush alignment options. The layout is organized by theme (light and dark) and state, demonstrating how the link appears under different conditions._
 
 ## Overview
 
@@ -79,6 +79,16 @@ Standalone link can be feature an icon to clarify an action and to highlight a l
 ![Icon](link/icon-1969-5385.png)
 
 _Figure: Two highlight Link Default links side by side in the enabled state: one with the icon placed left of the label and one with the icon placed right of the label._
+
+### Flush alignment
+
+Flush alignment allows the visible link content to align directly with surrounding content or container edges.
+
+When enabled, the 4 px horizontal padding is compensated for by a negative offset, while the link height of 24 px remains unchanged. This applies to both the **highlight (2)** and **neutral (4)** variants.
+
+![Flush alignment](link/flush-alignment-73908-5789.png)
+
+_Figure: The flush alignment of link components in a UI design system, comparing default and flush-aligned states for both highlight and neutral variants. Each numbered callout points to a link component: 1 points to "Link Default" in the highlight variant without flush alignment, 2 points to "Link Default Flush" in the highlight variant with flush alignment, 3 points to "Link Default" in the neutral variant without flush alignment, and 4 points to "Link Default Flush" in the neutral variant with flush alignment. The measurements indicate a 4-pixel horizontal padding that is compensated by a -4-pixel offset when flush alignment is enabled, while the link height remains at 24 pixels. Measurements in the figure: 4px, 24px._
 
 ## Content
 
