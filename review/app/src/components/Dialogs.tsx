@@ -107,6 +107,8 @@ interface DecisionDialogProps {
   isOpen: boolean;
   /** The decision the comment goes with */
   status: DecisionStatus;
+  /** The comment of a decision on this change that was withdrawn, to start from */
+  initialComment: string;
   onDecide: (comment: string) => void;
   onClose: () => void;
 }
@@ -115,6 +117,7 @@ interface DecisionDialogProps {
 export function DecisionDialog({
   isOpen,
   status,
+  initialComment,
   onDecide,
   onClose,
 }: DecisionDialogProps) {
@@ -122,9 +125,9 @@ export function DecisionDialog({
   const [comment, setComment] = useState('');
   useEffect(() => {
     if (isOpen) {
-      setComment('');
+      setComment(initialComment);
     }
-  }, [isOpen]);
+  }, [isOpen, initialComment]);
 
   return (
     <DSDialog

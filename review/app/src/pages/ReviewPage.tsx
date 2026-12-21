@@ -28,6 +28,7 @@ import { ignoresShortcuts } from '../lib/shortcuts.ts';
 import { useReviewer } from '../lib/reviewer.tsx';
 import { preload } from '../lib/useComparison.ts';
 import { usePageTitle } from '../lib/usePageTitle.ts';
+import { useStored } from '../lib/useStored.ts';
 import { navigate, useRoute } from '../router.ts';
 import styles from './ReviewPage.module.scss';
 
@@ -66,6 +67,15 @@ export function ReviewPage({
     kinds: [],
   });
   const { name: reviewer, withName } = useReviewer();
+  /**
+   * Comments of withdrawn decisions, by review and change. Undo removes the
+   * decision on the page; its comment stays on this device and is filled in
+   * when the change is rejected or accepted with a comment again.
+   */
+  const [withdrawn, setWithdrawn] = useStored<Record<string, string>>(
+    'review.withdrawnComments',
+    {}
+  );
   const [busy, setBusy] = useState(false);
   const [dialog, setDialog] = useState<OpenDialog>(null);
   /** The decision the comment dialog asks about; kept while it closes, so its wording does not flip */
@@ -329,7 +339,16 @@ export function ReviewPage({
     onAcceptWithComment: acceptWithComment,
     onReject: reject,
     onUndo: () =>
-      withName((name) => void decide([selected.id], null, '', name)),
+      withName(async (name) => {
+        const comment = decisions.get(selected.id)?.comment;
+        if ((await decide([selected.id], null, '', name)) && comment) {
+          setWithdrawn({ ...withdrawn, [`${id}/${selected.id}`]: comment });
+          queueDSToastMessage(
+            'Decision withdrawn. Its comment is kept and filled in when you reject or accept with a comment.',
+            { variant: 'info' }
+          );
+        }
+      }),
   };
   const sidebar = (
     <Sidebar
@@ -442,12 +461,24 @@ export function ReviewPage({
       <DecisionDialog
         isOpen={dialog === 'decision'}
         status={decisionStatus}
+        initialComment={(selected && withdrawn[`${id}/${selected.id}`]) ?? ''}
         onClose={() => setDialog(null)}
         onDecide={(comment) => {
           setDialog(null);
           if (selected) {
+            const key = `${id}/${selected.id}`;
             void decide([selected.id], decisionStatus, comment, reviewer).then(
-              (saved) => saved && advance()
+              (saved) => {
+                if (!saved) {
+                  return;
+                }
+                // The comment is part of a decision again, or was cleared on purpose
+                if (key in withdrawn) {
+                  const { [key]: _used, ...rest } = withdrawn;
+                  setWithdrawn(rest);
+                }
+                advance();
+              }
             );
           }
         }}
