@@ -21,10 +21,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 1591:2
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T16:01:28.789Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:31:48.785Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=1591-2
 ---
 

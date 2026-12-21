@@ -18,10 +18,10 @@ figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
 figmaNodeId: 5381:18
-figmaVersion: "2434362303471876145"
+figmaVersion: "2435470912915621856"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T16:00:27Z
-syncedAt: 2026-12-18T16:56:27.771Z
+figmaVersionCreatedAt: 2026-12-21T15:28:49Z
+syncedAt: 2026-12-21T15:41:11.029Z
 sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=5381-18
 ---
 
@@ -671,7 +671,7 @@ On **breakpoint s** and **m**, Utility Menus are not used. Instead:
 
 ![Login](navigation/login-6583-58194.png)
 
-_Figure: The login process in the STIHL Design System, showing the transition from the "Login" Action Item to the Avatar component in the Top Bar. Callout 1 points to the "Login" Action Item, which opens a Utility Menu (Callout 2) containing links to the Login / Create Account page (Callout 3). After logging in, the Action Item is replaced by the Avatar component (Callout 4), which, when clicked (Callout 5), opens another Utility Menu (Callout 6) displaying user information and profile links. The Top Bar is shown in the main grid variant for breakpoint l, with various Action Items and icons._
+_Figure: The login process in the STIHL Design System, showing the transition from the "Login" Action Item to the Avatar component after a successful login. The "Login" Action Item (1) opens a Utility Menu (2) with links to the Login / Create Account page (3). Once logged in, the Action Item is replaced by the Avatar component (4), which opens another Utility Menu (5) displaying user information and profile links (6). The top bar includes components such as Contact, Dealer support, and Cart, with variations in states and layouts depending on the user's login status. On smaller breakpoints, tapping the Action Item navigates directly to the respective pages without using Utility Menus._
 
 #### Language selector
 
@@ -1054,7 +1054,7 @@ The overall focus order follows a left-to-right and top-to-bottom pattern, depen
 
 ![Focus Order](navigation/focus-order-7456-44092.png)
 
-_Figure: A utility menu with various focusable elements in a specific order. The menu includes a link labeled "Konto verwalten" in a highlighted state with focus, followed by sections titled "iMOW Account" and "STIHL Account," each containing action items like "Rechtliche Unterlagen," "Cookies verwalten," "Sicherheit & Passwort," "Nutzungsbedingungen," and "STIHL Fachhandel," all in a focused state. There is also a button labeled "Sign out" in a ghost variant and focused state. The numbered callouts point to specific elements: 1a points to the link "Konto verwalten," 1b points to the profile icon labeled "MM," and 2a through 2e point to the action items under both account sections..._
+_Figure: A Utility Menu with various components in focus states, including a link-default labeled "Konto verwalten" in a highlighted, focused state, and several action-items labeled "Rechtliche Unterlagen," "Cookies verwalten," "Sicherheit & Passwort," "Nutzungsbedingungen," and "STIHL Fachhandel," all in a focused state and arranged vertically. The menu includes group titles for "iMOW Account" and "STIHL Account," and a button labeled "Sign out" in a ghost variant and focused state. The numbered callouts point to specific elements: 1a points to the link-default labeled "Konto verwalten," 1b points to the profile icon labeled "MM," and callouts 2a through 2e point to each action-item in sequence._
 
 ### Keyboard Navigation
 
@@ -1113,7 +1113,7 @@ Content structure:
 
 ![Account and Settings](navigation/account-and-settings-7407-38626.png)
 
-_Figure: A utility menu for managing user accounts, aligned to the right and in a collapsed state. It includes various action items with icons, group labels, and a sign-out button at the bottom. Numbered callouts point to specific elements: 1 highlights the user's name "Max Mustermann" and the "Konto verwalten" link, 2 points to the "iMOW Account" group title, 3 indicates the "Rechtliche Unterlagen" action item, 4 shows the "App-Version: 1.80.2" text, and 5 points to the "Sign out" button. The top bar includes components like the logo, search bar, and other action items such as "Contact," "Wishlist," "Cart," and "STIHL World._
+_Figure: A utility menu for managing user accounts, with a top-bar containing a logo and several action items including Contact, Wishlist, Cart, and STIHL World. The utility menu is aligned to the right and includes a custom component for account management, organized with group labels and action items with icons. Numbered callouts point to specific elements: 1 highlights the user's name "Max Mustermann" and the "Konto verwalten" link, 2 points to the "iMOW Account" group title, 3 indicates action items like "Rechtliche Unterlagen" and "Cookies verwalten", 4 shows the app version "App-Version: 1.80.2", and 5 points to the "Sign out" button at the bottom..._
 
 ### Language Selector
 
@@ -1730,7 +1730,7 @@ The overall focus order follows a top-to-bottom pattern.
 
 ![Focus Order](navigation/focus-order-7446-41809.png)
 
-_Figure: Dropdown menu popover with seven entries, each outlined with a focus frame and labelled by a numbered callout in focus order from top to bottom: 1 "STIHL sustainability strategy", 2 "Education and people", 3 "Economic sustainability", 4 "Social engagement", 5 "Climate strategy", 6 "Environmental protection", 7 "STIHL and the rainforest"._
+_Figure: A popover with a white background and no arrow, featuring a list of seven items with numbered callouts on the left side. Each numbered callout points to a specific item in the list: 1 points to "STIHL sustainability strategy," 2 points to "Education and people," 3 points to "Economic sustainability," 4 points to "Social engagement," 5 points to "Climate strategy," 6 points to "Environmental protection," and 7 points to "STIHL and the rainforest." The focus order follows a top-to-bottom pattern, meaning when the dropdown menu is opened using the keyboard, the focus starts from the first item and moves sequentially down to the last item._
 
 ### Keyboard Navigation
 
@@ -1743,7 +1743,7 @@ Users can navigate through focusable elements in the Dropdown Menu using the key
 
 ![Keyboard Navigation](navigation/keyboard-navigation-7446-41855.png)
 
-_Figure: Four keyboard interaction diagrams. "Move to next focusable element" with the key Tab: focus moves from "STIHL sustainability strategy" to "Education and people" in a dropdown menu. "Move to previous focusable element" with Tab + Shift: focus moves back from "Education and people" to "STIHL sustainability strategy". "Open Utility Menu with" Space or Enter: with focus on the nav bar item "Products", an arrow points to the menu area that opens below it. "Close Utility Menu with" Esc: with the "Products" menu open and "Sawing and cutting" focused in the list ("Mowing and planting", "Cleaning and clearing", "Garden size", "Offers and promotions", "Merchandise", "All products"), an arrow points to a close (x) symbol._
+_Figure: Keyboard navigation within a dropdown menu using the STIHL Design System. It shows a dropdown\_menu\_container with a popover displaying various focusable elements such as "STIHL sustainability strategy" and its sub-items. The top-bar includes a nav-bar with options like "Products," "Accessories," and "Professionals," and icons for "Search Site," "Contact," "Dealer," "Wishlist," "Cart," "STIHL World," and "Login." The figure demonstrates how users can navigate through these elements using "Tab" to move forward, "Shift + Tab" to move backward, "Space" or "Enter" to open the dropdown menu, and "Esc" to close it._
 
 ## Dropdown Menu: Examples
 
@@ -2580,7 +2580,7 @@ _Figure: Don't example: a sidebar section where the group title "Fleet Managemen
 
 ![Dropdown / Utility menu](navigation/dropdown-utility-menu-7376-45148.png)
 
-_Figure: A dropdown utility menu with various components and variants. The menu includes action items such as Contact, Wishlist, Cart, and STIHL World, along with a utility menu aligned to the right. The dropdown menu features a Group Title variant to organize content into sections like iMOW Account and STIHL Account, and a Text variant to show the app version 1.80.2. Numbered callouts 1 and 2 point to the sections iMOW Account and the app version information, respectively._
+_Figure: A dropdown utility menu with various action items and text variants. The menu includes a group title variant labeled "iMOW Account" and "STIHL Account" to organize content, along with a text variant showing the app version "1.80.2." Numbered callout 1 points to the group titles "iMOW Account" and "STIHL Account," while callout 2 points to the text variant indicating the app version. The layout features vertical and horizontal stacking of action items, with icons and labels such as "Contact," "Wishlist," "Cart," and "STIHL World." The menu also includes dividers to separate different sections and an anchor element in a hover state._
 
 ### Sidebar
 

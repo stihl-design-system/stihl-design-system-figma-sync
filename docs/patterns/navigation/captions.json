@@ -54,11 +54,6 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two mobile screens of the Service Communication tool, closed and open. The closed screen shows the top-bar with logo and platform name, a \"Search Site\" field and a \"Menu\" button, then breadcrumb, the title \"MS 180\", \"Add to bookmarks\", \"Download as PDF\", a search field, a \"System choice\" / \"A - Z\" toggle and cards. The open screen shows a side menu with a close icon, the entries Catalogue, Bar & Chain Finders, Utilities and Support News with chevrons, and below a divider Picklist, Bookmarks and Help, while the page behind is dimmed."
   },
-  "11e36a10998d50c0e721e7fa3433cea455dd21ae9c220a965cd9a8135f715eaf": {
-    "nodeId": "7407:38626",
-    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-    "caption": "A utility menu for managing user accounts, aligned to the right and in a collapsed state. It includes various action items with icons, group labels, and a sign-out button at the bottom. Numbered callouts point to specific elements: 1 highlights the user's name \"Max Mustermann\" and the \"Konto verwalten\" link, 2 points to the \"iMOW Account\" group title, 3 indicates the \"Rechtliche Unterlagen\" action item, 4 shows the \"App-Version: 1.80.2\" text, and 5 points to the \"Sign out\" button. The top bar includes components like the logo, search bar, and other action items such as \"Contact,\" \"Wishlist,\" \"Cart,\" and \"STIHL World."
-  },
   "1206f26f3d6803c73d1cb7cc91b2e0baa3d434ecf3eb2ddd0727a2ae06bc4b01": {
     "nodeId": "6583:60085",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -194,6 +189,11 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Layout with a Nav Bar (Products, Accessories, Professionals, Advice, Support) between the Top Bar and the expandable Sidebar. Markers A (Top Bar), B (Nav Bar), C (sidebar items) and an optional dashed D (filtered list items) map to the \"Example IA\" tree: Level 1: Service Homepage, Level 2: Page, Level 3: Sub-Page, Level 4: Filtered Views or In-Page Sections (Optional). A second layout shows the breadcrumb \"Home / Products / Fleet Management: Equipment\" with arrows to the Top Bar, the Nav Bar item, the optional section header and the active sidebar item."
   },
+  "396d772848a965c87be57f7ff4b5785e61715385aa03aa88ef94e28fe6ca5504": {
+    "nodeId": "7446:41809",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A popover with a white background and no arrow, featuring a list of seven items with numbered callouts on the left side. Each numbered callout points to a specific item in the list: 1 points to \"STIHL sustainability strategy,\" 2 points to \"Education and people,\" 3 points to \"Economic sustainability,\" 4 points to \"Social engagement,\" 5 points to \"Climate strategy,\" 6 points to \"Environmental protection,\" and 7 points to \"STIHL and the rainforest.\" The focus order follows a top-to-bottom pattern, meaning when the dropdown menu is opened using the keyboard, the focus starts from the first item and moves sequentially down to the last item."
+  },
   "3c61012197fd953db1c2325671e57cc013e2c5e972b246a101595857a71534b9": {
     "nodeId": "6583:60167",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -223,6 +223,11 @@
     "nodeId": "6576:39360",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Brand Area elements on a light background. Callout 1 points at the orange STIHL logo alone; the second group shows the logo with a brand add-on in three variants: 2a \"This is a Platform name\" as a single-line title, 2b \"Official importer\" with the second line \"Company name goes here\" as a double-line title, and 2c a dashed purple \"Placeholder\" instance for an additional logo."
+  },
+  "4433b4eadc2f5de3dd87403be06edac159a1f365213f51352416325ae4a99139": {
+    "nodeId": "7456:44092",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A Utility Menu with various components in focus states, including a link-default labeled \"Konto verwalten\" in a highlighted, focused state, and several action-items labeled \"Rechtliche Unterlagen,\" \"Cookies verwalten,\" \"Sicherheit & Passwort,\" \"Nutzungsbedingungen,\" and \"STIHL Fachhandel,\" all in a focused state and arranged vertically. The menu includes group titles for \"iMOW Account\" and \"STIHL Account,\" and a button labeled \"Sign out\" in a ghost variant and focused state. The numbered callouts point to specific elements: 1a points to the link-default labeled \"Konto verwalten,\" 1b points to the profile icon labeled \"MM,\" and callouts 2a through 2e point to each action-item in sequence."
   },
   "45d0362416f4dc6844c6b5c6ffaae1b9661abe6e0f245ee679b284bfde66907d": {
     "nodeId": "7434:45618",
@@ -424,6 +429,11 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Open mega menu with a left column of action items and a right column titled \"Sawing and cutting\" listing its subcategories. Callout 1 magnifies the chevron on the active item \"Sawing and cutting\", which leads to a deeper menu level, and callout 2 magnifies \"All products\", which has no chevron and is a direct page link without submenu; Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions and Merchandise also carry chevrons."
   },
+  "8573fa7aca3ed90a298b5d05c3cd9b034770315b53df56c3c41d31f62c67ce52": {
+    "nodeId": "6583:58194",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "The login process in the STIHL Design System, showing the transition from the \"Login\" Action Item to the Avatar component after a successful login. The \"Login\" Action Item (1) opens a Utility Menu (2) with links to the Login / Create Account page (3). Once logged in, the Action Item is replaced by the Avatar component (4), which opens another Utility Menu (5) displaying user information and profile links (6). The top bar includes components such as Contact, Dealer support, and Cart, with variations in states and layouts depending on the user's login status. On smaller breakpoints, tapping the Action Item navigates directly to the respective pages without using Utility Menus."
+  },
   "85c50dedfbdc8b3da640906660f62ef711eb52ec179530d6638f7c0610288df0": {
     "nodeId": "7389:36869",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -484,11 +494,6 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Open mega menu with focus outlines drawn around every focusable element and numbered markers giving the focus order: 1a is the active Sawing and cutting item, 3a to 3f are the remaining third-level items in order (Mowing and planting, Cleaning and clearing, Garden size, Offers and promotions, Merchandise, All products), 2a to 2f are the fourth-level links under the \"Sawing and cutting\" title (Chainsaws and Power Saws, Pole Saws, Hedge Trimmers and Cutters, Combination and Multi-Tool Systems, Pruners, Garden Shears, Loppers, and Branch Saws, Axes, Hatchets, Hammers, and Forestry Tools), and callout 3 marks the image placeholder on the right; the header behind is blurred."
   },
-  "96294d0da62a1825a88448ebc4f6f72ad4800b7e7353782312e8d01654739857": {
-    "nodeId": "7376:45148",
-    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-    "caption": "A dropdown utility menu with various components and variants. The menu includes action items such as Contact, Wishlist, Cart, and STIHL World, along with a utility menu aligned to the right. The dropdown menu features a Group Title variant to organize content into sections like iMOW Account and STIHL Account, and a Text variant to show the app version 1.80.2. Numbered callouts 1 and 2 point to the sections iMOW Account and the app version information, respectively."
-  },
   "988244c1a904e4f3c562e15f4cacc8c62d5cd8538bf9c1b9d33f777c4cbc021f": {
     "nodeId": "7391:43896",
     "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
@@ -539,15 +544,15 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Desktop header of STIHL Corporate with a top bar (logo, \"corporate\", \"Search Site\" field, \"Contact\" and an open \"English\" button) and a nav bar with \"About STIHL\", \"Sustainability\" (open), \"Careers\", \"STIHL Journal\" and \"Press\". Two popovers are open: a dropdown menu under \"Sustainability\" (\"STIHL sustainability strategy\", \"Education and people\", \"Economic sustainability\", \"Social engagement\", \"Climate strategy\", \"Environmental protection\", \"STIHL and the rainforest\"), and the Utility Menu under \"English\" with a \"Search Language\" field, the group \"Global Sites\" (\"Global / English\", \"Global / Español\", \"Global / Français\", \"Global / Portugals\") and the group \"Local Sites\" with \"Deutschland / Deutsch\" selected and \"Argentina / Español\"."
   },
-  "a1cdde993822b21f92480a79dda02a47e62c33a905fdaf683345d46a118d8fd6": {
-    "nodeId": "7456:44092",
-    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-    "caption": "A utility menu with various focusable elements in a specific order. The menu includes a link labeled \"Konto verwalten\" in a highlighted state with focus, followed by sections titled \"iMOW Account\" and \"STIHL Account,\" each containing action items like \"Rechtliche Unterlagen,\" \"Cookies verwalten,\" \"Sicherheit & Passwort,\" \"Nutzungsbedingungen,\" and \"STIHL Fachhandel,\" all in a focused state. There is also a button labeled \"Sign out\" in a ghost variant and focused state. The numbered callouts point to specific elements: 1a points to the link \"Konto verwalten,\" 1b points to the profile icon labeled \"MM,\" and 2a through 2e point to the action items under both account sections..."
-  },
   "a41baf7efda51ee4df6bf0f8bb9fe5073ce770f12293cad96b01ec895f3623e1": {
     "nodeId": "7401:42093",
     "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
     "caption": "The navigation patterns for the STIHL Design System, including the top bar, navigation bar, and mega menu items, adapted for mobile screens. On mobile, the mega menu uses a drilldown pattern showing one level at a time for a touch-friendly experience, while utility menu items open as dialogs or redirect to full pages. The components include a top bar with buttons for Cart, Login, and Menu, a search field labeled Search Site, and a mobile menu with items such as Products, Accessories, Professionals, Advice, and Support. The drilldown navigation shows subcategories like Sawing and cutting, Mowing and planting, and Cleaning and clearing under Products..."
+  },
+  "a4fae2a266e669775c1c153c1ab937b6fd8968c4d8fc4953baa32975a285d04c": {
+    "nodeId": "7376:45148",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A dropdown utility menu with various action items and text variants. The menu includes a group title variant labeled \"iMOW Account\" and \"STIHL Account\" to organize content, along with a text variant showing the app version \"1.80.2.\" Numbered callout 1 points to the group titles \"iMOW Account\" and \"STIHL Account,\" while callout 2 points to the text variant indicating the app version. The layout features vertical and horizontal stacking of action items, with icons and labels such as \"Contact,\" \"Wishlist,\" \"Cart,\" and \"STIHL World.\" The menu also includes dividers to separate different sections and an anchor element in a hover state."
   },
   "a56a4e7cadae3e06cca7ad8412f014159bf058a35d5de126b5b7d11c5b78b1d7": {
     "nodeId": "7408:38680",
@@ -608,11 +613,6 @@
     "nodeId": "7408:38652",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Two mobile menu drawers side by side, each with a close button at the top right. Callout 1 points at the Drilldown variant on the left, which lists bold \"Button nav\" items with right chevrons, a divider and three icon \"Label\" action items. Callout 2 points at the List variant on the right, which shows \"Group Title\" sections, an active \"Label\", an expanded \"Accordion\" (badge \"123\") with nested \"Label\" items and bold \"Label\" items separated by a divider."
-  },
-  "b0cf3d303bdd1585f478247e39a1c3dc21a18f73168d77b75c536755e52cf804": {
-    "nodeId": "7446:41855",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Four keyboard interaction diagrams. \"Move to next focusable element\" with the key Tab: focus moves from \"STIHL sustainability strategy\" to \"Education and people\" in a dropdown menu. \"Move to previous focusable element\" with Tab + Shift: focus moves back from \"Education and people\" to \"STIHL sustainability strategy\". \"Open Utility Menu with\" Space or Enter: with focus on the nav bar item \"Products\", an arrow points to the menu area that opens below it. \"Close Utility Menu with\" Esc: with the \"Products\" menu open and \"Sawing and cutting\" focused in the list (\"Mowing and planting\", \"Cleaning and clearing\", \"Garden size\", \"Offers and promotions\", \"Merchandise\", \"All products\"), an arrow points to a close (x) symbol."
   },
   "b0e297f312359b25eb48fc046a96fb5bc5ba68e15acc652c8cdc93038b0f1e3f": {
     "nodeId": "7362:33347",
@@ -784,6 +784,11 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Top Bar with the focus order marked by blue callouts: 1 is the \"Skip to content\" Skip Link at the top left, 2 the logo, 3 the \"Search Site\" input, and 4a to 4f the Secondary Area items Contact, Dealer, Wishlist, Cart (badge 3), STIHL World and Login, each shown with a focus outline from left to right."
   },
+  "db555b549d8fb4271855b6a949ec1c8c88e04566768ff1e560049cd7a52816b3": {
+    "nodeId": "7407:38626",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A utility menu for managing user accounts, with a top-bar containing a logo and several action items including Contact, Wishlist, Cart, and STIHL World. The utility menu is aligned to the right and includes a custom component for account management, organized with group labels and action items with icons. Numbered callouts point to specific elements: 1 highlights the user's name \"Max Mustermann\" and the \"Konto verwalten\" link, 2 points to the \"iMOW Account\" group title, 3 indicates action items like \"Rechtliche Unterlagen\" and \"Cookies verwalten\", 4 shows the app version \"App-Version: 1.80.2\", and 5 points to the \"Sign out\" button at the bottom..."
+  },
   "dd001607a74ee6bb1c7db7b41b2e08f6d516608149df3f8df495d1e941a6f74f": {
     "nodeId": "7376:45154",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -824,10 +829,10 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Five keyboard interaction examples, each with a key label above a menu: \"Tab\" (\"Move to next focusable element:\") moves focus from Sawing and cutting to Mowing and planting; \"Tab\" + \"Shift\" (\"Move to previous focusable element:\") moves focus back from Mowing and planting to Sawing and cutting; \"Arrow left\" or \"Arrow right\" and \"Arrow down\" or \"Arrow up\" (\"Switch between levels + items:\") move focus between the left column and the right column (to Chainsaws and Power Saws) and between items; \"Enter\" (\"Open Utility Menu with:\") moves focus from the Products nav item into the dashed menu area; \"Esc\" (\"Close Utility Menu with:\") closes the open menu, with an arrow pointing out of the menu to a close mark."
   },
-  "e54451319b4c487b79cace38370cceaa61b33b232bde3e5a520f40d2ddc39083": {
-    "nodeId": "6583:58194",
+  "e61a4a6eca9045862ed67f92d531cfc81ae7afbfb86891dbc88653188dcc940b": {
+    "nodeId": "7446:41855",
     "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-    "caption": "The login process in the STIHL Design System, showing the transition from the \"Login\" Action Item to the Avatar component in the Top Bar. Callout 1 points to the \"Login\" Action Item, which opens a Utility Menu (Callout 2) containing links to the Login / Create Account page (Callout 3). After logging in, the Action Item is replaced by the Avatar component (Callout 4), which, when clicked (Callout 5), opens another Utility Menu (Callout 6) displaying user information and profile links. The Top Bar is shown in the main grid variant for breakpoint l, with various Action Items and icons."
+    "caption": "Keyboard navigation within a dropdown menu using the STIHL Design System. It shows a dropdown_menu_container with a popover displaying various focusable elements such as \"STIHL sustainability strategy\" and its sub-items. The top-bar includes a nav-bar with options like \"Products,\" \"Accessories,\" and \"Professionals,\" and icons for \"Search Site,\" \"Contact,\" \"Dealer,\" \"Wishlist,\" \"Cart,\" \"STIHL World,\" and \"Login.\" The figure demonstrates how users can navigate through these elements using \"Tab\" to move forward, \"Shift + Tab\" to move backward, \"Space\" or \"Enter\" to open the dropdown menu, and \"Esc\" to close it."
   },
   "e64d550e91ac9290611a9394ca572c101e419c5d0ecce81754aed9cee48cb401": {
     "nodeId": "6885:69223",
@@ -878,11 +883,6 @@
     "nodeId": "6838:61101",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Mobile checkout page with a reduced top-bar that contains only the STIHL logo and a lock icon with the text \"Sicherer Checkout-Prozess\". Below it the page shows the link \"Zurück zum Warenkorb\", the heading \"BESTELLPROZESS\", a stepper with the steps 1 to 5, the heading \"LIEFEROPTIONEN\", the subheading \"VERSANDFÄHIGE ARTIKEL\" and a product image of a trimmer."
-  },
-  "f3dd142dbd3241ac86837149ab6d70d67e84c2e017b1bf4979b2ec3e346c68e3": {
-    "nodeId": "7446:41809",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Dropdown menu popover with seven entries, each outlined with a focus frame and labelled by a numbered callout in focus order from top to bottom: 1 \"STIHL sustainability strategy\", 2 \"Education and people\", 3 \"Economic sustainability\", 4 \"Social engagement\", 5 \"Climate strategy\", 6 \"Environmental protection\", 7 \"STIHL and the rainforest\"."
   },
   "f51199ff5d88e529c1ebeb4f714b739019e560daa3bb8247f2fadf1c5f224fa6": {
     "nodeId": "13470:37471",

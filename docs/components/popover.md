@@ -13,10 +13,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 35223:10505
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T16:03:24.205Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:33:41.213Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=35223-10505
 ---
 
@@ -273,7 +273,7 @@ _Figure: Don't example: a mobile screen where a language selector button labelle
 
 ![Mobile](popover/mobile-37972-2561.png)
 
-_Figure: Do example: on mobile the same language content opens in a centered dialog over a dimmed grey background. The dialog has the heading "Language" with a close button, a search field with the placeholder "Input", a "Global Sites" group (Global / English, Global / Español, Global / Français, Global / Portugals) and a "Local Sites" group with "Deutschland / Deutsch" highlighted as active and "Argentina / Español"._
+_Figure: A mobile dialog component for language selection. It includes a header with a heading labeled "Language" and a close button, a search input labeled "Input", a horizontal divider, and two groups of action items labeled "Global Sites" and "Local Sites". The action item "Deutschland / Deutsch" is in the active state, while others like "Global / English", "Global / Español", "Global / Français", "Global / Portugals", and "Argentina / Español" are in the enabled state. This example is marked as a "Do" because it demonstrates the recommended practice of using a centered dialog on mobile to ensure clarity, readability, and improved discoverability._
 
 ## Accessiblity
 

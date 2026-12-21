@@ -9,11 +9,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Three truncated breadcrumbs, each \"Home / ... / Previous level / Current\", stacked vertically. The first shows the truncation button in its default state, callout 1 marks the second where the \"...\" button has a grey background and a hand cursor (hover), and callout 2 marks the third where the button has a dark rectangular outline (focus)."
   },
-  "28358276403e51d3681afb3207adf68f3314eceab073ef086a21c3119a9c8b17": {
-    "nodeId": "23532:310",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Two breadcrumbs. The upper one for levels 2 to 4 shows all four levels, \"Home / Level 2 / Previous level / Current\". The lower one for level 5 and above shows only the first and last two levels, \"Home / ... / Previous level / Current\", with a truncation button \"...\" in place of the hidden levels."
-  },
   "310a782ad561c78f9003d2cf467af1860bcc2dd321136685383aebeab8f55dfd": {
     "nodeId": "23527:3887",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -29,20 +24,25 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Breadcrumb in a shallow navigation structure on a STIHL Service Communication page with a search field and the menu items \"Catalogue\", \"Bar & Chain Finders\" and \"Utilities\". The breadcrumb reads \"Home / Saw chain finder / Search results\", with \"Search results\" underlined as the current page, and sits above the heading \"Search for “MS 180” (34)\", tabs for \"Product variants\", \"Parts\", \"Documents\" and \"Support news\", a \"Sort by: Variant\" dropdown and cards titled \"Model plate MS 180\"."
   },
-  "9843ebac9cd5036d084b92c876f3b95cc498a9969d89d2a49038ba10ca5597da": {
-    "nodeId": "23527:3837",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Two breadcrumbs inside a dashed purple outline. With \"expanded: true\" all levels are shown: \"Home / Level 2 / Level 3 / Level 4 / Level 5 / Level 6 / Previous level / Current\". With \"expanded: false\" the middle levels are replaced by a truncation button \"...\", giving \"Home / ... / Previous level / Current\"; in both, \"Current\" is underlined as the active page."
+  "788b25d4f9d0a85145df560b4f67bf29613b91cdf7b44979119a9228f5bfbdc6": {
+    "nodeId": "23711:3749",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Two variants of the breadcrumb component in the STIHL Design System. The first example shows a breadcrumb with more than five levels, indicating that some levels are collapsed and represented by \"...\", while the second example shows a breadcrumb with four levels fully expanded. The text specifies that the ideal initial state of the breadcrumb navigation should not exceed two lines, allowing up to three lines but avoiding four lines to maintain usability on small devices. The components include labels such as \"Suche\", \"Warenkorb\", \"Menü\", \"Startseite\", and various navigation levels like \"Gartenpflege\", \"Rasenpflege\", \"STIHL Technologie\", \"STIHL Akku-Technologie\", and \"STIHL Akku AP-System\"."
+  },
+  "9032dba7f0b991b3ae63530d566edfe110008d149ef1f5096e01e3cab9b10da0": {
+    "nodeId": "23527:3856",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Two variants of the breadcrumb component, illustrating different states of the breadcrumb navigation. The first breadcrumb shows a truncated list with a truncation button, while the second breadcrumb shows an expanded list of all levels. Callout 1 points to a standalone link labeled \"Home,\" callout 2 points to the truncation button labeled \"...,\" callout 3 points to the divider symbol \"/,\" and callout 4 points to the active standalone link labeled \"Current.\" The breadcrumb includes levels labeled \"Level 2,\" \"Level 3,\" \"Level 4,\" \"Level 5,\" and \"Level 6,\" along with \"Previous level\" and \"Current."
+  },
+  "92f22178cd9382d16ddcd7c2e5be4bb3aded36b38b41ba03aff22faf4bb24409": {
+    "nodeId": "23532:310",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Two breadcrumb components. The first breadcrumb is at level 2, showing \"Home\", \"Level 2\", \"Previous level\", and \"Current\". The second breadcrumb is at level 5 and above, showing \"Home\", an ellipsis, \"Previous level\", and \"Current\". The text describes how many levels of links are shown based on the depth of the navigation hierarchy."
   },
   "a9d5a306ae8e5b207334301735c85f0d41e8967b3546becde042f21bd1140050": {
     "nodeId": "23532:445",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Breadcrumb with four items separated by slashes: \"Home\", \"About STIHL\", \"International production and distribution\" and \"STIHL in Brazil\". The first link is \"Home\" and the last item, \"STIHL in Brazil\", is underlined as the current page. The long label \"International production and distribution\" is a full page title, which makes the breadcrumb hard to comprehend."
-  },
-  "af356f79bf1f22782162ec35d96f2ddb9485c4de93cd18ea371eb9075532efc4": {
-    "nodeId": "23527:3856",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Two breadcrumbs with numbered callouts. The upper one is truncated, \"Home / ... / Previous level / Current\", with 1 at \"Home\" (standalone link), 2 at the truncation button \"...\", 3 at the divider symbol \"/\" before \"Current\" and 4 at the active standalone link \"Current\". The lower one is fully expanded, \"Home / Level 2 / Level 3 / Level 4 / Level 5 / Level 6 / Previous level / Current\", with 1 at \"Home\", 3 at a divider symbol and 4 at \"Current\"."
   },
   "bcefafe042cdc173a6205c2479b4a4e9b058540e835c82ce38e6111016497a56": {
     "nodeId": "24995:651",
@@ -64,10 +64,10 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Do: a browser window mockup with a breadcrumb of three placeholder links separated by slashes, aligned to the left edge in the top left corner below the browser bar and above the grey content block. A dashed vertical guide runs along the left edge shared by the breadcrumb and the content, showing that the breadcrumb is left aligned."
   },
-  "eba65bdb9cc3b8c3ee45a7decfed19d7776f1fe82e1c33d2f5d0306b20656ad2": {
-    "nodeId": "23711:3749",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Two mobile STIHL page headers with logo, Suche, Warenkorb and Menü, each showing a breadcrumb wrapped over multiple lines. Left, \"Example with >5 levels\": \"Startseite / ... / Gartenpflege /\" on the first line and \"Rasenpflege\" underlined on the second. Right, \"Example with 4 levels\": \"Startseite / STIHL Technologie /\" then \"STIHL Akku-Technologie /\" then \"STIHL Akku AP-System\" underlined on a third line."
+  "ece3b947b9ebcee989da298ea47df45db4537d4614d9a0c784f2a05e083bb1fa": {
+    "nodeId": "23527:3837",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A breadcrumb component with two states: expanded and collapsed. In the expanded state, all navigation levels from \"Home\" to \"Current\" are visible. In the collapsed state, intermediate levels are hidden behind a truncation-button labeled with an ellipsis (...), showing only \"Home\", \"Previous level\", and \"Current\". The \"home\" link and the \"current-page\" link are always visible, with \"current-page\" being in an active state. The breadcrumb is designed to provide orientation within a website or application, with the first and last two links always visible."
   },
   "ed1853ce4952db7b70523b7ed5a3c61eb1ae2136061b9c8af40e16bf72621fad": {
     "nodeId": "23532:364",

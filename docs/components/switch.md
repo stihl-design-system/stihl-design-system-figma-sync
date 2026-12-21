@@ -13,10 +13,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 513:2
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T16:05:36.477Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:35:39.895Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=513-2
 ---
 
@@ -189,7 +189,7 @@ Consider asking for confirmation by the user, for bigger tasks that might be har
 
 ![Add a dialog for bigger changes](switch/add-a-dialog-for-bigger-changes-1430-4337.png)
 
-_Figure: Do example: a desktop dialog with the title "Change settings", a close button (X) at the top right, the text "The setting changes you made require a restart of the app. Do you want to proceed?" and a dark primary button "Restart now" at the bottom left. For bigger changes that are hard to undo, ask the user for confirmation in a dialog._
+_Figure: A dialog component for desktop view, designed to confirm bigger changes that require user action. The dialog has a title "Change settings" and a message stating "The setting changes you made require a restart of the app. Do you want to proceed?" with a button labeled "Restart now." This example is marked as a "Do" example, indicating it is a correct approach for confirming significant changes that might be hard to undo._
 
 ### Other common use cases
 

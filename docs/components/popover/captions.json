@@ -19,11 +19,6 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Don't example: a white popover with a \"Placeholder\" content area is anchored to the underlined link \"Quisque eget\" inside body copy under the heading \"HEADLINE\", with a pointer cursor on the link. A popover must not be triggered by a link or other non-interactive text, which is inaccessible to keyboard and screen reader users."
   },
-  "0ccd85e9f3d2c1bf9419567a2bb93995a10ed80f9a15da2aacf3b7a7272c2545": {
-    "nodeId": "37972:2561",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "Do example: on mobile the same language content opens in a centered dialog over a dimmed grey background. The dialog has the heading \"Language\" with a close button, a search field with the placeholder \"Input\", a \"Global Sites\" group (Global / English, Global / Español, Global / Français, Global / Portugals) and a \"Local Sites\" group with \"Deutschland / Deutsch\" highlighted as active and \"Argentina / Español\"."
-  },
   "0d2fd40758f3633bca3d2caf0aac88141661c6adcf2f1210143e52068dfc6389": {
     "nodeId": "37363:2614",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -63,6 +58,11 @@
     "nodeId": "37096:1981",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Two popovers with the 6px gap highlighted: on the left a popover with an arrow above its small info icon button, on the right a popover without an arrow below a tooltip-like \"Label\" element. In both cases the \"6px\" marker spans the distance between the popover and the triggering element."
+  },
+  "8010b0b085ddbc78154715921aa832f4201624f6e58ce40fb9ac655272025543": {
+    "nodeId": "37972:2561",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A mobile dialog component for language selection. It includes a header with a heading labeled \"Language\" and a close button, a search input labeled \"Input\", a horizontal divider, and two groups of action items labeled \"Global Sites\" and \"Local Sites\". The action item \"Deutschland / Deutsch\" is in the active state, while others like \"Global / English\", \"Global / Español\", \"Global / Français\", \"Global / Portugals\", and \"Argentina / Español\" are in the enabled state. This example is marked as a \"Do\" because it demonstrates the recommended practice of using a centered dialog on mobile to ensure clarity, readability, and improved discoverability."
   },
   "8610f5475014915d2ba5d373a573604b48026ab90197e932be879aedd3e74ccd": {
     "nodeId": "37241:1456",
