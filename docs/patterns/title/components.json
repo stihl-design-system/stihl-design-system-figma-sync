@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "7:92",
-      "key": "1ff1f83ed5e6585702d40111fbf4e9763f71ac1c",
+      "key": "41a810af4d85b4ffc6d4327b9315d4bdc11948fa",
       "name": "title",
       "properties": [
         {"name":"title text","id":"78:0","type":"TEXT"},
@@ -10,10 +10,10 @@
         {"name":"⎚ viewport","type":"VARIANT","options":["desktop","mobile"]}
       ],
       "variants": [
-        {"id":"7:93","key":"6f90bb7ff2d5fe65a0facda49d7fb6cae49c6c2c","name":"↕️ size=xl, ⎚ viewport=desktop"},
-        {"id":"7:96","key":"15ac1958a3816c57d1acd0ff7f544cd00fca71fe","name":"↕️ size=xl, ⎚ viewport=mobile"},
-        {"id":"7:99","key":"8c6ab50a74634bf24014332f40d29bc010682be1","name":"↕️ size=l, ⎚ viewport=mobile"},
-        {"id":"7:102","key":"667d1e0847a6de0a41edc90ef4e80e9f05265646","name":"↕️ size=l, ⎚ viewport=desktop"}
+        {"id":"7:93","key":"f5840bb41d1bd54c12016e773029f87693759bc0","name":"↕️ size=xl, ⎚ viewport=desktop"},
+        {"id":"7:96","key":"f1702d98c1b2b2d0ec6d094cdd59201d5d4207e6","name":"↕️ size=xl, ⎚ viewport=mobile"},
+        {"id":"7:99","key":"8f25edade29f9330329f5b2074940906682e5232","name":"↕️ size=l, ⎚ viewport=mobile"},
+        {"id":"7:102","key":"1ab8391e2e6be1e18251d679fb6f84b3699faaf3","name":"↕️ size=l, ⎚ viewport=desktop"}
       ]
     }
   ]
