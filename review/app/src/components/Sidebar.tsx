@@ -328,6 +328,7 @@ export function Sidebar({
                   <ul className={styles.images}>
                     {inDocument.map((item) => {
                       const state = decisionState(item, decisions);
+                      const comment = decisions.get(item.id)?.comment;
                       const selected = item.id === selectedId;
                       return (
                         <li key={item.id}>
@@ -348,6 +349,19 @@ export function Sidebar({
                             <span className={styles.rowTitle}>
                               {itemTitle(item, document)}
                             </span>
+                            {comment && (
+                              // Hovering shows the comment without opening the change
+                              <span
+                                className={styles.rowComment}
+                                title={comment}
+                              >
+                                <DSIcon
+                                  name='speechbubble'
+                                  size='small'
+                                  aria={{ 'aria-label': 'Has a comment' }}
+                                />
+                              </span>
+                            )}
                             {item.kind === 'component' ? (
                               <DSFlag
                                 color={

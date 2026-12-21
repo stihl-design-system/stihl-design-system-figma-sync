@@ -115,6 +115,12 @@
   overflow-wrap: anywhere;
 }
 
+// Marks a decision that carries a comment
+.rowComment {
+  display: flex;
+  flex: none;
+}
+
 .finish {
   border-top: ds.$border-width-1 solid ds.$theme-light-border-color-tertiary;
 }
