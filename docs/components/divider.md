@@ -10,12 +10,14 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: I6C9xYXIgNF6omlBFPsNRC
 figmaNodeId: 26075:11725
-figmaVersion: "2434361655463016404"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T15:58:27.970Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-11725
+figmaVersion: "2435464658911634161"
+figmaVersionLabel: "Branch: DS-1631 Design | Figma File bugs after branch
+  merging CW48/Wasserpumpe"
+figmaVersionCreatedAt: 2026-12-21T13:47:20Z
+syncedAt: 2026-12-21T14:46:32.027Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/I6C9xYXIgNF6omlBFPsNRC/Branch?node-id=26075-11725
 ---
 
 # Divider

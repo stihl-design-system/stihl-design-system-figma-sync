@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "43951:17710",
-      "key": "b6e776f54f27481c0751713b61013fb99cdd725d",
+      "key": "f6d72bcdb421c032f2b088ccaad5af62ad4dc2e6",
       "name": "link-card-vertical",
       "properties": [
         {"name":"↳ flags","id":"42533:3","type":"BOOLEAN"},
@@ -19,15 +19,15 @@
         {"name":"content sizing","type":"VARIANT","options":["hug","fill"]}
       ],
       "variants": [
-        {"id":"43951:17711","key":"88e15fa12d87d1beaaf92e805a6efe4f6e7e3579","name":"padding=medium, content sizing=hug"},
-        {"id":"47465:7743","key":"6214dabd7c3b50a887dc7729f7be8757d75ccb23","name":"padding=small, content sizing=hug"},
-        {"id":"43951:17730","key":"d71052848a8503acc35dec075a437687843de9f5","name":"padding=medium, content sizing=fill"},
-        {"id":"47465:7762","key":"15f2f2bad0b779e76e5ac6e39fcb67e122317589","name":"padding=small, content sizing=fill"}
+        {"id":"43951:17711","key":"2c4daf0cf9920535421f0dcd952c578c495cce45","name":"padding=medium, content sizing=hug"},
+        {"id":"47465:7743","key":"6be92c9f99e8f5f3e09432a782f91a67191e874f","name":"padding=small, content sizing=hug"},
+        {"id":"43951:17730","key":"561bc12e252c0aecd1f31ac0526119bbde60c482","name":"padding=medium, content sizing=fill"},
+        {"id":"47465:7762","key":"735eed31cc73bd6edb3fa74271d6c4e509d3a2a3","name":"padding=small, content sizing=fill"}
       ]
     },
     {
       "id": "43951:17838",
-      "key": "4ca34281d982202c3acba5b3feaf08a10d5db547",
+      "key": "b26cb74a5e030b1ac3348118ce9435719a51faa1",
       "name": "link-card-horizontal",
       "properties": [
         {"name":"↳ flags","id":"42533:3","type":"BOOLEAN"},
@@ -45,23 +45,23 @@
         {"name":"content orientation","type":"VARIANT","options":["vertical","horizontal (with footer)","horizontal (without footer)"]}
       ],
       "variants": [
-        {"id":"43951:17839","key":"9da3a285d91ffbd05fa69157c850809f324e82fa","name":"padding=medium, content sizing=hug, content orientation=vertical"},
-        {"id":"43951:17858","key":"4dc252bc3c5f47ba6bc4ef31adbd9b1868c5b1bb","name":"padding=medium, content sizing=hug, content orientation=horizontal (with footer)"},
-        {"id":"47465:10532","key":"f6351560f5f6b40b4b4b9a1b71670520e481bec7","name":"padding=small, content sizing=hug, content orientation=vertical"},
-        {"id":"47465:10551","key":"899b2a6313044fb80e525912c88b6fbabcb3c67f","name":"padding=small, content sizing=hug, content orientation=horizontal (with footer)"},
-        {"id":"43951:17877","key":"58a3c837a5b8ab51abb66ab63f28ed92490ff4e6","name":"padding=medium, content sizing=hug, content orientation=horizontal (without footer)"},
-        {"id":"47465:10570","key":"613b8e4912b41bf979c3d747e34f6ba33d6d308c","name":"padding=small, content sizing=hug, content orientation=horizontal (without footer)"},
-        {"id":"43951:17883","key":"647e6cf77633a1c83642e3bb52790483166b03d6","name":"padding=medium, content sizing=fill, content orientation=horizontal (with footer)"},
-        {"id":"47465:10576","key":"91c491abe3de9e85c301fa33c1238b142ce4cea3","name":"padding=small, content sizing=fill, content orientation=horizontal (with footer)"},
-        {"id":"43951:17902","key":"41dee3caf1e341ff51fa5119fd490aa3f699fb83","name":"padding=medium, content sizing=fill, content orientation=horizontal (without footer)"},
-        {"id":"47465:10595","key":"d1560de0d98776abd616d8111a4f29c9d61e0184","name":"padding=small, content sizing=fill, content orientation=horizontal (without footer)"},
-        {"id":"43951:18012","key":"1cba0948d73aaad7c9235eaa3758df4ee5a1404e","name":"padding=medium, content sizing=fill, content orientation=vertical"},
-        {"id":"47465:10705","key":"3461d4d8e62dc58d0758f48e7b303a2be460b0b5","name":"padding=small, content sizing=fill, content orientation=vertical"}
+        {"id":"43951:17839","key":"017a7339164f25236bfa14a98407f37fe0e7ff31","name":"padding=medium, content sizing=hug, content orientation=vertical"},
+        {"id":"43951:17858","key":"503b2b9ff6c1a8bd3abc4427b836ff7dac246638","name":"padding=medium, content sizing=hug, content orientation=horizontal (with footer)"},
+        {"id":"47465:10532","key":"5f99c65257ff29693a14f0d095be6a12a81793b2","name":"padding=small, content sizing=hug, content orientation=vertical"},
+        {"id":"47465:10551","key":"7c9e3231324e7454af47d5d7119316fc3530c965","name":"padding=small, content sizing=hug, content orientation=horizontal (with footer)"},
+        {"id":"43951:17877","key":"02a552bd2caecf7d007fa7717bb6a152a3b7c946","name":"padding=medium, content sizing=hug, content orientation=horizontal (without footer)"},
+        {"id":"47465:10570","key":"bda6d968f7569cc8ce7976961124365f738c6079","name":"padding=small, content sizing=hug, content orientation=horizontal (without footer)"},
+        {"id":"43951:17883","key":"bf99cf34222b22e65fa49829bdd0fea0ba1d6bdd","name":"padding=medium, content sizing=fill, content orientation=horizontal (with footer)"},
+        {"id":"47465:10576","key":"9c80c47dd36d74a77dbf1996be3776c46d482e67","name":"padding=small, content sizing=fill, content orientation=horizontal (with footer)"},
+        {"id":"43951:17902","key":"e31950bab1f15f5624d25eb8fbedbd38f59103cb","name":"padding=medium, content sizing=fill, content orientation=horizontal (without footer)"},
+        {"id":"47465:10595","key":"ec8e5e63d08b0e45c3630f0f1a229d6ad7bf98d4","name":"padding=small, content sizing=fill, content orientation=horizontal (without footer)"},
+        {"id":"43951:18012","key":"b984e797bf5a0b141f2fd6ee42f5ee88ccd0dfc1","name":"padding=medium, content sizing=fill, content orientation=vertical"},
+        {"id":"47465:10705","key":"2e6260f24b239bcc41a8538777908dfb2d6460a4","name":"padding=small, content sizing=fill, content orientation=vertical"}
       ]
     },
     {
       "id": "47366:6224",
-      "key": "ab4cbc300a46cac5d6e9def1003805a277aec4ed",
+      "key": "9df4fa00599eb6ca4151f8cf929556a9e1dd4a1d",
       "name": "action-card-vertical",
       "properties": [
         {"name":"media slot","id":"43155:11","type":"BOOLEAN"},
@@ -70,15 +70,15 @@
         {"name":"content sizing","type":"VARIANT","options":["hug","fill"]}
       ],
       "variants": [
-        {"id":"47366:6225","key":"e56a3e4ff5be258e048057b8fb323a7232d82508","name":"padding=medium, content sizing=fill"},
-        {"id":"47366:6231","key":"1679eb463fe2efa5b7e8bb7e374c543e4742fcd5","name":"padding=small, content sizing=fill"},
-        {"id":"47366:6243","key":"670e8c31dbda74e78993f52182148559a990594e","name":"padding=small, content sizing=hug"},
-        {"id":"47366:6237","key":"356bf554d2379e55993f9735111dc7b5ffa43ada","name":"padding=medium, content sizing=hug"}
+        {"id":"47366:6225","key":"23776139ddf4b39d4f1233d86af36a04a797b434","name":"padding=medium, content sizing=fill"},
+        {"id":"47366:6231","key":"885e02f83bfad25189a1c9deac44b932b1e7ffff","name":"padding=small, content sizing=fill"},
+        {"id":"47366:6243","key":"5b230e3b411e7ebd917a282717bbe98ecd245845","name":"padding=small, content sizing=hug"},
+        {"id":"47366:6237","key":"a25183afddbd718923b43b96a23a748954c55578","name":"padding=medium, content sizing=hug"}
       ]
     },
     {
       "id": "47366:6257",
-      "key": "a59e95fed878602c980555eeca6ee8767c4e1bc7",
+      "key": "a97ecbfc7389661ae5bafaab78c9b9319931e65d",
       "name": "action-card-horizontal",
       "properties": [
         {"name":"media slot","id":"43155:11","type":"BOOLEAN"},
@@ -88,50 +88,50 @@
         {"name":"content orientation","type":"VARIANT","options":["vertical","horizontal"]}
       ],
       "variants": [
-        {"id":"47366:6258","key":"dad5ebe821c32a35bb19e1ef78555eb615ed15cd","name":"padding=medium, content sizing=hug, content orientation=horizontal"},
-        {"id":"47366:6265","key":"a70c0aa3512b75afa931550c3be4d2f9d9122dd3","name":"padding=small, content sizing=hug, content orientation=horizontal"},
-        {"id":"47366:6272","key":"cd90ccf9e7c9210feb3e8a4a85609c4c20e4e959","name":"padding=medium, content sizing=fill, content orientation=horizontal"},
-        {"id":"47366:6279","key":"daa373e77ce11088de9bfd6d765d82bb6b0490fb","name":"padding=small, content sizing=fill, content orientation=horizontal"},
-        {"id":"47366:6286","key":"687c3f292e736d12b956938af111d3a891a3178a","name":"padding=medium, content sizing=hug, content orientation=vertical"},
-        {"id":"47366:6293","key":"3fad171baf4280a620833272fd5bc9800afad48a","name":"padding=small, content sizing=hug, content orientation=vertical"},
-        {"id":"47366:6300","key":"b2c02dc3b01365f749b3162eb520b29f5b44facd","name":"padding=medium, content sizing=fill, content orientation=vertical"},
-        {"id":"47366:6307","key":"629d0b76ceff7b07e7093f712ab98e6b86615c7a","name":"padding=small, content sizing=fill, content orientation=vertical"}
+        {"id":"47366:6258","key":"7ed4f526a4b7cba122c184b904995a58232b8a06","name":"padding=medium, content sizing=hug, content orientation=horizontal"},
+        {"id":"47366:6265","key":"e8c7f46f1f9cec8884eae2b0cd51412e7645c722","name":"padding=small, content sizing=hug, content orientation=horizontal"},
+        {"id":"47366:6272","key":"e851f5f0678e1603aea97a227a3aa943f98ed149","name":"padding=medium, content sizing=fill, content orientation=horizontal"},
+        {"id":"47366:6279","key":"360f468c384d2068c788ebc2440c6f15e73f7b7d","name":"padding=small, content sizing=fill, content orientation=horizontal"},
+        {"id":"47366:6286","key":"0004f0816ea513df3bd7e46448e2c93ebc4a1cc9","name":"padding=medium, content sizing=hug, content orientation=vertical"},
+        {"id":"47366:6293","key":"6c2cc31a243b1f9e2da65254b9aacc75c99e951c","name":"padding=small, content sizing=hug, content orientation=vertical"},
+        {"id":"47366:6300","key":"a56254d275c1b3e878f0d0854255bd70727d57f4","name":"padding=medium, content sizing=fill, content orientation=vertical"},
+        {"id":"47366:6307","key":"3a32b31332343ffb7aa20d32267f8826a6e32c76","name":"padding=small, content sizing=fill, content orientation=vertical"}
       ]
     },
     {
       "id": "50731:11125",
-      "key": "383d93b80d50cd12032ec475c91983cad4551d99",
+      "key": "adf52445465deb07f1ee03ba531a4ec8db5c2fe4",
       "name": "product-card: grid view",
       "properties": [
         {"name":"content sizing","type":"VARIANT","options":["hug","fill"]}
       ],
       "variants": [
-        {"id":"50731:11124","key":"7d54fc7a4aefea648c16fb2192061002bf58d4c2","name":"content sizing=hug"},
-        {"id":"50731:11126","key":"2f1a92e2e3ad3fe3ccc48e99c4361793b6e35b9e","name":"content sizing=fill"}
+        {"id":"50731:11124","key":"8272ac6aa52477c917c31bdd162a161a84d1643d","name":"content sizing=hug"},
+        {"id":"50731:11126","key":"6d18e1904e0a4c49a1e030da06c11322d13048fe","name":"content sizing=fill"}
       ]
     },
     {
       "id": "51872:35661",
-      "key": "fcaff43824a7a20a65d21e55a228911c7d9cbd92",
+      "key": "e7f55ea29f79f6f7be702d401860971b269f5e1e",
       "name": "product-card: list view",
       "properties": [
         {"name":"container query","type":"VARIANT","options":["1435 - 766px","765 - 540px","539 - 420px","419 - 272px"]},
         {"name":"content sizing","type":"VARIANT","options":["hug","fill"]}
       ],
       "variants": [
-        {"id":"51872:35660","key":"e25eec3bae9978218c098da86e22f34ad0f80c0c","name":"container query=765 - 540px, content sizing=hug"},
-        {"id":"58328:18177","key":"1389d6c87171111d858037ab93d33880bf914c96","name":"container query=539 - 420px, content sizing=hug"},
-        {"id":"58328:18433","key":"b054910fa75b7eb2c7c8bfc392c622c51e00d553","name":"container query=419 - 272px, content sizing=hug"},
-        {"id":"54298:75813","key":"4dcd95174945433a3a1bdd2ab6423ad73383aa94","name":"container query=765 - 540px, content sizing=fill"},
-        {"id":"58328:18183","key":"0f124537a2cb822cd9664482461ede7eebffe0f9","name":"container query=539 - 420px, content sizing=fill"},
-        {"id":"58328:18439","key":"266b7420180056136d8c645a15575316bd898b89","name":"container query=419 - 272px, content sizing=fill"},
-        {"id":"51872:35662","key":"225d2ac205b74d79d2f241d9e04a3a8c1bab6e74","name":"container query=1435 - 766px, content sizing=hug"},
-        {"id":"54298:74553","key":"67160ae39c7696ee4a4f52457a29f29d2f7dd114","name":"container query=1435 - 766px, content sizing=fill"}
+        {"id":"51872:35660","key":"e85c132ca36f7d8b9e6b314d5014f3c445c89a0e","name":"container query=765 - 540px, content sizing=hug"},
+        {"id":"58328:18177","key":"c122dbb87644c41fa670f2a9027f29804200518c","name":"container query=539 - 420px, content sizing=hug"},
+        {"id":"58328:18433","key":"9ee7d39031c4cb996c5ae3b247d3518d4fbabaea","name":"container query=419 - 272px, content sizing=hug"},
+        {"id":"54298:75813","key":"acc179f5e6206d69344476dbe9b29803fa47ddb0","name":"container query=765 - 540px, content sizing=fill"},
+        {"id":"58328:18183","key":"de7b53a53f597c3abfff4004c33ecacbb408dd46","name":"container query=539 - 420px, content sizing=fill"},
+        {"id":"58328:18439","key":"b00c4d459aad7bf6fbd009e6aacdb00170635512","name":"container query=419 - 272px, content sizing=fill"},
+        {"id":"51872:35662","key":"98bf449ec66cc1615c108c291aee6afbebc11d9c","name":"container query=1435 - 766px, content sizing=hug"},
+        {"id":"54298:74553","key":"065e18f5a620d6a27e427c1cdf0762d7ba8f2164","name":"container query=1435 - 766px, content sizing=fill"}
       ]
     },
     {
       "id": "64762:38169",
-      "key": "8c5d9aeeccae39254722d72565a0127dc0f419fb",
+      "key": "33a3e31eaa77821a9f778b255ee0a3b0956b0ebf",
       "name": "selectable-card-group",
       "properties": [
         {"name":"🅰 legend","id":"41996:0","type":"BOOLEAN"},
@@ -145,19 +145,19 @@
         {"name":"invalid","type":"VARIANT","options":["false","true"]}
       ],
       "variants": [
-        {"id":"64762:38216","key":"43c69850f6fb895eb516dfbe7ddf91cbb6455f5e","name":"orientation=horizontal, control=radio button, invalid=false"},
-        {"id":"64762:38242","key":"a21f5160391b01efce76375d07090eefd0c127af","name":"orientation=horizontal, control=radio button, invalid=true"},
-        {"id":"64762:38229","key":"fdce2d06d6e5b036aaa9efe153dfbc0fd9d2075e","name":"orientation=horizontal, control=checkbox, invalid=false"},
-        {"id":"64762:38256","key":"6ae6410e3067228c815e75cffd679b28b46c4482","name":"orientation=horizontal, control=checkbox, invalid=true"},
-        {"id":"64762:38170","key":"8bf9e5c89508b2321cf64198f4944745038794d0","name":"orientation=vertical, control=radio button, invalid=false"},
-        {"id":"64762:38193","key":"a99d7201cbfc90ed7a8cf5e6e2989a4e505e4fda","name":"orientation=vertical, control=radio button, invalid=true"},
-        {"id":"64762:38205","key":"477126a27431e902617097a9fe5e6ff9a856bf26","name":"orientation=vertical, control=checkbox, invalid=false"},
-        {"id":"64762:38181","key":"e827f537297fc3668ef0a1f52a51d44703c25de7","name":"orientation=vertical, control=checkbox, invalid=true"}
+        {"id":"64762:38216","key":"04fe11801c699a7829cac9c718da8b8eed629838","name":"orientation=horizontal, control=radio button, invalid=false"},
+        {"id":"64762:38242","key":"c624e66bd16b75a726c03a55ff93ec864b8ab7b3","name":"orientation=horizontal, control=radio button, invalid=true"},
+        {"id":"64762:38229","key":"f20bc4c96bffa53f79e1c752312413d52034d737","name":"orientation=horizontal, control=checkbox, invalid=false"},
+        {"id":"64762:38256","key":"3f1ac97349c395e98749917a9f3b7d578a0545cf","name":"orientation=horizontal, control=checkbox, invalid=true"},
+        {"id":"64762:38170","key":"28341bbd34ebff19eadae96939c33a63d85a76d1","name":"orientation=vertical, control=radio button, invalid=false"},
+        {"id":"64762:38193","key":"0e3a149882ded041038ec806e6d558cd257c4364","name":"orientation=vertical, control=radio button, invalid=true"},
+        {"id":"64762:38205","key":"85bb390283b3666d16979d2610091f7c7665ce9f","name":"orientation=vertical, control=checkbox, invalid=false"},
+        {"id":"64762:38181","key":"2b316101a62f1b0090c2b35a29b99f5b9936279a","name":"orientation=vertical, control=checkbox, invalid=true"}
       ]
     },
     {
       "id": "64762:37017",
-      "key": "65947879d7293cac63ea6e5bdb016b6406b469da",
+      "key": "84202fc5bb0e8a3cbecd33dae952ad81cabb0f64",
       "name": "selectable-card-vertical",
       "properties": [
         {"name":"control","type":"VARIANT","options":["checkbox","radio"]},
@@ -166,27 +166,27 @@
         {"name":"media slot","type":"VARIANT","options":["true","false"]}
       ],
       "variants": [
-        {"id":"64762:37018","key":"11831acfeff9364b434ad98437a225973b6f0967","name":"control=checkbox, content sizing=hug, padding=medium, media slot=true"},
-        {"id":"66261:41852","key":"40c4a387eae1bad14c9fa8afe66c8942b515ef34","name":"control=radio, content sizing=hug, padding=medium, media slot=true"},
-        {"id":"66261:40399","key":"e1cec850481cd126d9a55c5b896f6c13ce935e93","name":"control=checkbox, content sizing=hug, padding=medium, media slot=false"},
-        {"id":"66261:41854","key":"98c813c85362b6670a1c3923c9f7599e15d7d7df","name":"control=radio, content sizing=hug, padding=medium, media slot=false"},
-        {"id":"64762:37020","key":"7d4055059a3d8d90f175d1d6c27742aef2613746","name":"control=checkbox, content sizing=fill, padding=medium, media slot=true"},
-        {"id":"66261:41856","key":"f8c99ab1a6c2b3feac055331c50ff4b2e55002af","name":"control=radio, content sizing=fill, padding=medium, media slot=true"},
-        {"id":"66261:40401","key":"a856ac0e8385ec532e50d03c889cfa26d8b1ea96","name":"control=checkbox, content sizing=fill, padding=medium, media slot=false"},
-        {"id":"66261:41858","key":"07b7de8d4039bd44fc26ea35884e598ca38f5868","name":"control=radio, content sizing=fill, padding=medium, media slot=false"},
-        {"id":"64762:37022","key":"2e772cf2e377ef42e36b007e9a3adb7b15e2129a","name":"control=checkbox, content sizing=hug, padding=small, media slot=true"},
-        {"id":"66261:41860","key":"4acbff347fe02963eabc40f52200a361db5b04e8","name":"control=radio, content sizing=hug, padding=small, media slot=true"},
-        {"id":"66261:40403","key":"11cc55b0d9527437fec7f129edfba1780c39365a","name":"control=checkbox, content sizing=hug, padding=small, media slot=false"},
-        {"id":"66261:41862","key":"15de07250fd6d95ac384e04fc9f9164dc3632d25","name":"control=radio, content sizing=hug, padding=small, media slot=false"},
-        {"id":"64762:37024","key":"ac0e0f8c6675c6b2cba2c491470ebb718b022347","name":"control=checkbox, content sizing=fill, padding=small, media slot=true"},
-        {"id":"66261:41864","key":"60eb931a6afaab505c76cd7180779d1f1d8a934c","name":"control=radio, content sizing=fill, padding=small, media slot=true"},
-        {"id":"66261:40405","key":"96c4698345c790483380c05a17b04b51efa8b692","name":"control=checkbox, content sizing=fill, padding=small, media slot=false"},
-        {"id":"66261:41866","key":"053f9a37508aed35de7c94896c19a45fc4b00547","name":"control=radio, content sizing=fill, padding=small, media slot=false"}
+        {"id":"64762:37018","key":"cd82f8c879ff8c5102e8eef0b2da50b9dd9169f9","name":"control=checkbox, content sizing=hug, padding=medium, media slot=true"},
+        {"id":"66261:41852","key":"b891ad6391fab23389528879632b8ec756b56613","name":"control=radio, content sizing=hug, padding=medium, media slot=true"},
+        {"id":"66261:40399","key":"6eca016b82eb3f2d811396ac016b64d9dd5c99cb","name":"control=checkbox, content sizing=hug, padding=medium, media slot=false"},
+        {"id":"66261:41854","key":"52421c17c5de867047bf024a441b17c0214ecef1","name":"control=radio, content sizing=hug, padding=medium, media slot=false"},
+        {"id":"64762:37020","key":"6d0e88c7c7aa705eb46307561ed64bc0531b671f","name":"control=checkbox, content sizing=fill, padding=medium, media slot=true"},
+        {"id":"66261:41856","key":"14ff0b5963a0340778532c756f381f18715a1e50","name":"control=radio, content sizing=fill, padding=medium, media slot=true"},
+        {"id":"66261:40401","key":"982f678a33bb9f146dddb074375ecd97474fc741","name":"control=checkbox, content sizing=fill, padding=medium, media slot=false"},
+        {"id":"66261:41858","key":"793a78c2723a5ced6d213955dc87d4bba1c34afb","name":"control=radio, content sizing=fill, padding=medium, media slot=false"},
+        {"id":"64762:37022","key":"d50c8c1b902b3ed752df23487a50bb482d66cc04","name":"control=checkbox, content sizing=hug, padding=small, media slot=true"},
+        {"id":"66261:41860","key":"6d9e734eb39e45bdd8a6252ff33d6ffa504c1866","name":"control=radio, content sizing=hug, padding=small, media slot=true"},
+        {"id":"66261:40403","key":"2596a950c255da8a46dcce1af51545cbbd284d78","name":"control=checkbox, content sizing=hug, padding=small, media slot=false"},
+        {"id":"66261:41862","key":"4b20d230c5d64a07e1cbe1e5a14da5c3e7836857","name":"control=radio, content sizing=hug, padding=small, media slot=false"},
+        {"id":"64762:37024","key":"4389bae99cc2b81b3967ea4327d9502132747830","name":"control=checkbox, content sizing=fill, padding=small, media slot=true"},
+        {"id":"66261:41864","key":"c1dca8a6f9836af3d4a46bb04058aa55bb48c003","name":"control=radio, content sizing=fill, padding=small, media slot=true"},
+        {"id":"66261:40405","key":"0fd95bc7425fb94d7527858cf2f5fd71d2af83b4","name":"control=checkbox, content sizing=fill, padding=small, media slot=false"},
+        {"id":"66261:41866","key":"01654fda082b3aaf29e86fc5e6f4af0489c51376","name":"control=radio, content sizing=fill, padding=small, media slot=false"}
       ]
     },
     {
       "id": "64762:37040",
-      "key": "6167a2d1b4462181367603c4e9eb42972432762d",
+      "key": "00a77c881457d0107a555061b8c440135f36f1b1",
       "name": "selctable-card-horizontal",
       "properties": [
         {"name":"control","type":"VARIANT","options":["checkbox","radio"]},
@@ -195,22 +195,22 @@
         {"name":"content orientation","type":"VARIANT","options":["vertical","horizontal"]}
       ],
       "variants": [
-        {"id":"64762:37041","key":"1b94479fbe2be5e2856a41d67a4463523d503029","name":"control=checkbox, padding=medium, content sizing=fill, content orientation=vertical"},
-        {"id":"66261:46037","key":"dfbcc83faa757b93cbcbae1dd66d54ed54393a2f","name":"control=radio, padding=medium, content sizing=fill, content orientation=vertical"},
-        {"id":"64762:37045","key":"7b296bc0b2a79f6cddb1de0375f454345dd62b6a","name":"control=checkbox, padding=medium, content sizing=hug, content orientation=vertical"},
-        {"id":"66261:46039","key":"b12b935af5cf4843b119e96407b9079afce27573","name":"control=radio, padding=medium, content sizing=hug, content orientation=vertical"},
-        {"id":"64762:37043","key":"5e9c08668f863772608e0fb3e2714274b54c1ccc","name":"control=checkbox, padding=small, content sizing=fill, content orientation=vertical"},
-        {"id":"66261:46041","key":"cb4f216f16b7eb516557dac68f4eb25dc1f15fac","name":"control=radio, padding=small, content sizing=fill, content orientation=vertical"},
-        {"id":"64762:37047","key":"2a6ec11c3918b077e42892a4fba3a59fe63f7cda","name":"control=checkbox, padding=small, content sizing=fill, content orientation=horizontal"},
-        {"id":"66261:46043","key":"df8d673e7341fe46bd13972b9f9d9fe8bf9e7223","name":"control=radio, padding=small, content sizing=fill, content orientation=horizontal"},
-        {"id":"64762:37049","key":"6b409bfdca8ffaecf58b1ebde23e0f283264cea4","name":"control=checkbox, padding=small, content sizing=hug, content orientation=vertical"},
-        {"id":"66261:46045","key":"8aab6755d31463cad096d3bd547a13c092f487b2","name":"control=radio, padding=small, content sizing=hug, content orientation=vertical"},
-        {"id":"64762:37051","key":"a93954be6f3962ab014f7345b8c5886df7c586d9","name":"control=checkbox, padding=small, content sizing=hug, content orientation=horizontal"},
-        {"id":"66261:46047","key":"37048b32d046004859f6825c3c20ed8f7b0c7784","name":"control=radio, padding=small, content sizing=hug, content orientation=horizontal"},
-        {"id":"64762:37053","key":"14dacc32557c9dfe182c6a4af7cd570c72da7133","name":"control=checkbox, padding=medium, content sizing=hug, content orientation=horizontal"},
-        {"id":"66261:46049","key":"7a298a7ad70db1935943894ef1218a8c62852611","name":"control=radio, padding=medium, content sizing=hug, content orientation=horizontal"},
-        {"id":"64762:37055","key":"19826e6977cba409589eb9c564003b5a7ee8672f","name":"control=checkbox, padding=medium, content sizing=fill, content orientation=horizontal"},
-        {"id":"66261:46051","key":"a2c04f35893589b2789ab73dca5626cb490b8598","name":"control=radio, padding=medium, content sizing=fill, content orientation=horizontal"}
+        {"id":"64762:37041","key":"54e781c042320c7006cc329ac2ecacb39c1931cf","name":"control=checkbox, padding=medium, content sizing=fill, content orientation=vertical"},
+        {"id":"66261:46037","key":"02a43b6479c5854b9a49f4b0792a4f1b91e6ec16","name":"control=radio, padding=medium, content sizing=fill, content orientation=vertical"},
+        {"id":"64762:37045","key":"cbbe92f3e27c4b4f40e434e7ad662383d0a87a66","name":"control=checkbox, padding=medium, content sizing=hug, content orientation=vertical"},
+        {"id":"66261:46039","key":"b3394f3ec7a458ad82412fc215d7443116d83b3b","name":"control=radio, padding=medium, content sizing=hug, content orientation=vertical"},
+        {"id":"64762:37043","key":"68f3d59469b761e24118bdaaae042e37f2a282db","name":"control=checkbox, padding=small, content sizing=fill, content orientation=vertical"},
+        {"id":"66261:46041","key":"5134450edffb3e217833e01beba5dc8d88b42173","name":"control=radio, padding=small, content sizing=fill, content orientation=vertical"},
+        {"id":"64762:37047","key":"620da590f005d804c0325d58f31710e657bdc1c8","name":"control=checkbox, padding=small, content sizing=fill, content orientation=horizontal"},
+        {"id":"66261:46043","key":"878781d1c5ee5a59f27a918ff65fd071e341d08f","name":"control=radio, padding=small, content sizing=fill, content orientation=horizontal"},
+        {"id":"64762:37049","key":"6b03637ce41cbb47959bc02853cdac78d5beaf23","name":"control=checkbox, padding=small, content sizing=hug, content orientation=vertical"},
+        {"id":"66261:46045","key":"09fe9de9a8faeec7b49cfc0813e0a1d812b8246e","name":"control=radio, padding=small, content sizing=hug, content orientation=vertical"},
+        {"id":"64762:37051","key":"c5e7ada10a443b8130339ac7a3799edc294beff7","name":"control=checkbox, padding=small, content sizing=hug, content orientation=horizontal"},
+        {"id":"66261:46047","key":"ab97ff6e5dd6b1ff0bc456f38142e1bdb84e35e2","name":"control=radio, padding=small, content sizing=hug, content orientation=horizontal"},
+        {"id":"64762:37053","key":"4110e1c71cb865abd785f43f81bf8921dcc0a651","name":"control=checkbox, padding=medium, content sizing=hug, content orientation=horizontal"},
+        {"id":"66261:46049","key":"3978db26b47c8ec9ce791fecfed0d445e6128caa","name":"control=radio, padding=medium, content sizing=hug, content orientation=horizontal"},
+        {"id":"64762:37055","key":"cb072ca704114b6c674e52f693ed87ff9bbf573a","name":"control=checkbox, padding=medium, content sizing=fill, content orientation=horizontal"},
+        {"id":"66261:46051","key":"b8a37130254d831ab678018bc037e0be20b20ba7","name":"control=radio, padding=medium, content sizing=fill, content orientation=horizontal"}
       ]
     }
   ]

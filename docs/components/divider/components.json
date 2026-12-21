@@ -2,14 +2,14 @@
   "components": [
     {
       "id": "33501:7744",
-      "key": "e9c518fc52041a20945de90aef51f8aef14a3b1e",
+      "key": "9158d6e26fc13bad4dc6e69bb28331f667bc8290",
       "name": "divider",
       "properties": [
         {"name":"Direction","type":"VARIANT","options":["horizontal","vertical"]}
       ],
       "variants": [
-        {"id":"33501:7745","key":"889ad37f1f7dd93c852e660d5d39f5fc84ec788b","name":"Direction=horizontal"},
-        {"id":"33501:7747","key":"9fc986c558128cb5a5ca4b1ef8dd46b7d183adb0","name":"Direction=vertical"}
+        {"id":"33501:7745","key":"a02a7992f3a158a7ae5a438a027ddce73e30330b","name":"Direction=horizontal"},
+        {"id":"33501:7747","key":"5b0796316c974f803725e459db980b71f624317c","name":"Direction=vertical"}
       ]
     }
   ]

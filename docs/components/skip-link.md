@@ -13,12 +13,14 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: I6C9xYXIgNF6omlBFPsNRC
 figmaNodeId: 16333:2371
-figmaVersion: "2434361655463016404"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T16:04:48.044Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=16333-2371
+figmaVersion: "2435464658911634161"
+figmaVersionLabel: "Branch: DS-1631 Design | Figma File bugs after branch
+  merging CW48/Wasserpumpe"
+figmaVersionCreatedAt: 2026-12-21T13:47:20Z
+syncedAt: 2026-12-21T14:52:37.389Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/I6C9xYXIgNF6omlBFPsNRC/Branch?node-id=16333-2371
 ---
 
 # Skip Link
@@ -33,8 +35,6 @@ Overview:
 - Include descriptive text for screen readers to explain the link's function.
 
 ![Skip Link](skip-link/skip-link-16333-2382.png)
-
-_Figure: The Skip Link component: a dark rectangular button with white underlined text "Skip link" and a white focus outline._
 
 ### Further guidelines
 
@@ -57,5 +57,3 @@ Contribute to improving this component by sharing your feedback, asking question
 As a general rule make sure that the buttons are aligned with the content within a layout: left, center or right.
 
 ![Place buttons at the top left corner of the content that should be skipped](skip-link/place-buttons-at-the-top-left-corner-of-the-content-that-sho-16333-2405.png)
-
-_Figure: Two page wireframes showing where to place the skip link: on the left the dark skip link sits at the top left of the page, above the header content; on the right it sits at the top left of a content block (a row of four columns) that can be skipped, with a purple frame marking each placement._

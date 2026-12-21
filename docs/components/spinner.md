@@ -12,12 +12,14 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: I6C9xYXIgNF6omlBFPsNRC
 figmaNodeId: 26:3
-figmaVersion: "2434361655463016404"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T16:04:57.037Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26-3
+figmaVersion: "2435464658911634161"
+figmaVersionLabel: "Branch: DS-1631 Design | Figma File bugs after branch
+  merging CW48/Wasserpumpe"
+figmaVersionCreatedAt: 2026-12-21T13:47:20Z
+syncedAt: 2026-12-21T14:52:44.981Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/I6C9xYXIgNF6omlBFPsNRC/Branch?node-id=26-3
 ---
 
 # Spinner
@@ -30,8 +32,6 @@ Overview:
 - Use them when retrieving data or performing slow computations.
 
 ![Spinner](spinner/spinner-26-103.png)
-
-_Figure: The four Spinner sizes in a purple dashed frame, from top to bottom: "small 16px", "medium 32px", "large 40px" and "x-large 64px", each a ring of dashes growing in size and dash thickness, with the note "inherit": "use different spinner sizes depending on the usecase"._
 
 ### Further guidelines
 

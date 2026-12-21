@@ -2,16 +2,16 @@
   "components": [
     {
       "id": "26:109",
-      "key": "7e626b537526ab76388d89438078297372334324",
+      "key": "4ed3ba1027690e7fae75c91839d01dcfcee4fe59",
       "name": "spinner",
       "properties": [
         {"name":"↕️ size","type":"VARIANT","options":["s","m","lg","x-large"]}
       ],
       "variants": [
-        {"id":"26:110","key":"34ec3e8055830d069f5ea912f4d4985a3e1d0df0","name":"↕️ size=s"},
-        {"id":"26:112","key":"5899dd292b21b7cae233fc85762593f8eedb31f5","name":"↕️ size=m"},
-        {"id":"26:114","key":"306b3353da67be14f896f23153ce1711800f8ce2","name":"↕️ size=lg"},
-        {"id":"26:116","key":"c4942f67e65165f71a403f8ca398ecc2e49190d0","name":"↕️ size=x-large"}
+        {"id":"26:110","key":"ef269842b0398700cc9ca2135e5bd45aed2b678c","name":"↕️ size=s"},
+        {"id":"26:112","key":"5267f9150761a4e0325999dcf445a83139d3cbbc","name":"↕️ size=m"},
+        {"id":"26:114","key":"eb2e6952bbf01a2020663154331b952d6a6cab64","name":"↕️ size=lg"},
+        {"id":"26:116","key":"d21d5ca7a4969d94135eb9a13ea6c7823241e7f4","name":"↕️ size=x-large"}
       ]
     }
   ]

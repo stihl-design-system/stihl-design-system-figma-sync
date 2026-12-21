@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "49527:8981",
-      "key": "1f0e8d29de32572304a9548c96e6819d52a95bda",
+      "key": "e38b214907a5987730841a37ab6fb3f3f30adb3c",
       "name": "skeleton",
       "properties": [
         {"name":"line 07 (optional)","id":"51285:0","type":"BOOLEAN"},
@@ -16,10 +16,10 @@
         {"name":"◆ variant","type":"VARIANT","options":["single line","multi line","rectangle","circle"]}
       ],
       "variants": [
-        {"id":"49836:9638","key":"81bc39217c205026f3ca5e3a8c9adace4faa3c52","name":"◆ variant=single line"},
-        {"id":"49527:8978","key":"14e2d8181cc390c7d47caacfae5911ff956c8534","name":"◆ variant=multi line"},
-        {"id":"49527:8979","key":"506908de4e49cecd53b85fd27db9b066c958c0ac","name":"◆ variant=rectangle"},
-        {"id":"49882:8896","key":"2ee507405dc7b3d43f2c21978b887561779bf939","name":"◆ variant=circle"}
+        {"id":"49836:9638","key":"b538aeb1300d06d5d59b72c433d7488237171db3","name":"◆ variant=single line"},
+        {"id":"49527:8978","key":"599764c7c10925d7f30c7c8e9d4301ffdfdd2e03","name":"◆ variant=multi line"},
+        {"id":"49527:8979","key":"6a6821caaabf1479a8f3d6d68388d8744c43d2e7","name":"◆ variant=rectangle"},
+        {"id":"49882:8896","key":"b57c0898d0506d678714c8adc628c90094bd30c7","name":"◆ variant=circle"}
       ]
     }
   ]
