@@ -673,7 +673,11 @@ describe('review worker', () => {
     await publish();
     await Promise.all(background);
 
-    await decide({ imageIds: ['components/button/1-1'], status: 'accepted' });
+    await decide({
+      imageIds: ['components/button/1-1'],
+      status: 'accepted',
+      comment: 'Intended, see DS-1',
+    });
     await decide({
       imageIds: ['components/button/2-2'],
       status: 'rejected',
@@ -703,6 +707,10 @@ describe('review worker', () => {
     });
     expect(sent[1]?.body.text).toContain(
       `Rejected: Button: Button › Section 2-2 (Wrong icon) ${ORIGIN}/r/${ID}?item=components%2Fbutton%2F2-2`
+    );
+    // The reason someone gave for accepting a change is part of the result too
+    expect(sent[1]?.body.text).toContain(
+      `Accepted with a comment: Button: Button › Section 1-1 (Intended, see DS-1) ${ORIGIN}/r/${ID}?item=components%2Fbutton%2F1-1`
     );
     expect(JSON.stringify(sent[1]?.body.attachments)).toContain(
       'application/vnd.microsoft.card.adaptive'

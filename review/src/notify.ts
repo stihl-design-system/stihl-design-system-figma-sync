@@ -1,12 +1,14 @@
 import {
   describeChanges,
+  type Decision,
   type ReviewDetail,
   type ReviewSummary,
 } from '../shared/manifest.ts';
 
 const MAX_LISTED = 10;
 
-export interface RejectedChange {
+/** A decision the result of a review lists */
+export interface DecidedChange {
   title: string;
   comment: string;
   reviewer: string;
@@ -24,7 +26,9 @@ export interface NotificationInput {
   versions: string[];
   url: string;
   latestUrl: string;
-  rejected: RejectedChange[];
+  rejected: DecidedChange[];
+  /** Accepted changes whose reviewer gave a reason; the others are only counted */
+  accepted: DecidedChange[];
 }
 
 /**
@@ -72,7 +76,13 @@ export function describeReview(
   origin: string
 ): Pick<
   NotificationInput,
-  'review' | 'documents' | 'versions' | 'url' | 'latestUrl' | 'rejected'
+  | 'review'
+  | 'documents'
+  | 'versions'
+  | 'url'
+  | 'latestUrl'
+  | 'rejected'
+  | 'accepted'
 > {
   const { manifest, decisions, ...review } = detail;
   const url = `${origin}/r/${review.id}`;
@@ -130,6 +140,17 @@ export function describeReview(
       ]
     ),
   ]);
+  const describe = (decision: Decision): DecidedChange => {
+    const item = items.get(decision.imageId);
+    const document = documents.get(item?.documentKey ?? '')?.title;
+    return {
+      title: [document, item?.section].filter(Boolean).join(': '),
+      comment: decision.comment,
+      reviewer: decision.reviewer,
+      url: `${url}?item=${encodeURIComponent(decision.imageId)}`,
+      figmaUrl: item?.figmaUrl,
+    };
+  };
   return {
     review,
     documents: manifest.documents.map((document) => document.title),
@@ -147,22 +168,15 @@ export function describeReview(
     latestUrl: `${origin}/latest`,
     rejected: decisions
       .filter((decision) => decision.status === 'rejected')
-      .map((decision) => {
-        const item = items.get(decision.imageId);
-        const document = documents.get(item?.documentKey ?? '')?.title;
-        return {
-          title: [document, item?.section].filter(Boolean).join(': '),
-          comment: decision.comment,
-          reviewer: decision.reviewer,
-          url: `${url}?item=${encodeURIComponent(decision.imageId)}`,
-          figmaUrl: item?.figmaUrl,
-        };
-      }),
+      .map(describe),
+    accepted: decisions
+      .filter((decision) => decision.status === 'accepted' && decision.comment)
+      .map(describe),
   };
 }
 
 export function buildNotification(input: NotificationInput): Notification {
-  const { review, rejected } = input;
+  const { review } = input;
   const created = input.event === 'review_created';
   const result =
     review.status === 'approved'
@@ -193,33 +207,52 @@ export function buildNotification(input: NotificationInput): Notification {
       : []),
     ...(created ? [] : [{ title: 'Result', value: result }]),
   ];
-  const shown = rejected.slice(0, MAX_LISTED);
-  const hidden = rejected.length - shown.length;
+  // Rejected changes first; accepted ones are listed when their reviewer gave a reason
+  const groups = [
+    {
+      label: 'Rejected',
+      heading: 'Rejected changes',
+      rest: 'rejected changes',
+      changes: input.rejected,
+    },
+    {
+      label: 'Accepted with a comment',
+      heading: 'Accepted with a comment',
+      rest: 'changes accepted with a comment',
+      changes: input.accepted,
+    },
+  ]
+    .filter(({ changes }) => changes.length > 0)
+    .map(({ changes, ...group }) => ({
+      ...group,
+      shown: changes.slice(0, MAX_LISTED),
+      hidden: Math.max(0, changes.length - MAX_LISTED),
+    }));
 
   const text = [
     summary,
-    ...shown.map(
-      (image) =>
-        `Rejected: ${image.title}${image.comment ? ` (${image.comment})` : ''} ${image.url}`
-    ),
-    ...(hidden > 0 ? [`and ${hidden} more rejected changes`] : []),
+    ...groups.flatMap(({ label, rest, shown, hidden }) => [
+      ...shown.map(
+        (image) =>
+          `${label}: ${image.title}${image.comment ? ` (${image.comment})` : ''} ${image.url}`
+      ),
+      ...(hidden > 0 ? [`and ${hidden} more ${rest}`] : []),
+    ]),
     `Review: ${input.url}`,
   ].join('\n');
 
   const html = [
     `<p>${escapeHtml(summary)}</p>`,
     `<ul>${facts.map((fact) => `<li><strong>${escapeHtml(fact.title)}:</strong> ${escapeHtml(fact.value)}</li>`).join('')}</ul>`,
-    ...(shown.length > 0
-      ? [
-          '<p><strong>Rejected changes</strong></p>',
-          `<ul>${shown
-            .map(
-              (image) =>
-                `<li><a href="${escapeHtml(image.url)}">${escapeHtml(image.title)}</a>${image.comment ? `: ${escapeHtml(image.comment)}` : ''} (${escapeHtml(image.reviewer)}${image.figmaUrl ? `, <a href="${escapeHtml(image.figmaUrl)}">Figma</a>` : ''})</li>`
-            )
-            .join('')}${hidden > 0 ? `<li>and ${hidden} more</li>` : ''}</ul>`,
-        ]
-      : []),
+    ...groups.flatMap(({ heading, shown, hidden }) => [
+      `<p><strong>${heading}</strong></p>`,
+      `<ul>${shown
+        .map(
+          (image) =>
+            `<li><a href="${escapeHtml(image.url)}">${escapeHtml(image.title)}</a>${image.comment ? `: ${escapeHtml(image.comment)}` : ''} (${escapeHtml(image.reviewer)}${image.figmaUrl ? `, <a href="${escapeHtml(image.figmaUrl)}">Figma</a>` : ''})</li>`
+        )
+        .join('')}${hidden > 0 ? `<li>and ${hidden} more</li>` : ''}</ul>`,
+    ]),
     `<p><a href="${escapeHtml(input.url)}">Open the review</a> · <a href="${escapeHtml(input.latestUrl)}">Latest review</a></p>`,
   ].join('');
 
@@ -249,20 +282,22 @@ export function buildNotification(input: NotificationInput): Notification {
             },
             { type: 'TextBlock', text: summary, wrap: true },
             { type: 'FactSet', facts },
-            ...shown.map((image) => ({
-              type: 'TextBlock',
-              wrap: true,
-              text: `Rejected: [${image.title}](${image.url})${image.comment ? `: ${image.comment}` : ''} (${image.reviewer})`,
-            })),
-            ...(hidden > 0
-              ? [
-                  {
-                    type: 'TextBlock',
-                    wrap: true,
-                    text: `and ${hidden} more rejected changes`,
-                  },
-                ]
-              : []),
+            ...groups.flatMap(({ label, rest, shown, hidden }) => [
+              ...shown.map((image) => ({
+                type: 'TextBlock',
+                wrap: true,
+                text: `${label}: [${image.title}](${image.url})${image.comment ? `: ${image.comment}` : ''} (${image.reviewer})`,
+              })),
+              ...(hidden > 0
+                ? [
+                    {
+                      type: 'TextBlock',
+                      wrap: true,
+                      text: `and ${hidden} more ${rest}`,
+                    },
+                  ]
+                : []),
+            ]),
           ],
           actions: [
             { type: 'Action.OpenUrl', title: 'Open review', url: input.url },

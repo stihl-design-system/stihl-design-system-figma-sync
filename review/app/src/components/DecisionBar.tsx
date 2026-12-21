@@ -21,6 +21,8 @@ export interface DecisionBarProps {
   onPrevious: () => void;
   onNext: () => void;
   onAccept: () => void;
+  /** Asks for a comment first; plain accepting stays one click */
+  onAcceptWithComment: () => void;
   onReject: () => void;
   onUndo: () => void;
 }
@@ -35,6 +37,7 @@ export function DecisionBar({
   onPrevious,
   onNext,
   onAccept,
+  onAcceptWithComment,
   onReject,
   onUndo,
 }: DecisionBarProps) {
@@ -103,6 +106,15 @@ export function DecisionBar({
               onClick={onReject}
             >
               Reject
+            </DSButton>
+            <DSButton
+              type='button'
+              variant='outline'
+              iconName='speechbubble'
+              tooltip='Accept with a comment (Shift + A)'
+              onClick={onAcceptWithComment}
+            >
+              Accept with comment
             </DSButton>
             <DSButton
               type='button'

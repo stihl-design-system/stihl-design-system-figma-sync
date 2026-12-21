@@ -15,8 +15,8 @@ import {
 import { api } from '../api.ts';
 import {
   AcceptAllDialog,
+  DecisionDialog,
   FinishDialog,
-  RejectDialog,
 } from '../components/Dialogs.tsx';
 import { ImageViewer } from '../components/ImageViewer.tsx';
 import { ComponentViewer } from '../components/ComponentViewer.tsx';
@@ -31,7 +31,7 @@ import { usePageTitle } from '../lib/usePageTitle.ts';
 import { navigate, useRoute } from '../router.ts';
 import styles from './ReviewPage.module.scss';
 
-type OpenDialog = 'reject' | 'finish' | 'acceptAll' | null;
+type OpenDialog = 'decision' | 'finish' | 'acceptAll' | null;
 
 interface BulkAccept {
   imageIds: string[];
@@ -68,6 +68,9 @@ export function ReviewPage({
   const { name: reviewer, withName } = useReviewer();
   const [busy, setBusy] = useState(false);
   const [dialog, setDialog] = useState<OpenDialog>(null);
+  /** The decision the comment dialog asks about; kept while it closes, so its wording does not flip */
+  const [decisionStatus, setDecisionStatus] =
+    useState<DecisionStatus>('rejected');
   /** The images an open "accept all" question is about */
   const [bulk, setBulk] = useState<BulkAccept | null>(null);
   /** The last "accept all" that went through, so it can be undone */
@@ -253,11 +256,26 @@ export function ReviewPage({
       }
     });
   }, [selected, canDecide, withName, decide, advance]);
-  const reject = useCallback(() => {
-    if (canDecide) {
-      withName(() => setDialog('reject'));
-    }
-  }, [canDecide, withName]);
+  /** Asks for the optional comment of the decision before it is saved */
+  const decideWithComment = useCallback(
+    (status: DecisionStatus) => {
+      if (canDecide) {
+        withName(() => {
+          setDecisionStatus(status);
+          setDialog('decision');
+        });
+      }
+    },
+    [canDecide, withName]
+  );
+  const reject = useCallback(
+    () => decideWithComment('rejected'),
+    [decideWithComment]
+  );
+  const acceptWithComment = useCallback(
+    () => decideWithComment('accepted'),
+    [decideWithComment]
+  );
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent): void => {
@@ -269,6 +287,8 @@ export function ReviewPage({
         step(1);
       } else if (key === 'k') {
         step(-1);
+      } else if (key === 'a' && event.shiftKey) {
+        acceptWithComment();
       } else if (key === 'a') {
         accept();
       } else if (key === 'r') {
@@ -280,7 +300,7 @@ export function ReviewPage({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [step, accept, reject]);
+  }, [step, accept, acceptWithComment, reject]);
 
   if (error && !review) {
     return (
@@ -306,6 +326,7 @@ export function ReviewPage({
     onPrevious: () => step(-1),
     onNext: () => step(1),
     onAccept: accept,
+    onAcceptWithComment: acceptWithComment,
     onReject: reject,
     onUndo: () =>
       withName((name) => void decide([selected.id], null, '', name)),
@@ -418,14 +439,15 @@ export function ReviewPage({
         )}
       </main>
 
-      <RejectDialog
-        isOpen={dialog === 'reject'}
+      <DecisionDialog
+        isOpen={dialog === 'decision'}
+        status={decisionStatus}
         subject={selectedTitle ?? ''}
         onClose={() => setDialog(null)}
-        onReject={(comment) => {
+        onDecide={(comment) => {
           setDialog(null);
           if (selected) {
-            void decide([selected.id], 'rejected', comment, reviewer).then(
+            void decide([selected.id], decisionStatus, comment, reviewer).then(
               (saved) => saved && advance()
             );
           }

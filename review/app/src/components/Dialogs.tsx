@@ -7,6 +7,7 @@ import {
   DSTextarea,
 } from '@stihl-design-system/components';
 import { useEffect, useState } from 'react';
+import type { DecisionStatus } from '../../../shared/manifest.ts';
 import styles from './Dialogs.module.scss';
 
 interface NameDialogProps {
@@ -86,20 +87,41 @@ export function NameDialog({
   );
 }
 
-interface RejectDialogProps {
+const DECISION_DIALOG: Record<
+  DecisionStatus,
+  { heading: string; label: string; submit: string }
+> = {
+  accepted: {
+    heading: 'Accept this change',
+    label: 'Why is it accepted?',
+    submit: 'Accept',
+  },
+  rejected: {
+    heading: 'Reject this change',
+    label: 'What is wrong?',
+    submit: 'Reject',
+  },
+};
+
+interface DecisionDialogProps {
   isOpen: boolean;
-  /** What is being rejected, shown as context */
+  /** The decision the comment goes with */
+  status: DecisionStatus;
+  /** What is being decided, shown as context */
   subject: string;
-  onReject: (comment: string) => void;
+  onDecide: (comment: string) => void;
   onClose: () => void;
 }
 
-export function RejectDialog({
+/** Rejecting always asks for a comment, accepting only on request; in both it is optional */
+export function DecisionDialog({
   isOpen,
+  status,
   subject,
-  onReject,
+  onDecide,
   onClose,
-}: RejectDialogProps) {
+}: DecisionDialogProps) {
+  const { heading, label, submit } = DECISION_DIALOG[status];
   const [comment, setComment] = useState('');
   useEffect(() => {
     if (isOpen) {
@@ -113,7 +135,7 @@ export function RejectDialog({
       onClose={onClose}
       header={
         <DSHeading tag='h2' size='small'>
-          Reject this change
+          {heading}
         </DSHeading>
       }
       footer={
@@ -121,24 +143,24 @@ export function RejectDialog({
           <DSButton type='button' variant='outline' onClick={onClose}>
             Cancel
           </DSButton>
-          <DSButton type='submit' form='reject-form'>
-            Reject
+          <DSButton type='submit' form='decision-form'>
+            {submit}
           </DSButton>
         </div>
       }
     >
       <form
-        id='reject-form'
+        id='decision-form'
         className={styles.form}
         onSubmit={(event) => {
           event.preventDefault();
-          onReject(comment.trim());
+          onDecide(comment.trim());
         }}
       >
         <DSText size='small'>{subject}</DSText>
         <DSTextarea
-          id='reject-comment'
-          label='What is wrong?'
+          id='decision-comment'
+          label={label}
           hint='Optional. The comment is sent with the result of the review.'
           value={comment}
           maxLength={2000}

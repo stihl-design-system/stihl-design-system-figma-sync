@@ -47,6 +47,7 @@ const VIEWS: { label: string; value: View }[] = [
 const SHORTCUTS: [keys: string, action: string][] = [
   ['J / K', 'Next / previous image'],
   ['A / R', 'Accept / reject'],
+  ['Shift + A', 'Accept with a comment'],
   ['1 to 4', 'Side by side, swipe, onion skin, diff'],
   ['D', 'Highlight diff on or off'],
   ['N', 'Jump to the next changed area'],
