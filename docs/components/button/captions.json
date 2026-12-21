@@ -49,11 +49,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Two enabled Button nav examples for the l and xl breakpoints. The top one shows the label with an icon on its right, the bottom one shows an icon on the left of the label. Callout 1 points at the Button Label in both, callout 2 points at the Icon Right (conditional) in the top button, and callout 3 points at the Icon Left (optional) in the bottom button."
   },
-  "482877378d8f01575384cf2da206b33bc48236426837dc2dfb6d18a0053fb662": {
-    "nodeId": "16187:3974",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Do: a dialog titled \"Are you sure you want to discard your changes?\" with a close icon. Its two buttons, an outlined \"Discard changes\" on the left and a text-only \"Return to editing\" on the right, are correct because the labels are clear, concise and action-oriented, describing what will happen on click."
-  },
   "498cf1b380a9ad56a32379e3f91e10cc046259e30ce8a7192288f6b07ba4b5e2": {
     "nodeId": "12704:2147",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -124,11 +119,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Four examples of horizontal button pairing. Callout 1: \"Filled\" and \"Outline\" buttons side by side, both with the same height of 48px. Callout 2: \"Long content\" and \"Short\" buttons whose widths follow the content, with the widths marked y and x. Callout 3: three buttons in a row, \"Filled\", \"Outline\" and \"Outline\", limited to two button types. Callout 4: \"Filled\" with a chevron and \"Outline\" with a download icon, both icons placed on the right."
   },
-  "7e7f2af4db437d13ce1329ff282b6407fc05b9fde218fe530d93372dfaaeb8da": {
-    "nodeId": "16187:3987",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Don't: a dialog titled \"Are you sure you want to discard your changes?\" with a close icon and two buttons, a filled \"Yes\" on the left and an outlined \"No\" on the right. This is wrong because generic labels like \"Yes\" or \"No\" do not say what action the button performs."
-  },
   "7f44332e032a03902790031ae3940c8144e8a4421d448f4df6beb7659709bad4": {
     "nodeId": "1883:9719",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -158,6 +148,11 @@
     "nodeId": "1881:6372",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Do: an enabled, medium-size filled button with the text \"Continue\" and no icon. Directly above it, close to the button, a red warning icon and the system feedback text \"Some required fields are left empty\" are shown, which is correct because feedback after interacting with a button should appear near the button."
+  },
+  "8bb7cf8b83707cc814368c926fe372f0924bf6a6876c542c2c5a92dadd52a84d": {
+    "nodeId": "16187:3974",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A dialog component with a header and footer, designed for a desktop viewport. The header contains the text \"Are you sure you want to discard your changes?\" and a close button. The footer includes two horizontally aligned buttons labeled \"Discard changes\" and \"Return to editing,\" with \"Discard changes\" in the primary position on the left. The example is marked as a \"Do\" because it uses clear and concise labels that are action-oriented, specifying exactly what will happen when each button is clicked."
   },
   "9869f0a8e99e6df96b13453e0218b30e0a10205add021c2429ba160395f5e1d4": {
     "nodeId": "168:5140",
@@ -208,6 +203,11 @@
     "nodeId": "168:4061",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Overview of the round button in two grids, \"Button Round: light\" on a light background and \"Button Round: dark\" on a black background. In each grid the columns are the states enabled, hover / pressed, focus, disabled, disabled focus and loading, and the rows are the styles highlight (orange) and filled (dark in light mode, white in dark mode). Every style is shown in a larger and a smaller size with an image icon; focus adds a ring around the circle, disabled and loading appear grey, and loading shows a spinner instead of the icon."
+  },
+  "d46ad807e1654baab15f786bec474ae7d5e9dbbb0cd93d56c9d5f2d8cc81235f": {
+    "nodeId": "16187:3987",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A dialog component with a header and footer, designed for desktop viewport. The header contains the text \"Are you sure you want to discard your changes?\" and a close button. The footer contains two buttons labeled \"Yes\" and \"No\", arranged horizontally with the \"Yes\" button in the primary position on the left. This is marked as a \"Don't\" example because it uses generic terms \"Yes\" or \"No\" instead of clear and concise, action-oriented labels like \"Save Changes\" or \"Discard Changes\"."
   },
   "d72d804cb5a171847d8234f8dad806c3229ef51982d052fc2d51f62f759bca57": {
     "nodeId": "1943:11505",

@@ -18,10 +18,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 26075:11591
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T15:55:45.551Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:26:27.445Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26075-11591
 ---
 
@@ -1435,7 +1435,7 @@ Available content may vary depending on the use case, while the Control and Head
 
 ![Anatomy](card/anatomy-66439-55402.png)
 
-_Figure: The anatomy of a Card component in both vertical and horizontal orientations, detailing its various slots and content areas. The numbered callouts indicate specific parts of the card: 1 points to the checkbox control, 2 points to the selectable card, 3 points to the Media Slot, 4 points to the Header Slot, and 5 points to the Footer Slot. Each slot is labeled to show its purpose, such as the Promo Flag for marketing messages, the Media Content for images, and the Header Slot for primary content. The figure illustrates the layout and optional or required nature of each component within the card._
+_Figure: The anatomy of a Card component in both vertical and horizontal orientations. It includes various slots and elements such as the Media Slot, Promo Flag, Header Slot, and Footer Slot. Each numbered callout points to specific parts of the card: 1 points to the checkbox control, 2 points to the selectable card, 3 points to the Media Slot, 4 points to the Header Slot, and 5 points to the Footer Slot. The text and annotations describe the purpose and optional or required nature of each slot and element within the card component._
 
 #### Don’t modify Figma properties labeled “⛔️ Internal (do not modify)
 

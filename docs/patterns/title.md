@@ -14,10 +14,10 @@ figmaFile: Web Pattern Library
 figmaProject: 03. Platform Libraries
 figmaFileKey: Ie2r0R9QwjEc7O3nrFbXhV
 figmaNodeId: 7:19
-figmaVersion: "2434362303471876145"
+figmaVersion: "2435470912915621856"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T16:00:27Z
-syncedAt: 2026-12-18T16:56:51.034Z
+figmaVersionCreatedAt: 2026-12-21T15:28:49Z
+syncedAt: 2026-12-21T15:41:34.197Z
 sourceUrl: https://www.figma.com/design/Ie2r0R9QwjEc7O3nrFbXhV?node-id=7-19
 ---
 
@@ -92,6 +92,6 @@ The exact spacing depends on context — always prioritize clarity and readabili
 
 ![Spacing Guidelines](title/spacing-guidelines-9322-53.png)
 
-_Figure: Spacing guidelines for the Title component in the STIHL Design System, showing two different layouts: one with breadcrumbs and one without. The numbered callouts point to different spacing variations above the Title component. Callout 1 highlights spacing-dynamic-m and spacing-dynamic-xs, while callout 2 highlights spacing-dynamic-l and spacing-0. The measurements refer to the vertical spacing between the header, breadcrumbs, and the Title component, as well as the spacing below the Title component. The labels indicate specific spacing tokens used in the design, such as spacing-24, spacing-dynamic-m, spacing-dynamic-xs, spacing-dynamic-l, and spacing-0. Measurements in the figure: 0px._
+_Figure: The spacing guidelines for the Title component in the STIHL Design System, showing two different layouts: one with breadcrumbs and one without. The numbered callouts point to different spacing configurations above the Title component. Callout 1 highlights spacing with breadcrumbs, including spacing-24 between the header and breadcrumbs, spacing-dynamic-m between breadcrumbs and the title, and spacing-dynamic-xs below the title. Callout 2 highlights spacing without breadcrumbs, including spacing-dynamic-l above the title and spacing-0 below the title. The measurements refer to the vertical spacing between the header, breadcrumbs, title, and subsequent content. Measurements in the figure: 0px._
 
 ## Examples

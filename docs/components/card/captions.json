@@ -34,6 +34,11 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Two layouts of the horizontal Card as colored slot blocks, each next to a Figma Component Panel with the options \"padding\", \"alignment\" (hug) and \"content orientation\" (horizontal or vertical). Callout 1, \"Vertical Content\": the \"Media Slot\" is on the left, the \"Header Slot\" and \"Footer Slot\" are stacked on the right, and the \"Supplementary Slot\" runs along the bottom. Callout 2, \"Horizontal Content\": the \"Media Slot\", \"Header Slot\" and \"Footer Slot\" sit side by side with the \"Supplementary Slot\" below, and the Header Slot spans \"2/3\" and the Footer Slot \"1/3\" of the content width."
   },
+  "0d36562be271167fe8ed46692e626dbb773331233fa79f319c26a9973c42e968": {
+    "nodeId": "66439:55402",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "The anatomy of a Card component in both vertical and horizontal orientations. It includes various slots and elements such as the Media Slot, Promo Flag, Header Slot, and Footer Slot. Each numbered callout points to specific parts of the card: 1 points to the checkbox control, 2 points to the selectable card, 3 points to the Media Slot, 4 points to the Header Slot, and 5 points to the Footer Slot. The text and annotations describe the purpose and optional or required nature of each slot and element within the card component."
+  },
   "0dfc2fe396b9b053ed54525d47d9b6a19fffc8f71363d271e8a3acee93cc7eff": {
     "nodeId": "54975:18248",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -578,11 +583,6 @@
     "nodeId": "57309:21214",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Cards on the primary (white) background in two panels. Under \"Vertical Orientation\" eight vertical cards sit in a grid of two rows of four, each with a media area on top, the heading \"Charging and energy management in the STIHL AP system\", a truncated description and three \"Flag\" tags. Under \"Horizontal Orientation\" four horizontal cards are stacked in a list, each with the media area on the left and heading, description, \"Metadata\" and \"Flag\" tags on the right, and a fifth card is cut off at the bottom."
-  },
-  "e44b067f72717cc071ed23a29b39e144150682969764769465f1ae6ec9928ad4": {
-    "nodeId": "66439:55402",
-    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-    "caption": "The anatomy of a Card component in both vertical and horizontal orientations, detailing its various slots and content areas. The numbered callouts indicate specific parts of the card: 1 points to the checkbox control, 2 points to the selectable card, 3 points to the Media Slot, 4 points to the Header Slot, and 5 points to the Footer Slot. Each slot is labeled to show its purpose, such as the Promo Flag for marketing messages, the Media Content for images, and the Header Slot for primary content. The figure illustrates the layout and optional or required nature of each component within the card."
   },
   "e500dc8555133e846f9156b23839a9dc9188769781877098acc8e11830600ce4": {
     "nodeId": "54990:20903",

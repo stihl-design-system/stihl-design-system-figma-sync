@@ -69,11 +69,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Full-width light grey Banner without a close button, used for non-critical information. It shows a bell icon, the bold text \"We’ve just rolled out something new!\" followed by \"Check out the latest updates and improvements\", and a chevron at the end."
   },
-  "83fdb019ec041f55ea439a72d92410b8d2e20ab500109189bef9ce6fc7ae84c7": {
-    "nodeId": "40483:6373",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Three component types stacked from highest to lowest urgency, with blue numbered callouts. Callout 1 points at a Dialog with the heading \"Heading\", a close button, a purple dashed \"Placeholder\" content area and a footer with three buttons labelled \"Button\" (the first filled and primary, two outlined, one of them at the right edge). The first callout 3 points at two grey info Notifications with an info icon and close button: a wide one with the text \"This is a notification message that guides the user.\" plus an outlined and a text \"Button\", and a smaller toast-style one with the text \"All files lorem ipsum\". The second callout 3 points at a dark Banner with an image icon, the link text \"Promo Banner Link\" with a chevron, and a close button."
-  },
   "87575198ef625539255aa6ad835bfbfabb2d94271ee2d7579e19f81c85cd098a": {
     "nodeId": "8844:5324",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -103,6 +98,11 @@
     "nodeId": "12517:288",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Do example labelled \"Queue: visible one at a time\": only a single info toast with an icon, the text \"File A successfully updated\" and a close button is visible. Further toasts wait in the queue until the first has exited."
+  },
+  "df8469ac49ff67d7fc8aaf2fc8a91f20cd613c2a8cc901ea6e75e41f1dafc9b0": {
+    "nodeId": "40483:6373",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Three types of UI components: Dialog, Notification/Toast, and Banner, each with different levels of urgency and functionality. The numbered callouts point to the Dialog component labeled with \"1\" and the Notification/Toast and Banner components labeled with \"3\". The Dialog component includes a heading, a placeholder area, and three buttons laid out horizontally at the bottom. The Notification/Toast components show different styles, one with an action button and another with simple text, both including close buttons. The Banner component displays a promotional message with a close button."
   },
   "f038ccfe9312aa59d7b48ece640169339ddd7ab5aaff8d3b2347d0b9f4ad4df7": {
     "nodeId": "13808:1514",

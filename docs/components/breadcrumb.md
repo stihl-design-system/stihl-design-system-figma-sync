@@ -13,10 +13,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 23527:3393
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T15:52:17.871Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:23:11.141Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=23527-3393
 ---
 
@@ -34,7 +34,7 @@ Overview:
 
 ![Breadcrumb](breadcrumb/breadcrumb-23527-3837.png)
 
-_Figure: Two breadcrumbs inside a dashed purple outline. With "expanded: true" all levels are shown: "Home / Level 2 / Level 3 / Level 4 / Level 5 / Level 6 / Previous level / Current". With "expanded: false" the middle levels are replaced by a truncation button "...", giving "Home / ... / Previous level / Current"; in both, "Current" is underlined as the active page._
+_Figure: A breadcrumb component with two states: expanded and collapsed. In the expanded state, all navigation levels from "Home" to "Current" are visible. In the collapsed state, intermediate levels are hidden behind a truncation-button labeled with an ellipsis (...), showing only "Home", "Previous level", and "Current". The "home" link and the "current-page" link are always visible, with "current-page" being in an active state. The breadcrumb is designed to provide orientation within a website or application, with the first and last two links always visible._
 
 ### Further guidelines
 
@@ -61,7 +61,7 @@ Contribute to improving this component by sharing your feedback, asking question
 
 ![Anatomy](breadcrumb/anatomy-23527-3856.png)
 
-_Figure: Two breadcrumbs with numbered callouts. The upper one is truncated, "Home / ... / Previous level / Current", with 1 at "Home" (standalone link), 2 at the truncation button "...", 3 at the divider symbol "/" before "Current" and 4 at the active standalone link "Current". The lower one is fully expanded, "Home / Level 2 / Level 3 / Level 4 / Level 5 / Level 6 / Previous level / Current", with 1 at "Home", 3 at a divider symbol and 4 at "Current"._
+_Figure: Two variants of the breadcrumb component, illustrating different states of the breadcrumb navigation. The first breadcrumb shows a truncated list with a truncation button, while the second breadcrumb shows an expanded list of all levels. Callout 1 points to a standalone link labeled "Home," callout 2 points to the truncation button labeled "...," callout 3 points to the divider symbol "/," and callout 4 points to the active standalone link labeled "Current." The breadcrumb includes levels labeled "Level 2," "Level 3," "Level 4," "Level 5," and "Level 6," along with "Previous level" and "Current._
 
 #### Exception: truncation button
 
@@ -93,7 +93,7 @@ _Figure: A truncated breadcrumb "Home / ... / Previous level / Current" marked w
 
 ![Amount of links shown](breadcrumb/amount-of-links-shown-23532-310.png)
 
-_Figure: Two breadcrumbs. The upper one for levels 2 to 4 shows all four levels, "Home / Level 2 / Previous level / Current". The lower one for level 5 and above shows only the first and last two levels, "Home / ... / Previous level / Current", with a truncation button "..." in place of the hidden levels._
+_Figure: Two breadcrumb components. The first breadcrumb is at level 2, showing "Home", "Level 2", "Previous level", and "Current". The second breadcrumb is at level 5 and above, showing "Home", an ellipsis, "Previous level", and "Current". The text describes how many levels of links are shown based on the depth of the navigation hierarchy._
 
 ### Alignment
 
@@ -184,7 +184,7 @@ Ideally, the initial state of the breadcrumb navigation does not exceed two line
 
 ![2-3 lines on small devices](breadcrumb/2-3-lines-on-small-devices-23711-3749.png)
 
-_Figure: Two mobile STIHL page headers with logo, Suche, Warenkorb and Menü, each showing a breadcrumb wrapped over multiple lines. Left, "Example with \>5 levels": "Startseite / ... / Gartenpflege /" on the first line and "Rasenpflege" underlined on the second. Right, "Example with 4 levels": "Startseite / STIHL Technologie /" then "STIHL Akku-Technologie /" then "STIHL Akku AP-System" underlined on a third line._
+_Figure: Two variants of the breadcrumb component in the STIHL Design System. The first example shows a breadcrumb with more than five levels, indicating that some levels are collapsed and represented by "...", while the second example shows a breadcrumb with four levels fully expanded. The text specifies that the ideal initial state of the breadcrumb navigation should not exceed two lines, allowing up to three lines but avoiding four lines to maintain usability on small devices. The components include labels such as "Suche", "Warenkorb", "Menü", "Startseite", and various navigation levels like "Gartenpflege", "Rasenpflege", "STIHL Technologie", "STIHL Akku-Technologie", and "STIHL Akku AP-System"._
 
 ## Behavior
 

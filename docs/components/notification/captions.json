@@ -89,11 +89,6 @@
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Six simplified page wireframes with a STIHL top bar, each with a yellow notification, in two columns (without and with a left side navigation). Callout 1 (Global) shows the notification spanning the full page width below the header, callout 2 (Page) shows it at the top of the main content area above a single content block, and callout 3 shows it above the first of two content blocks."
   },
-  "83fdb019ec041f55ea439a72d92410b8d2e20ab500109189bef9ce6fc7ae84c7": {
-    "nodeId": "40483:1433",
-    "model": "github-copilot/claude-sonnet-4.5",
-    "caption": "Stack of components ordered by urgency. Callout 1 points at a dialog with heading \"Heading\", close button, content placeholder and three buttons (highest urgency, blocks the user). Callout 3 points at both the info notification (\"This is a notification message that guides the user.\" with outline and ghost buttons) with the smaller toast below it (\"All files lorem ipsum\"), and at the dark promo banner (\"Promo Banner Link\" with close button), which are lower urgency and non-blocking."
-  },
   "b41f53cc5c7ccf1387e2a36e6eda5c1f7076eff5155875c81146166d3b63bb58": {
     "nodeId": "15570:7486",
     "model": "github-copilot/claude-sonnet-4.5",
@@ -113,6 +108,11 @@
     "nodeId": "8844:5147",
     "model": "github-copilot/claude-sonnet-4.5",
     "caption": "Article page about sawing firewood (\"Baumstämme zu Brennholz sägen und nachhaltig bearbeiten\") with a list of anchor links and body text, containing a gray inline content-highlight notification without icon or close button and with a left border, headed \"Tipp:\" and a short highlighted text."
+  },
+  "df8469ac49ff67d7fc8aaf2fc8a91f20cd613c2a8cc901ea6e75e41f1dafc9b0": {
+    "nodeId": "40483:1433",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "Three types of UI components: a header-dialog, a notification, and a banner. The numbered callouts point to the header-dialog labeled as 1 and the notification and toast labeled as 3. The header-dialog includes a heading, a close button, and three buttons at the footer. The notification shows an info icon and a message with an action button, while the toast displays a brief text message with an info icon. The banner contains a promo message with a close button. The components are categorized based on their level of urgency: the header-dialog for highest urgency, the notification and toast for drawing attention without blocking usage..."
   },
   "ef579b973f79db85e9d04600b6a69ed35998395357627aa559f28e89d9f1a1dd": {
     "nodeId": "14312:3396",

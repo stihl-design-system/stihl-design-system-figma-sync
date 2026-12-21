@@ -15,10 +15,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 8844:4923
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T16:07:05.498Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:37:09.880Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=8844-4923
 ---
 
@@ -318,7 +318,7 @@ Components are chosen based on their level of urgency:
 
 ![Functionality & Priority](toast/functionality-priority-40483-6373.png)
 
-_Figure: Three component types stacked from highest to lowest urgency, with blue numbered callouts. Callout 1 points at a Dialog with the heading "Heading", a close button, a purple dashed "Placeholder" content area and a footer with three buttons labelled "Button" (the first filled and primary, two outlined, one of them at the right edge). The first callout 3 points at two grey info Notifications with an info icon and close button: a wide one with the text "This is a notification message that guides the user." plus an outlined and a text "Button", and a smaller toast-style one with the text "All files lorem ipsum". The second callout 3 points at a dark Banner with an image icon, the link text "Promo Banner Link" with a chevron, and a close button._
+_Figure: Three types of UI components: Dialog, Notification/Toast, and Banner, each with different levels of urgency and functionality. The numbered callouts point to the Dialog component labeled with "1" and the Notification/Toast and Banner components labeled with "3". The Dialog component includes a heading, a placeholder area, and three buttons laid out horizontally at the bottom. The Notification/Toast components show different styles, one with an action button and another with simple text, both including close buttons. The Banner component displays a promotional message with a close button._
 
 ### Use Cases
 

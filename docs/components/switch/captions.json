@@ -24,11 +24,6 @@
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Don't example, marked with a red \"Don't\" badge: \"Label left & right\". A single unchecked switch has a label on both sides, \"cm\" on the left and \"inch\" on the right. This is wrong because a switch must not have a label on both sides; use one label at a time."
   },
-  "400d945183624653d366ff5dad511b518f016de3f149b73bae850bd078bb1def": {
-    "nodeId": "1430:4337",
-    "model": "github-copilot/claude-sonnet-5.5",
-    "caption": "Do example: a desktop dialog with the title \"Change settings\", a close button (X) at the top right, the text \"The setting changes you made require a restart of the app. Do you want to proceed?\" and a dark primary button \"Restart now\" at the bottom left. For bigger changes that are hard to undo, ask the user for confirmation in a dialog."
-  },
   "4396ed87b9ec49863af103bf41013abfa0435c51bc18a6d8710d39cb4f9eb924": {
     "nodeId": "641:272",
     "model": "github-copilot/claude-sonnet-5.5",
@@ -58,6 +53,11 @@
     "nodeId": "641:198",
     "model": "github-copilot/claude-sonnet-5.5",
     "caption": "Two switch alignments on a four-column grid with red margin bars and pink columns. Callout 1 is the stretched alignment: the label \"Label\" sits at the left edge and the unchecked switch at the far right edge of the grid. Callout 2 is the default alignment: the label \"Label\" followed directly by the unchecked switch on the left. Stretched is used for settings on small viewports and/or narrow columns."
+  },
+  "6e6bb8b324e3d7f93a99fa6c9ad1c24e201e13d4a09b0173f38b73fcac9dd379": {
+    "nodeId": "1430:4337",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "caption": "A dialog component for desktop view, designed to confirm bigger changes that require user action. The dialog has a title \"Change settings\" and a message stating \"The setting changes you made require a restart of the app. Do you want to proceed?\" with a button labeled \"Restart now.\" This example is marked as a \"Do\" example, indicating it is a correct approach for confirming significant changes that might be hard to undo."
   },
   "75e3dbb5dbc98ddbd35a942724d9cc5e56a0494f25ab25b6d789ab52617fe2a6": {
     "nodeId": "641:292",

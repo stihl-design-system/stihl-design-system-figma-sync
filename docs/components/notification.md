@@ -14,10 +14,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 7251:8
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T16:02:26.281Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:32:44.148Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=7251-8
 ---
 
@@ -367,7 +367,7 @@ Components are chosen based on their level of urgency:
 
 ![Functionality & Priority](notification/functionality-priority-40483-1433.png)
 
-_Figure: Stack of components ordered by urgency. Callout 1 points at a dialog with heading "Heading", close button, content placeholder and three buttons (highest urgency, blocks the user). Callout 3 points at both the info notification ("This is a notification message that guides the user." with outline and ghost buttons) with the smaller toast below it ("All files lorem ipsum"), and at the dark promo banner ("Promo Banner Link" with close button), which are lower urgency and non-blocking._
+_Figure: Three types of UI components: a header-dialog, a notification, and a banner. The numbered callouts point to the header-dialog labeled as 1 and the notification and toast labeled as 3. The header-dialog includes a heading, a close button, and three buttons at the footer. The notification shows an info icon and a message with an action button, while the toast displays a brief text message with an info icon. The banner contains a promo message with a close button. The components are categorized based on their level of urgency: the header-dialog for highest urgency, the notification and toast for drawing attention without blocking usage..._
 
 ### Use Cases
 

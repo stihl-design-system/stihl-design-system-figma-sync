@@ -17,10 +17,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 162:126
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T15:52:07.012Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:22:55.836Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=162-126
 ---
 
@@ -327,7 +327,7 @@ _Figure: Product detail page for "MSA 220 C-B" with tabs, the price $906.99, an 
 
 ![Labels](button/labels-16187-3974.png)
 
-_Figure: Do: a dialog titled "Are you sure you want to discard your changes?" with a close icon. Its two buttons, an outlined "Discard changes" on the left and a text-only "Return to editing" on the right, are correct because the labels are clear, concise and action-oriented, describing what will happen on click._
+_Figure: A dialog component with a header and footer, designed for a desktop viewport. The header contains the text "Are you sure you want to discard your changes?" and a close button. The footer includes two horizontally aligned buttons labeled "Discard changes" and "Return to editing," with "Discard changes" in the primary position on the left. The example is marked as a "Do" because it uses clear and concise labels that are action-oriented, specifying exactly what will happen when each button is clicked._
 
 **Don’t**
 
@@ -335,7 +335,7 @@ Avoid generic terms like "Yes" or "No".
 
 ![Labels](button/labels-16187-3987.png)
 
-_Figure: Don't: a dialog titled "Are you sure you want to discard your changes?" with a close icon and two buttons, a filled "Yes" on the left and an outlined "No" on the right. This is wrong because generic labels like "Yes" or "No" do not say what action the button performs._
+_Figure: A dialog component with a header and footer, designed for desktop viewport. The header contains the text "Are you sure you want to discard your changes?" and a close button. The footer contains two buttons labeled "Yes" and "No", arranged horizontally with the "Yes" button in the primary position on the left. This is marked as a "Don't" example because it uses generic terms "Yes" or "No" instead of clear and concise, action-oriented labels like "Save Changes" or "Discard Changes"._
 
 #### Sentence case
 

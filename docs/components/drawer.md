@@ -14,10 +14,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 16282:9317
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T15:59:27.126Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:29:55.266Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=16282-9317
 ---
 
@@ -38,7 +38,7 @@ Overview:
 
 ![Drawer](drawer/drawer-14303-48965.png)
 
-_Figure: Overview matrix of the drawer in two placements, "Placement: left" and "Placement: right", for "Viewport: Desktop" and "Viewport: Mobile", each with "Overflow: false" and "Overflow: true". On desktop the white drawer panel has a header with a back arrow, the "Heading" and a close button, a purple dashed "Placeholder" content area and a footer with three "Button" buttons in a row (first one dark and primary on the left, second outlined next to it, third outlined at the right edge), beside a dimmed grey backdrop that fills the rest of the screen. On mobile the drawer is narrow, has no back arrow, and the three "Button" buttons are stacked vertically at full width with the dark primary button on top; the backdrop is only a thin grey strip on the opposite side. With overflow true, thin divider lines separate header and footer from the content area and a scrollbar appears at the content edge, so header and footer stay fixed while the content scrolls._
+_Figure: The Drawer component in various states and viewports, including desktop and mobile views. It shows the drawer with different overflow settings (false and true) and placements (left and right). The drawer includes a header-drawer with a heading, back button, and close button, and a footer-drawer with buttons arranged horizontally on desktop and vertically on mobile. The width of the drawer adjusts to the content, while the height is always 100%. The header area and footer area are sticky, and the content area scrolls if there is overflow. The figure also illustrates the use of small buttons on mobile when there are four or more buttons to maximize content space._
 
 ### Further guidelines
 
@@ -249,7 +249,7 @@ Close icon on the right is preferred in both left and right placement.
 
 ![Header with ‘back’-link](drawer/header-with-back-link-17861-2451.png)
 
-_Figure: Desktop drawer header with the heading "Heading". The back arrow button to the left of the heading is highlighted with a purple dashed box, and the close button (X) sits at the right end of the header, which is the preferred position for both left and right drawer placement._
+_Figure: A header-drawer component variant for desktop viewport with a heading, a back button, and a close button. The text "Heading" is shown next to a back button icon on the left and a close button on the right. The design documentation specifies that the close icon on the right is preferred regardless of the drawer's placement._
 
 #### Close icon placement
 
@@ -375,4 +375,4 @@ _Figure: Building elements of the drawer in two groups. "Header" for "Desktop" a
 
 ![Building elements](drawer/building-elements-16231-16827.png)
 
-_Figure: Overview "Variants and Elements to toggle on/off" of the drawer header and footer. "Header": "Desktop" and "Mobile" each show six variants in two columns. The left column has show leading icon/function true, the right column false (drawer only). Rows: "Heading" with "Subline", "Heading" only, and no heading (show heading and show subline false); close is always shown. Back arrow and close button are drawn in all variants except the mobile one without heading and with leading icon false, which shows only the close button. "Footer": "Primary Position left" and "Primary Position Right", each with "Desktop" in direction horizontal and vertical and "Mobile" with direction "-". Rows toggle show first button, show second button and show third: all three, first and second, and only first. Horizontal desktop footers with three buttons show a pair plus a detached "Button". The filled button is at the left with primary position left and at the right of the pair with primary position right. Vertical and mobile footers stack full-width buttons with the filled one on top. The last mobile row of primary position right (first true, second false, third true) shows a single filled "Button"._
+_Figure: Various configurations of the header-drawer and footer-drawer components within the STIHL Design System. It displays different variants and elements that can be toggled on or off, including the presence of a heading, subline, back button, close button, and button arrangements for both desktop and mobile viewports. The figure also shows different primary positions and directions for the footer-drawer, specifying horizontal and vertical layouts. Each configuration is labeled with details such as viewport type, style, and the inclusion or exclusion of specific elements._

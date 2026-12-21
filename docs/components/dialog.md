@@ -14,10 +14,10 @@ figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
 figmaNodeId: 14115:4051
-figmaVersion: "2434361655463016404"
+figmaVersion: "2435465110406415018"
 figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-18T15:48:28Z
-syncedAt: 2026-12-18T15:58:57.650Z
+figmaVersionCreatedAt: 2026-12-21T14:55:44Z
+syncedAt: 2026-12-21T15:29:23.388Z
 sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=14115-4051
 ---
 
@@ -39,7 +39,7 @@ Overview:
 
 ![Component](dialog/component-14272-47797.png)
 
-_Figure: Dialog component variants on a grey backdrop in a 2x2 grid: columns "Viewport: Desktop" and "Viewport: Mobile", rows "Overflow: false" and "Overflow: true". Every dialog is a white panel with the header "Heading" and a close button (X), a purple dashed "Placeholder" content area and a footer with three "Button" buttons, the first one filled dark (primary). On desktop the footer buttons are in one horizontal row: primary and second button on the left, third button on the right. On mobile the three buttons are stacked vertically and full width, primary on top. With "Overflow: false" the dialog is only as tall as its content and has no dividers. With "Overflow: true" the content area is tall and scrolls (scrollbar visible), with divider lines between header, content and footer, so header and footer stay fixed._
+_Figure: A dialog component with two variants: one for desktop and one for mobile viewports. It shows the dialog with and without overflow, illustrating how the layout changes. The dialog includes a header with a heading and a close button, and a footer with three buttons arranged horizontally on desktop and vertically on mobile. The desktop variant has the primary button positioned to the left, while the mobile variant also places the primary button at the left. The text "Heading" represents the title of the dialog, "❖ Placeholder" indicates an area for content, and "Button" labels the actionable elements..._
 
 #### Further guidelines
 
@@ -152,7 +152,7 @@ Feel free to swap this with your own placeholder components or modules.
 
 ![Figma component](dialog/figma-component-15855-11099.png)
 
-_Figure: Figma dialog component for desktop without overflow, a white panel on a grey backdrop, with three numbered callouts. Callout 1 points at the header area with the title "Heading" and a close button. Callout 2 points at the content area, a purple dashed "Placeholder" component that can be swapped for your own content. Callout 3 points at the footer area, whose first button is a filled dark primary "Button", followed by a second outlined "Button", with a third outlined "Button" at the right edge._
+_Figure: A dialog component for desktop view with no overflow, featuring a header area, a content area with a placeholder, and a footer area. The numbered callouts point to the header area labeled "Heading" (1), the content area with a placeholder labeled "❖ Placeholder" (2), and the footer area containing buttons labeled "Button" (3). The header and footer areas are configurable slots with options for common use cases, while the content area can be replaced with custom placeholder components or modules._
 
 ### Sizing
 
@@ -198,7 +198,7 @@ _Figure: Two schematic tall dialogs in browser windows showing the maximum heigh
 
 ![Content overflow](dialog/content-overflow-16004-5948.png)
 
-_Figure: Two dialogs with long scrolling content. The desktop dialog has the header "Heading" with a close button, a long lorem ipsum text area with a scrollbar thumb, and a footer with a primary "Button" and a second "Button" on the left and a third "Button" on the right. The mobile dialog has the same header and scrolling text, and a footer with three full-width "Button" buttons stacked vertically, the primary on top. Header and footer stay fixed (sticky) and each is separated from the scrolling content area by a thin border line._
+_Figure: A dialog component with content overflow, showing both desktop and mobile viewports. The dialog has a scrollable content area, with sticky header and footer areas that both have borders. The desktop variant shows a horizontal footer with three buttons, while the mobile variant shows a vertical footer with the same buttons. The header includes a heading and a close button. The text placeholder contains "Heading" and a "Lorem ipsum" paragraph, and the footer contains three buttons labeled "Button"._
 
 #### Placement
 
@@ -224,7 +224,7 @@ _Figure: Two schematic browser windows, a wide one and a narrow one, on a grey b
 
 ![Backdrop dimming](dialog/backdrop-dimming-14303-49206.png)
 
-_Figure: Opening animation of the desktop dialog on a grey backdrop. The dialog shows "Heading", a close icon, a dashed purple "Placeholder" content area, and a primary "Button" and a second "Button" on the left and a third "Button" on the right. A purple arrow pointing down is labelled "Drawer": "move: in from top to center" and "fade: opacity 0% \> 100%". A second purple label reads "Backdrop": "fade: 0 \> 100% Opacity (color: black 50%)"._
+_Figure: A dialog component with a backdrop dimming effect for a desktop viewport. The dialog, labeled "Drawer," moves in from the top to the center and fades from 0% to 100% opacity. The backdrop fades from 0% to 100% opacity with a color of black at 50%. The dialog contains a heading, a placeholder, and several buttons. The animation duration is 400ms with an easing type of motion-functional-ease-out._
 
 #### Exit animation dialog
 
@@ -236,7 +236,7 @@ _Figure: Opening animation of the desktop dialog on a grey backdrop. The dialog 
 
 ![Backdrop dimming](dialog/backdrop-dimming-14741-8365.png)
 
-_Figure: Closing animation of the desktop dialog on a grey backdrop. The dialog shows "Heading", a close icon, a dashed purple "Placeholder" content area, and a primary "Button" and a second "Button" on the left and a third "Button" on the right. A purple arrow pointing up is labelled "Drawer": "move: out from center to top" and "fade: opacity 100 \> 0%". A second purple label reads "Backdrop": "fade: 100 \> 0% Opacity (color: black 50%)"._
+_Figure: A dialog component with backdrop dimming for a desktop viewport. The dialog includes a heading, a placeholder, and three buttons. The backdrop dimming animation fades from 100% to 0% opacity with a black color at 50% intensity over 400 milliseconds using motion-functional-ease-in easing. The dialog drawer moves out from the center to the top while fading from 100% to 0% opacity._
 
 ## Content
 
@@ -248,7 +248,7 @@ It is important to ensure a clear hierarchy, so that the user can navigate quick
 
 ![Hierachy](dialog/hierachy-14884-5996.png)
 
-_Figure: Desktop dialog showing the reading hierarchy. The heading "You will read this first" with a close button is read first, followed by the body text "And then you will read this line next.", and a footer with the primary filled button "Accept all" on the left and the outlined button "Cancel" next to it._
+_Figure: A dialog component with a header-dialog containing a heading "You will read this first," a close button, and a viewport for desktop. Below the heading, there is a placeholder with the text "And then you will read this line next." The footer-dialog includes two buttons labeled "Accept all" and "Cancel," arranged horizontally with the primary button positioned on the left. The layout emphasizes a clear hierarchy to guide the user's navigation quickly through the dialog._
 
 ### Custom header area
 
@@ -271,7 +271,7 @@ Short messages can be placed completely in the header element. It adds visual cl
 
 ![Header as a message](dialog/header-as-a-message-14684-4630.png)
 
-_Figure: Desktop dialog using the header as the message. The heading spans three lines, "Are you sure you want to add the “speech to Text” service to the node-test-app?", with a close button at the top right, no content area, and a footer with the primary filled button "Add service" and the outlined button "Cancel" on the left._
+_Figure: A header-dialog component with a message in the header element, designed for desktop viewport. It includes a close button in the top right corner, and a footer-dialog with two horizontally aligned buttons labeled "Add service" and "Cancel," where "Add service" is the primary button positioned to the left. The header contains the text "Are you sure you want to add the “speech to Text” service to the node-test-app?" and the custom content area is empty._
 
 ### Custom content area
 
@@ -285,7 +285,7 @@ Keep copy short, when in combination with a input field component or fieldset co
 
 ![Long copy, input fields](dialog/long-copy-input-fields-14515-4626.png)
 
-_Figure: Don't example, marked with a red bar on the left edge and a red "Don't" label: the dialog "Case access" with a close button contains a long paragraph of copy about the Case ID and password, followed by two empty input fields labelled "Case ID" and "Password", and the buttons "View case" (primary) and "Cancel". It is wrong because the copy is too long in combination with input fields; copy should be kept short._
+_Figure: A "Don't" example of a dialog component with long copy and input fields. It includes a header-dialog with the heading "Case access" and a close button, two input fields labeled "Case ID" and "Password," and a footer-dialog with two buttons labeled "View case" and "Cancel." The example is marked as a "Don't" because it combines lengthy text with input fields, which goes against the guideline to keep copy short when in combination with input fields._
 
 #### Edge case: large content areas
 
@@ -297,7 +297,7 @@ Especially with images and iframe elements, like maps.
 
 ![Edge case: large content areas](dialog/edge-case-large-content-areas-14272-47982.png)
 
-_Figure: Desktop dialog with the heading "Machine lorem ipsum" and a close button (x) at the top right. The custom content area, outlined with a purple dashed line and tinted light purple, is filled with a large product image of a STIHL cordless chainsaw, illustrating that the dialog follows the size of a large content area such as an image or map. No footer buttons are shown._
+_Figure: A dialog component in the viewport=desktop layout, featuring a header-dialog with a heading labeled "Machine lorem ipsum" and a close button. The dialog expands to fit the size of its content area, which includes a large image of a chainsaw. The text emphasizes optimizing content and testing edge cases, particularly with large elements like images and iframes._
 
 #### Edge case: columns
 
@@ -314,7 +314,7 @@ A few examples of possible layouts:
 
 ![Edge case: columns](dialog/edge-case-columns-15427-8109.png)
 
-_Figure: Desktop dialog with the uppercase heading "Model lorem ipsum" and a close button at the top right, whose custom area uses a 50/50 two-column layout and an empty footer. The left column holds a large iMOW robotic mower image with three thumbnails below (the first is selected). The right column shows "IMOW® 5", the price "1999,00 €", a bullet list of five German product features starting with "Mähroboter für bis zu 1.500 m² große Rasenflächen und Steigungen bis 40 %", and a full-width outline medium button "Zur Produktseite". Both columns are tinted light purple._
+_Figure: A dialog component with a 50/50 column layout, featuring a product description on the right and an image on the left. The right column contains the heading "IMOW® 5," the price "1999,00 €," product details, and a button labeled "Zur Produktseite" with an outline variant, enabled state, medium size, and no icon. The header includes the text "Model lorem ipsum" and a close button, and the footer is left empty._
 
 ### Custom footer area
 
@@ -335,7 +335,7 @@ _Figure: Two button pairings, each with a purple plus sign between the buttons. 
 
 ![Number of action buttons](dialog/number-of-action-buttons-14272-47905.png)
 
-_Figure: Four numbered dialog examples by number of action buttons, stacked vertically. Callout 1: a desktop dialog with zero action buttons, only the text "The service “speech to text” is added." and a close icon, which is then mandatory. Callout 2: a desktop dialog with the question "Are you sure you want to add the “speech to text” service to the node-test-app?", a close icon and two left-aligned buttons, a filled "Add service" and an outline "Cancel". Callout 3: the same dialog with three buttons: filled "Add service" and outline "Read details" on the left and outline "Cancel" on the right. Callout 4: a narrow mobile dialog with the "Heading", a close icon, lorem ipsum text containing an inline link, and three full-width stacked buttons: filled "Accept all", outline "Reject all" and outline "Cancel"._
+_Figure: Various states and layouts of the dialog component in the STIHL Design System, focusing on the number of action buttons. Callout 1 shows a dialog with a confirmation message and no action buttons, only a close icon. Callout 2 depicts a dialog with two action buttons: "Add service" and "Cancel." Callout 3 shows a dialog with three action buttons: "Add service," "Read details," and "Cancel." Callout 4 demonstrates a dialog with detailed information, including inline links within the content area and three action buttons: "Accept all," "Reject all," and "Cancel." The dialogs are shown for both desktop and mobile viewports, with buttons arranged horizontally on desktop and vertically on mobile..._
 
 #### Button placement recommendation
 
@@ -352,7 +352,7 @@ Do not center the button or paired buttons
 
 ![Button placement warning](dialog/button-placement-warning-14943-5487.png)
 
-_Figure: Don't example, marked with a red "Don't" label and a red bar on the left edge: a desktop dialog with the heading "Are you sure you want to add the “speech to Text” service to the node-test-app?" and a close button, whose footer buttons, a filled "Add service" and an outline "Cancel", are centered horizontally. Wrong because the button or paired buttons must not be centered._
+_Figure: A dialog component with a header-dialog containing the text "Are you sure you want to add the “speech to Text” service to the node-test-app?" and a close button, and a footer-dialog with two buttons labeled "Add service" and "Cancel". The buttons are centered, which is marked as a "Don't" example, indicating that buttons or paired buttons should not be centered in a dialog. The primary button is positioned to the left._
 
 **Exception: slider and pagination.** You may place the pagination in the center of the custom footer area.
 
@@ -394,7 +394,7 @@ Closing the dialog by click on the backdrop **(2)** can be disabled. The default
 
 ![User interaction required](dialog/user-interaction-required-14836-5570.png)
 
-_Figure: Desktop dialog with the heading "Heading", a close button at the top right, a purple dashed "Placeholder" content area and a horizontal footer with three buttons labelled "Button" (the primary dark button and one outlined button on the left, one outlined button on the right), on a dimmed grey backdrop. Callout 1 with a pointer cursor points at the close button: closing the dialog triggers the exit animation immediately. Callout 2 with a pointer cursor points at the dimmed backdrop outside the dialog: closing by click on the backdrop can be disabled; the default is enabled._
+_Figure: A dialog component with a header-dialog containing a heading, a close button, and a placeholder, and a footer-dialog with three buttons in a horizontal layout. The numbered callout 1 points at the close button in the header-dialog, indicating that clicking it triggers the exit animation immediately. The numbered callout 2 points at the backdrop of the dialog, indicating that clicking it to close the dialog can be disabled, but is enabled by default._
 
 ### Focus management
 
@@ -402,7 +402,7 @@ When the dialog opens, focus should be set to the first actionable element, typi
 
 ![Focus management](dialog/focus-management-14272-48021.png)
 
-_Figure: Desktop dialog "Case access" with a close button and two stacked text inputs, "Case ID" and "Case password", both showing the placeholder "Input". Below are a full-width primary button "View case" and a full-width outlined button "Cancel" in a vertical footer. Callout 1 points at the "Case ID" input, the first input field, which has a thicker dark border showing it has initial focus when the dialog opens._
+_Figure: A dialog component labeled "Case access" with a header and footer layout for desktop viewports. The dialog includes input fields for "Case ID" and "Case password," along with two buttons: "View case" and "Cancel." The numbered callout 1 points to the first input field labeled "Case ID," indicating that focus should be set to this element when the dialog opens. The close button is also present in the header._
 
 ### Loading state
 
@@ -412,7 +412,7 @@ The other actions are disabled while submit is ongoing. The dialog does not clos
 
 ![Loading state](dialog/loading-state-14272-47830.png)
 
-_Figure: Do example: loading state of the desktop dialog "Edit active time". It contains "Active time Every Thursday", time inputs "Start time" and "End time" (both "15:00"), a "Mowing zone" select with "Automatic", unchecked checkboxes "Enable instance" and "Enable series", and a yellow warning "2 mowing jobs per week left". In the footer the primary button is greyed out and shows a loading spinner instead of a label, while "Cancel" and "Delete active time" (with trash icon) are greyed out as disabled during the pending submit; the dialog stays open._
+_Figure: A dialog component in the loading state, specifically an "Edit active time" dialog. The dialog includes fields for "Active time Every Thursday," "Start time," "End time," "Mowing zone," "Enable instance," and "Enable series." While the submit action is ongoing, the loading spinner appears within the button, and other actions are disabled. The dialog remains open until the submit process is complete. The board is marked as a "Do" example, indicating this is the correct approach for handling data-heavy tasks in a dialog._
 
 ## Usage Guidelines
 
@@ -428,7 +428,7 @@ Components are chosen based on their level of urgency:
 
 ![Functionality & Priority](dialog/functionality-priority-40483-6579.png)
 
-_Figure: Three components stacked by urgency, each with a numbered callout. Callout 1 marks the desktop dialog with the heading "Heading", a close button, a purple "Placeholder" area and three "Button" buttons (highest urgency, requires explicit user action). Callout 3 marks, in a first group, a grey info notification "This is a notification message that guides the user." with an outlined "Button", a text "Button" and a close button, plus a small info toast "All files lorem ipsum" with a close button. A second callout 3 marks a dark banner with an image icon, "Promo Banner Link", a chevron and a close button._
+_Figure: Three types of UI components: Dialog, Notification/Toast, and Banner, each with different levels of urgency. The numbered callout 1 points to a Dialog component, which includes a heading, a placeholder area, and three buttons at the bottom. The numbered callout 3 points to a Notification message and a Toast message, followed by a Banner at the bottom. The Dialog is shown with a close button, the Notification and Toast include informational icons and close buttons, and the Banner displays a promotional link with a close button._
 
 ### Use Cases
 
@@ -473,7 +473,7 @@ The dialog component is suited for tasks (use cases) that are closely connected 
 
 ![Use for tasks in main flows](dialog/use-for-tasks-in-main-flows-14943-5492.png)
 
-_Figure: Desktop dialog "New active time" on a dimmed backdrop, as a task closely connected to the main flow. It has a close button, radio buttons "Not recurring" (selected) and "weekly recurring", a "Date" input with the placeholder "DD/MM/YY" and calendar icon, "Start time" and "End time" inputs (both "15:00") side by side, a "Mowing zone" select with "Automatic", a yellow warning "2 mowing jobs per week left", and a footer with the primary button "Add active time" and the outlined button "Cancel"._
+_Figure: A dialog component used for tasks in main flows, shown in a desktop viewport. It includes a header with a heading "New active time" and a close button, a radio button group with options "Not recurring" and "weekly recurring," two input fields labeled "Date" and "Start time" both with placeholders and default values, another input field labeled "End time" with a default value, a select dropdown labeled "Mowing zone" with the option "Automatic," a warning notification stating "2 mowing jobs per week left," and a footer with two buttons labeled "Add active time" and "Cancel." The dialog is designed to limit the user to a specific task..._
 
 ### Common use cases
 
@@ -484,7 +484,7 @@ _Figure: Desktop dialog "New active time" on a dimmed backdrop, as a task closel
 
 ![Common use cases](dialog/common-use-cases-14713-4655.png)
 
-_Figure: Desktop dialog "Edit active time" on a dimmed backdrop, as a form to edit an object. It has a close button, "Active time Every Thursday", "Start time" and "End time" inputs (both "15:00"), a "Mowing zone" select with "Automatic", unchecked checkboxes "Enable instance" and "Enable series", and a yellow warning "2 mowing jobs per week left". The footer has the primary button "Save" and outlined "Cancel" on the left and the outlined "Delete active time" with a trash icon on the right._
+_Figure: A dialog component used for editing active time, shown in a desktop viewport. This dialog includes a header with the title "Edit active time" and a close button, a form with fields for "Start time," "End time," "Mowing zone," and checkboxes for "Enable instance" and "Enable series." The footer contains three buttons labeled "Save," "Cancel," and "Delete active time." The dialog also shows a warning message indicating "2 mowing jobs per week left." The layout is horizontal with the primary button positioned to the left._
 
 ### Immediate response
 
@@ -496,7 +496,7 @@ Dialog component is ideal for:
 
 ![Immediate response](dialog/immediate-response-14272-47847.png)
 
-_Figure: Desktop dialog for an immediate response, a white panel on a light grey page with a close (X) button at the top right. It has the heading "Leave page?", the body text "Your data will not be saved, and any information you have entered will be lost. This action cannot be undone.", and a horizontal footer with the filled primary button "Leave page" on the left and the outlined secondary button "Cancel" next to it. It illustrates a confirmation for a destructive action._
+_Figure: A dialog component designed for immediate response, featuring a header-dialog with a heading "Leave page?", a close button, and a viewport set to desktop. The body contains a text warning: "Your data will not be saved, and any information you have entered will be lost. This action cannot be undone." The footer-dialog includes two buttons: "Leave page" positioned as primary on the left, and "Cancel" on the right, arranged horizontally for desktop viewport._
 
 ### Recommendations for mobile
 
@@ -505,7 +505,7 @@ _Figure: Desktop dialog for an immediate response, a white panel on a light grey
 
 ![Recommendations for mobile](dialog/recommendations-for-mobile-14272-48031.png)
 
-_Figure: Do example: a dialog with short, optimized copy for mobile use. The white panel has the heading "Update available", a close (X) button, the two-line text "A new version of the app is ready. Update now for the latest features and improvements.", and a horizontal footer with the filled primary button "Update now" on the left and the outlined button "Remind me later" next to it._
+_Figure: A "header-dialog" component with a heading "Update available" and a close button, followed by a text placeholder, and a "footer-dialog" with two buttons: "Update now" and "Remind me later." The layout is horizontal, with the primary button positioned to the left. The example is marked as a "Do" because it follows recommendations for mobile, including short copy in forms and optimized, tested content. The text reads, "A new version of the app is ready. Update now for the latest features and improvements._
 
 ### Warning for mobile
 
@@ -515,14 +515,14 @@ _Figure: Do example: a dialog with short, optimized copy for mobile use. The whi
 
 ![Warning for mobile](dialog/warning-for-mobile-14741-8353.png)
 
-_Figure: Don't example: a mobile dialog with the heading "Heading lorem" and a close (X) button, separated by lines from a long body that has to be scrolled (visible scrollbar). The body is lorem ipsum text with several inline links placed close together, followed by a map image that is cut off at the bottom, and the footer has a single full-width filled "Button". It is wrong because it requires scrolling, has small touch targets from closely spaced inline links, and contains heavy content such as a map that may load slowly._
+_Figure: A "Don't" example of a mobile warning dialog component. The dialog includes a header with the text "Heading lorem" and a close button, a body with text and a map image, and a footer with a button labeled "Button". This example is marked as a "Don't" because it includes scrolling content, small touch targets like inline links placed too close together, and potentially data-heavy tasks that might load slowly on mobile devices._
 
 ## Building elements
 
 ![Building elements](dialog/building-elements-16231-16553.png)
 
-_Figure: Building elements of the dialog, shown in two purple dashed frames. "Header" contains the "Heading" with a close (X) button on the right, once for "Desktop" and once for "Mobile" (smaller heading). "Footer" is split into "Desktop" and "Mobile" with the rows "Primary Position left" and "Primary Position right", each with "Direction: horizontal" and "Direction: vertical". With primary position left, the horizontal desktop footer shows the filled primary "Button" and an outlined "Button" side by side on the left and a third outlined "Button" set apart on the right; with primary position right it is mirrored: one outlined "Button" on the left, then an outlined "Button" and the filled "Button" on the right. Vertical footers, on desktop and mobile, stack three full-width buttons with the filled "Button" on top and two outlined ones below; mobile has only the vertical layout._
+_Figure: The layout of a dialog component for both desktop and mobile views, focusing on the header and footer sections. It shows different arrangements of buttons in the footer, with variations in primary position (left or right) and direction (horizontal or vertical). The buttons are depicted in three different variants: ghost, filled, and outline, all in an enabled state and with specific sizes and alignment settings. The header includes a heading and a close button, with differences in font size between desktop and mobile views._
 
 ![Building elements](dialog/building-elements-16231-16688.png)
 
-_Figure: Overview "Variants and Elements to toggle on/off" for the dialog header and footer; each variant is labelled with its toggles. "Header", "Desktop" and "Mobile": three rows in two columns each, the left column with the leading icon/function on and the right column with it off (drawer only). Rows: "Heading" with "Subline" and a close (X) button; "Heading" with close button only; close button only without heading. "Footer", "Primary Position left" and "Primary Position Right", each for "Desktop" (direction horizontal or vertical) and "Mobile" (no direction, buttons stacked): three rows show all three buttons, first and second button only, or the first button only. The primary button is filled and the others are outlined. In the primary-left horizontal layout the third button sits apart from the first two. With primary position right the order is reversed: the outlined button comes first and the filled primary button is last. The last mobile row of primary position right (first true, second false, third true) shows a single filled "Button"._
+_Figure: The header-dialog and footer-dialog components with various variants and elements that can be toggled on or off. It displays different configurations for desktop and mobile viewports, including the presence of headings, sublines, close buttons, and button arrangements. Each configuration shows how these elements can be combined, such as showing or hiding headings, sublines, and buttons, and their placement in horizontal or vertical directions with primary positions on the left or right._
