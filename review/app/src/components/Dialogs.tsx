@@ -107,8 +107,6 @@ interface DecisionDialogProps {
   isOpen: boolean;
   /** The decision the comment goes with */
   status: DecisionStatus;
-  /** What is being decided, shown as context */
-  subject: string;
   onDecide: (comment: string) => void;
   onClose: () => void;
 }
@@ -117,7 +115,6 @@ interface DecisionDialogProps {
 export function DecisionDialog({
   isOpen,
   status,
-  subject,
   onDecide,
   onClose,
 }: DecisionDialogProps) {
@@ -157,7 +154,6 @@ export function DecisionDialog({
           onDecide(comment.trim());
         }}
       >
-        <DSText size='small'>{subject}</DSText>
         <DSTextarea
           id='decision-comment'
           label={label}

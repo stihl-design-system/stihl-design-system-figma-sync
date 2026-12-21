@@ -442,7 +442,6 @@ export function ReviewPage({
       <DecisionDialog
         isOpen={dialog === 'decision'}
         status={decisionStatus}
-        subject={selectedTitle ?? ''}
         onClose={() => setDialog(null)}
         onDecide={(comment) => {
           setDialog(null);
