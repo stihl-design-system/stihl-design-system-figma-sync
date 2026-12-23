@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "7461:1927",
-      "key": "0481845b5c022cbd8a9801a722613c36f83d7616",
+      "key": "73bf10e5cd3ecc60cfb3c491399404224ed9c718",
       "name": "notification",
       "properties": [
         {"name":"⚀ close button","id":"7461:11","type":"BOOLEAN"},
@@ -11,14 +11,14 @@
         {"name":"❤️ icon","type":"VARIANT","options":["True","false"]}
       ],
       "variants": [
-        {"id":"7427:1837","key":"edc6bdc02643c8b4bdd32c00fd09a042f7a64455","name":"◆ type=success, ❤️ icon=True"},
-        {"id":"12123:458","key":"249652a9d85c2e2bdc137733f089b77f22167431","name":"◆ type=success, ❤️ icon=false"},
-        {"id":"7461:1928","key":"c55565d3f096c57f79f5c3704a2e9d1394bb0888","name":"◆ type=error, ❤️ icon=True"},
-        {"id":"12123:468","key":"3083aacbc25f240533ed9f5fda553dfefeaf8b4e","name":"◆ type=error, ❤️ icon=false"},
-        {"id":"7461:1946","key":"1b13543f5a8ce5e4c55833210d3cdd695dd72677","name":"◆ type=warning, ❤️ icon=True"},
-        {"id":"12123:478","key":"6343674f1b1bb36594ead45bd69a0d4d92148f73","name":"◆ type=warning, ❤️ icon=false"},
-        {"id":"7461:1965","key":"694c86b133c0b97358ca76f23f46508bb765a296","name":"◆ type=info, ❤️ icon=True"},
-        {"id":"12123:488","key":"04349fb0478b4a9f1da6c3ecc9454c0587a068f8","name":"◆ type=info, ❤️ icon=false"}
+        {"id":"7427:1837","key":"eaf333419a8869ee268b38ce506d04cf7bd78512","name":"◆ type=success, ❤️ icon=True"},
+        {"id":"12123:458","key":"73d5cd1d716c8790699cbb35b6377b511003fb8c","name":"◆ type=success, ❤️ icon=false"},
+        {"id":"7461:1928","key":"b7d8cef45e5fed59b24b333da3facda74f53e244","name":"◆ type=error, ❤️ icon=True"},
+        {"id":"12123:468","key":"d2481883da81e57d481bdae8566884e6578c45d6","name":"◆ type=error, ❤️ icon=false"},
+        {"id":"7461:1946","key":"d37768735cd744f75262b51f90d469106458ac8c","name":"◆ type=warning, ❤️ icon=True"},
+        {"id":"12123:478","key":"44a71d7f0aec5c7a0c32bdffdd7f16ba283b3167","name":"◆ type=warning, ❤️ icon=false"},
+        {"id":"7461:1965","key":"85f3abe88c694e0790d8d5c53283af0ad5b1c677","name":"◆ type=info, ❤️ icon=True"},
+        {"id":"12123:488","key":"9b2aba01aae6807b19f2d3527a64e4404cb253f4","name":"◆ type=info, ❤️ icon=false"}
       ]
     }
   ]

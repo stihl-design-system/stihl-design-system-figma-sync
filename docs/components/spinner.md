@@ -12,12 +12,13 @@ keywords:
 figmaFile: Core Components
 figmaProject: 02. Core Components
 figmaFileKey: qXldpLO6gxHJNLdcXIPxYt
+figmaBranchKey: t6AS7q7FIkQdknBVe2LZGA
 figmaNodeId: 26:3
-figmaVersion: "2435465110406415018"
-figmaVersionLabel: Components published
-figmaVersionCreatedAt: 2026-12-21T14:55:44Z
-syncedAt: 2026-12-21T15:35:02.612Z
-sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt?node-id=26-3
+figmaVersion: "2434221159030588256"
+figmaVersionLabel: "Branch: DS-1179 Assessment | Global | Segmented Control"
+figmaVersionCreatedAt: 2026-12-18T06:40:34Z
+syncedAt: 2026-12-23T12:02:26.048Z
+sourceUrl: https://www.figma.com/design/qXldpLO6gxHJNLdcXIPxYt/branch/t6AS7q7FIkQdknBVe2LZGA/Branch?node-id=26-3
 ---
 
 # Spinner
@@ -30,8 +31,6 @@ Overview:
 - Use them when retrieving data or performing slow computations.
 
 ![Spinner](spinner/spinner-26-103.png)
-
-_Figure: The four Spinner sizes in a purple dashed frame, from top to bottom: "small 16px", "medium 32px", "large 40px" and "x-large 64px", each a ring of dashes growing in size and dash thickness, with the note "inherit": "use different spinner sizes depending on the usecase"._
 
 ### Further guidelines
 

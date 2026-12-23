@@ -2,7 +2,7 @@
   "components": [
     {
       "id": "48591:20701",
-      "key": "e270c4bda7f83ec6779e677263c3b3d73daea598",
+      "key": "763212fb9224e6408002fbd2859605a13b37d485",
       "name": "pagination",
       "properties": [
         {"name":"↳ page size","id":"48478:0","type":"BOOLEAN"},
@@ -10,8 +10,8 @@
         {"name":"stacked","type":"VARIANT","options":["false","true"]}
       ],
       "variants": [
-        {"id":"48591:20702","key":"518d77cbe5e5b4159c12b5cc6b3f55c110a4fcf8","name":"stacked=false"},
-        {"id":"48591:20716","key":"debc040562c03e603242823382272d6d3cb4a47c","name":"stacked=true"}
+        {"id":"48591:20702","key":"c79d8d484118a03fc7509b92bfd56974c306e21a","name":"stacked=false"},
+        {"id":"48591:20716","key":"39f62a703a397dbeee049aca7c608322a9c7b74f","name":"stacked=true"}
       ]
     }
   ]
